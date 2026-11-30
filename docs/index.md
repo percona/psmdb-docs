@@ -1,5 +1,10 @@
 # Percona Server for MongoDB 9.0 documentation
 
+!!! warning "Technical Preview"
+    Percona Server for MongoDB 9.0.8-1 is available as a technical preview.
+
+    Use this release for testing only. Avoid using it in production.
+
 Percona Server for MongoDB is an enhanced, fully compatible, source available, drop-in replacement
 for MongoDB 9.0 Community Edition with [enterprise-grade features](comparison.md).
 
