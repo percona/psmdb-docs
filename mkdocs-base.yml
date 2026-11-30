@@ -1,10 +1,10 @@
 # MkDocs configuration for builds with material theme
 
 site_name: Percona Server for MongoDB 8.0
-site_description: Documentation
+site_description: "Percona Server for MongoDB 8.0, a source available drop-in replacement for MongoDB 8.0 Community Edition with added features, with installation, upgrade, security, backup and operations guides"
 site_author: Percona LLC
 copyright: >
-  <a href="https://www.percona.com/about">Percona LLC</a> and/or its affiliates © 2024 — <a href="#__consent">Cookie Consent</a>
+  <a href="https://www.percona.com/about">Percona LLC</a> and/or its affiliates © 2026 — <a href="#__consent">Cookie Consent</a>
 
 
 repo_name: percona/psmdb-docs
@@ -25,45 +25,40 @@ theme:
   icon:
     edit: material/file-edit-outline
     view: material/file-eye-outline
-
+  
   features:
     - search.highlight
     - search.share
     - search.suggest
     - navigation.top
-    - navigation.tracking
-    - navigation.instant
+    - navigation.tracking 
     - navigation.instant.progress
     - content.tooltips
     - content.tabs.link
-    - content.action.edit
     - content.action.view
     - content.code.copy
     - content.code.annotate
     - toc.follow
-
+    
   palette:
-
-    # Automatic mode based on system preferences
-
     - media: "(prefers-color-scheme)"
       toggle:
         icon: material/brightness-auto
-        name: Switch to light mode
-
-    # Light mode
+        name: Color theme set to Automatic. Click to change
     - media: "(prefers-color-scheme: light)"
-      scheme: percona-light
+      scheme: default
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/toggle-switch-off-outline
-        name: Switch to dark mode
-
-    # Dark mode
+        icon: material/brightness-7
+        name: Color theme set to Light Mode. Click to change
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/toggle-switch
-        name: Switch to light mode
+        icon: material/brightness-4
+        name: Color theme set to Dark Mode. Click to change
 
 
 extra_css:
@@ -74,11 +69,14 @@ extra_css:
   - css/design.css
   - css/osano.css
   - css/mongodb.css
-  - css/landing.css
+  - css/rating.css
+  - css/kapa.css
 
 extra_javascript:
   - js/version-select.js
   - js/promptremover.js
+  - js/rating.js
+  - js/kapa.js
 
 markdown_extensions:
   abbr: {}
@@ -97,10 +95,10 @@ markdown_extensions:
   pymdownx.details: {}
   pymdownx.mark: {}
   pymdownx.smartsymbols: {}
-  pymdownx.tabbed:
+  pymdownx.tabbed: 
       {alternate_style: true}
   pymdownx.tilde: {}
-  pymdownx.superfences:
+  pymdownx.superfences: 
     custom_fences:
       - name: mermaid
         class: mermaid
@@ -109,7 +107,7 @@ markdown_extensions:
       linenums: false
   pymdownx.inlinehilite: {}
   pymdownx.snippets:
-      base_path:
+      base_path: 
         - snippets
         - docs/install
         - docs/
@@ -124,13 +122,13 @@ markdown_extensions:
         custom_icons:
           - _resource/overrides/.icons
 
-
+       
 
 plugins:
 #  section-index: {}
-  search:
+  search: 
     separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
-  git-revision-date-localized:
+  git-revision-date-localized: 
     enable_creation_date: true
     enabled: !ENV [ENABLED_GIT_REVISION_DATE, True]
   meta-descriptions:
@@ -139,7 +137,7 @@ plugins:
     enable_checks: false
     min_length: 50
     max_length: 160
-  glightbox:
+  glightbox: 
     touchNavigation: false
   git-committers:
     enabled: !ENV [CI, false]
@@ -147,13 +145,22 @@ plugins:
     branch: "8.0"
   macros:
       include_yaml:
-        - 'variables.yml' # Use in markdown as '{{ VAR }}'
+        - 'variables.yml' # Use in markdown as '{{ VAR }}'   
   mike:
       version_selector: true
       css_dir: css
       javascript_dir: js
       canonical_version: null
 
+  # llms.txt, llms-full.txt and a .md copy of every page, for AI agents.
+  # percona-llmstxt fills in the sections (from nav), base_url and the rest.
+  llmstxt:
+    full_output: llms-full.txt
+    markdown_description: >-
+      Each page below is also available as markdown. For the documentation of
+      all Percona products, see https://docs.percona.com/llms.txt.
+    sections: {}
+  percona-llmstxt: {}
 #Plugin for PDF generation
   print-site:
       add_to_navigation: false
@@ -181,24 +188,24 @@ extra:
 
 nav:
   - Home: index.md
-  - psmdb-pro.md
   - get-help.md
-  - Get started:
+  - Get started: 
       - Quickstart guides: 'install/index.md'
-      - 1. Installation:
+      - Infrastructure requirements:
         - 'System requirements': 'system-requirements.md'
         - install/cloud-deployments.md
+      - 1. Install:  
         - "On Debian and Ubuntu": install/apt.md
         - "On RHEL and derivatives": install/yum.md
+        - "On Rocky Linux": install/rocky-linux.md
         - "On Amazon Linux 2023": install/amazon-linux.md
         - "From tarballs": install/tarball.md
         - install/source.md
         - "Run in Docker": install/docker.md
-        - "Install Percona Server for MongoDB Pro": install/install-pro.md
       - "2. Connect to Percona Server for MongoDB": connect.md
       - "3. Manipulate data in Percona Server for MongoDB": crud.md
       - "4. What's next?": what-next.md
-  - Features:
+  - Features: 
       - Feature comparison with MongoDB: comparison.md
       - Storage:
         - "Percona Memory Engine": "inmemory.md"
@@ -216,6 +223,7 @@ nav:
           - sasl-auth.md
           - x509-ldap.md
           - ldap-setup.md
+          - ldap-parameters.md
         - OIDC:
           - OIDC authentication: oidc.md
           - Configure OIDC authentication:
@@ -224,10 +232,11 @@ nav:
              - With Ping Identity: oidc-ping.md
              - With Keycloak: oidc-keycloak.md
              - OIDC authentication and LDAP authorization: oidc-ldap.md
-        - enable-auth.md
+        - enable-auth.md  
       - Encryption:
         - "Data at rest encryption": "data-at-rest-encryption.md"
         - "Use Vault": vault.md
+        - "Use OpenBao": openbao.md
         - "Use KMIP" : kmip.md
         - "Use local keyfile": keyfile.md
         - "Migrate from keyfile to Vault": encryption-mode-switch.md
@@ -242,23 +251,40 @@ nav:
   - Administration:
       - "Tune parameters": "set-parameter.md"
       - log-rotation.md
+      - Connect from an external network: 
+        - "Split-DNS Horizons usage with Percona Server for MongoDB": horizon.md
+        - "Configure Horizons in Percona Server for MongoDB": horizon-setup.md
       - mongos-config.md
       - Upgrade:
         - "Upgrade from 7.0 to 8.0": "install/upgrade-from-70.md"
         - "Upgrade from MongoDB Community": "install/upgrade-from-mongodb.md"
-        - "Upgrade to Percona Server for MongoDB Pro": install/update-pro.md
         - install/minor-upgrade.md
       - install/uninstall.md
   - Release notes:
       - "Release notes index": "release_notes/index.md"
+      - release_notes/8.0.38-16.md
+      - release_notes/8.0.34-15.md
+      - release_notes/8.0.32-14.md
+      - release_notes/8.0.29-13.md
+      - release_notes/8.0.28-12.md
+      - release_notes/8.0.26-11.md
+      - release_notes/8.0.23-10.md
+      - release_notes/8.0.21-9.md
+      - release_notes/8.0.20-8.md
+      - release_notes/8.0.19-7.md
+      - release_notes/8.0.17-6.md
+      - release_notes/8.0.16-5.md
       - release_notes/8.0.12-4.md
       - release_notes/8.0.8-3.md
       - release_notes/8.0.4-2.md
       - release_notes/8.0.4-1.md
   - faq.md
   - Reference:
+      - Software Bill of Materials (SBOM): sbom.md
       - glossary.md
       - telemetry.md
+      - code-of-conduct.md
       - copyright.md
-      - trademark-policy.md
+      - trademark-policy.md 
+  - "Percona Software and Platform Lifecycle": "lifecycle.md"
   - Join Percona Squad: "https://squad.percona.com/mongodb"

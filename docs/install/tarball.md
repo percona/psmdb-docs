@@ -8,6 +8,8 @@ There are the following tarballs available:
 
 * `percona-mongodb-mongosh-{{mongosh}}-x86_64.tar.gz` is the tarball for `mongosh` shell.
 
+Note that tarballs are available only for the x86_64 architecture.
+
 ## Tarball types
 
 | Type | Name | Description |
@@ -23,63 +25,163 @@ Install the following dependencies required to install Percona Server for MongoD
 
 === ":material-redhat: RHEL and derivatives"
 
-    ```{.bash data-prompt="$"}
-    $ sudo yum install openldap cyrus-sasl-gssapi curl
+    ```bash
+    sudo yum install openldap cyrus-sasl-gssapi curl
     ```
 
 === ":material-ubuntu: Ubuntu"
 
-    ```{.bash data-prompt="$"}
-    $ sudo apt install curl libsasl2-modules-gssapi-mit
+    Update the repositories and install the required packages:
+
+    ```bash
+    sudo apt update
+    sudo apt install curl libsasl2-modules-gssapi-mit
     ```
 
 === ":material-debian: Debian"
-     
-    ```{.bash data-prompt="$"}
-    $ sudo apt curl libsasl2-modules-gssapi-mit
+
+    Update the repositories and install the required packages:
+
+    ```bash
+    sudo apt update
+    sudo apt install curl libsasl2-modules-gssapi-mit
     ```
 
 ## Procedure
 
-Follow these steps to install Percona Server for MongoDB from a tarball:
+The following steps show how to install Percona Server for MongoDB from a tarball. 
 {.power-number}
 
-1. Fetch the binary tarballs:
+=== ":material-redhat: Red Hat and derivatives"
 
-    ```{.bash data-prompt="$"}
-    wget https://www.percona.com/downloads/percona-server-mongodb-8.0/percona-server-mongodb-{{release}}/binary/tarball/percona-server-mongodb-{{release}}-x86_64.jammy.tar.gz\
-    $ wget https://www.percona.com/downloads/percona-server-mongodb-8.0/percona-server-mongodb-{{release}}/binary/tarball/percona-mongodb-mongosh-{{mongosh}}-x86_64.tar.gz
-    ```
-2. Extract the tarballs
+    The following steps describe how to install Percona Server for MongoDB **on Oracle Linux 9.0**. They use the tarball package built for this operating system.
 
-    ```{.bash data-prompt='$'} 
-    $ tar -xf percona-server-mongodb-{{release}}-x86_64.jammy.tar.gz
-    $ tar -xf percona-mongodb-mongosh-{{release}}-x86_64.tar.gz
-    ```
+    **If you are running a different operating system, you must download the tarball built for that OS version and replace its name and paths in the commands below.**
 
 
-3. Add the location of the binaries to the `PATH` variable:
+    1. Fetch the binary tarballs:    
 
-    ```{.bash data-prompt="$"}
-    $ export PATH=~/percona-server-mongodb-{{release}}/bin/:~/percona-mongodb-mongosh-{{mongosh}}/bin/:$PATH
-    ```
+        ```bash
+        curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.0/percona-server-mongodb-{{release}}/binary/tarball/percona-server-mongodb-{{release}}-x86_64.ol9.tar.gz\
+        curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.0/percona-server-mongodb-{{release}}/binary/tarball/percona-mongodb-mongosh-{{mongosh}}-x86_64.tar.gz
+        ```
 
+    2. Extract the tarballs    
 
-4. Create the default data directory:
+        ```bash
+        tar -xf percona-server-mongodb-{{release}}-x86_64.ol9.tar.gz
+        tar -xf percona-mongodb-mongosh-{{mongosh}}-x86_64.tar.gz
+        ```    
 
-    ```{.bash data-prompt="$"}
-    $ mkdir -p /data/db
-    ```
+    3. Add the location of the binaries to the `PATH` variable:    
 
-5. The new TCMalloc requires [Restartable Sequences (rseq) :octicons-link-external-16:](https://github.com/google/tcmalloc/blob/master/docs/design.md#restartable-sequences-and-per-cpu-tcmalloc) to implement [per-CPU caches :octicons-link-external-16:](https://www.mongodb.com/docs/upcoming/reference/glossary/#std-term-per-CPU-cache). To ensure that TCMalloc can use rseq, prevent glibc from registering an rseq structure. To do this, set the following environment variable:
+        ```bash
+        export PATH=~/percona-server-mongodb-{{release}}-x86_64.ol9/bin/:~/percona-mongodb-mongosh-{{mongosh}}-x86_64/bin/:$PATH
+        ```        
 
-    ```{.bash data-prompt="$"}
-    GLIBC_TUNABLES=glibc.pthread.rseq=0
-    $ export GLIBC_TUNABLES
-    ```
+    4. Create the default data directory:    
 
-6. Make sure that you have read and write permissions for the data
-directory and run `mongod`.
+        ```bash
+        sudo mkdir -p /data/db
+        ```    
+
+    5. Create a user and group for mongod
+        
+        ```bash
+        sudo groupadd -r mongod
+        sudo useradd -M -r -g mongod -d /var/lib/mongo -s /bin/false -c mongod mongod
+        ```
+        
+    6. The new TCMalloc requires [Restartable Sequences (rseq) :octicons-link-external-16:](https://github.com/google/tcmalloc/blob/master/docs/design.md#restartable-sequences-and-per-cpu-tcmalloc) to implement [per-CPU caches :octicons-link-external-16:](https://www.mongodb.com/docs/upcoming/reference/glossary/#std-term-per-CPU-cache). To ensure that TCMalloc can use rseq, prevent glibc from registering an rseq structure. To do this, set the following environment variable:
+
+        ```bash
+        GLIBC_TUNABLES=glibc.pthread.rseq=0
+        export GLIBC_TUNABLES
+        ```
+
+    7. (Optional) Create a systemd unit file. Specify the following configuration:
+    
+        ```bash
+        sudo tee /etc/systemd/system/mongod.service <<'EOF' > /dev/null
+        [Unit]
+        Description=MongoDB Database Server instance
+        After=time-sync.target network.target
+        
+        [Service]
+        User=mongod
+        Group=mongod
+        PermissionsStartOnly=true
+        LimitFSIZE=infinity
+        LimitCPU=infinity
+        LimitAS=infinity
+        LimitNOFILE=64000
+        LimitNPROC=64000
+        LimitMEMLOCK=infinity
+        TasksMax=infinity
+        TasksAccounting=false
+        Environment="OPTIONS=-f /etc/mongod.conf"
+        Environment="MONGODB_CONFIG_OVERRIDE_NOFORK=1"
+        Environment="GLIBC_TUNABLES=glibc.pthread.rseq=0"
+        EnvironmentFile=-/etc/sysconfig/mongod
+        ExecStart=/usr/bin/mongod $OPTIONS
+        RuntimeDirectory=mongodb
+        ExecStartPre=/usr/bin/mkdir -p /var/run/mongodb
+        ExecStartPre=/usr/bin/chown mongod:mongod /var/run/mongodb
+        ExecStartPre=/usr/bin/chmod 0755 /var/run/mongodb
+        PIDFile=/var/run/mongodb/mongod.pid
+        ExecReload=/bin/kill -s HUP $MAINPID
+        Restart=always
+        RestartSec=5
+        
+        [Install]
+        WantedBy=multi-user.target
+        EOF
+        sudo systemctl daemon-reload
+        sudo systemctl enable --now mongod
+        ```
+     
+    8. Make sure that you have read and write permissions for the data directory and run `mongod`.
+
+=== ":material-ubuntu: Debian and Ubuntu"
+
+    The following steps describe how to install Percona Server for MongoDB **on Ubuntu 22.04 (Jammy Jellyfish)**. They use the tarball package built for this operating system.
+
+    **If you are running a different operating system, you must download the tarball built for that OS version and replace its name and paths in the commands below.**
+
+    1. Fetch the binary tarballs:    
+
+        ```bash
+        curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.0/percona-server-mongodb-{{release}}/binary/tarball/percona-server-mongodb-{{release}}-x86_64.jammy.tar.gz\
+        curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.0/percona-server-mongodb-{{release}}/binary/tarball/percona-mongodb-mongosh-{{mongosh}}-x86_64.tar.gz
+        ```
+
+    2. Extract the tarballs    
+
+        ```bash
+        tar -xf percona-server-mongodb-{{release}}-x86_64.jammy.tar.gz
+        tar -xf percona-mongodb-mongosh-{{mongosh}}-x86_64.tar.gz
+        ```    
+
+    3. Add the location of the binaries to the `PATH` variable:    
+
+        ```bash
+        export PATH=~/percona-server-mongodb-{{release}}-x86_64.jammy/bin/:~/percona-mongodb-mongosh-{{mongosh}}-x86_64/bin/:$PATH
+        ```        
+
+    4. Create the default data directory:    
+
+        ```bash
+        mkdir -p /data/db
+        ```    
+
+    5. The new TCMalloc requires [Restartable Sequences (rseq) :octicons-link-external-16:](https://github.com/google/tcmalloc/blob/master/docs/design.md#restartable-sequences-and-per-cpu-tcmalloc) to implement [per-CPU caches :octicons-link-external-16:](https://www.mongodb.com/docs/upcoming/reference/glossary/#std-term-per-CPU-cache). To ensure that TCMalloc can use rseq, prevent glibc from registering an rseq structure. To do this, set the following environment variable:
+
+        ```bash
+        GLIBC_TUNABLES=glibc.pthread.rseq=0
+        export GLIBC_TUNABLES
+        ```
+
+    6. Make sure that you have read and write permissions for the data directory and run `mongod`.
 
 ## Next steps
 

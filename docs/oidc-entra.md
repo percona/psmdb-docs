@@ -16,7 +16,7 @@ The setup process consists of three main stages:
 
 Before you start, ensure you have the following:
 
-1. Percona Server for MongoDB Pro 8.0.12-4 and higher
+1. Percona Server for MongoDB 8.0.12-4 and higher
 2. Microsoft Entra tenant with admin access
 
 ## Identity provider setup
@@ -97,11 +97,11 @@ Now you need to configure authentication in Percona Server for MongoDB. Specify 
 
 The following table maps the Microsoft Entra ID configuration parameters to the Percona Server for MongoDB configuration:
 
-| Microsoft Entra ID Parameter | Percona Server for MongoDB Parameter | 
-| ============================ | ==================================== |
-| `OpenID Connect metadata document`| `issuer`                        |
-| `Application (client) ID` | `clientId`  <br> `audience`             |
-| `Application ID URI` | `requestScopes` value consists of the Application ID URI and the custom scope name.  |
+| Microsoft Entra ID Parameter        | Percona Server for MongoDB Parameter  |
+|-------------------------------------|---------------------------------------|
+| `OpenID Connect metadata document`  | `issuer`                              |
+| `Application (client) ID`           | `clientId`<br>`audience`              |
+| `Application ID URI`                | `requestScopes` value consists of the Application ID URI and the custom scope name.            |
 
 To authorize users by identity provider groups, specify `authorizationClaim` value as `groups`.
 
@@ -121,21 +121,21 @@ To authorize users by identity provider groups, specify `authorizationClaim` val
               "authNamePrefix": "entra",
               "useAuthorizationClaim": true,
               "authorizationClaim": "groups",
-              "requestScopes": "api://3ef1b836-6f12-4858-876b-35245110f6bc/psmdb-access",
+              "requestScopes": [ "api://3ef1b836-6f12-4858-876b-35245110f6bc/psmdb-access" ],
               "supportsHumanFlows": true		   
            } ]'
         ```
     
     2. Start or restart Percona Server for MongoDB:
 
-        ```{.bash data-prompt="$"}
-        $ sudo systemctl start mongod
+        ```bash
+        sudo systemctl start mongod
         ```
 
 === "Command line"
 
-    ```{.bash data-prompt="$"}
-    $ mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
+    ```bash
+    mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
     'oidcIdentityProviders=[ {
        "issuer": "https://login.microsoftonline.com/{tenant-id}/v2.0",
        "clientId": "3ef1b836-6f12-4858-876b-35245110f6bc",
@@ -143,7 +143,7 @@ To authorize users by identity provider groups, specify `authorizationClaim` val
        "authNamePrefix": "entra",
        "useAuthorizationClaim": true,
        "authorizationClaim": "groups",
-       "requestScopes": "api://3ef1b836-6f12-4858-876b-35245110f6bc/psmdb-access",
+       "requestScopes": [ "api://3ef1b836-6f12-4858-876b-35245110f6bc/psmdb-access" ],
        "supportsHumanFlows": true
     } ]'
     ```
@@ -181,8 +181,8 @@ To connect to Percona Server for MongoDB using OIDC authentication, you can use 
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows auth-code 
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows auth-code 
     ```
 
 2. The browser opens. Pass your credentials and click Next.
@@ -193,8 +193,8 @@ To connect to Percona Server for MongoDB using OIDC authentication, you can use 
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows device-auth 
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows device-auth 
     ```
 
     ??? example "Sample output"

@@ -95,11 +95,11 @@ The following diagram shows the authentication workflow:
 
 The sequence is the following:
 
-1. A `mongo` client sends the Ticket-Grantng Ticket (TGT) request to the Key Distribution Center (KDC)
+1. A MongoDB client sends the Ticket-Grantng Ticket (TGT) request to the Key Distribution Center (KDC)
 
-2. The KDC issues the ticket and sends it to the `mongo` client.
+2. The KDC issues the ticket and sends it to the MongoDB client.
 
-3. The `mongo` client sends the authentication request to the `mongod` server presenting the ticket.
+3. The MongoDB client sends the authentication request to the `mongod` server presenting the ticket.
 
 4. The `mongod` server validates the ticket in the KDC.
 
@@ -113,9 +113,7 @@ Kerberos authentication in Percona Server for MongoDB is implemented the same wa
 
 ## OIDC / OAuth 2.0 authentication and authorization
 
-Percona Server for MongoDB supports OpenID Connect (OIDC) as an authentication mechanism which extends the OAuth 2.0 authorization framework. You can configure SSO for Percona Server for MongoDB using an external identity provider (IdP) so that users and applications are authenticated and authorized without sharing their credentials with MongoDB clients. As a result you streamline authentication and authorization flow and increase security within your system.  
-
-OIDC / OAuth 2.0 authentication and authorization is included in [Percona Server for MongoDB Pro](psmdb-pro.md) out of the box. You can also receive it by building the binaries yourself. Percona Server for MongoDB Pro is available for Percona Customers. [Reach out to us](https://www.percona.com/about/contact) to become a Percona Customer.
+Percona Server for MongoDB supports OpenID Connect (OIDC) as an authentication mechanism which extends the OAuth 2.0 authorization framework. You can configure SSO for Percona Server for MongoDB using an external identity provider (IdP) so that users and applications are authenticated and authorized without sharing their credentials with MongoDB clients. As a result you streamline authentication and authorization flow and increase security within your system. 
 
 Read more about OIDC in [OIDC / OAuth2.0](oidc.md).
 

@@ -15,7 +15,7 @@ The setup process consists of three main stages:
 
 ## Prerequisites
 
-1. ProBuild of Percona Server for MongoDB 8.0.12-4 or higher
+1. Percona Server for MongoDB 8.0.12-4 or higher
 2. Access to Okta Admin console
 
 ## Identity provider setup
@@ -145,14 +145,14 @@ Now you need to configure authentication in Percona Server for MongoDB. Specify 
     
     2. Start or restart Percona Server for MongoDB:
 
-        ```{.bash data-prompt="$"}
-        $ sudo systemctl start mongod
+        ```bash
+        sudo systemctl start mongod
         ```
 
 === "Command line"
 
-    ```{.bash data-prompt="$"}
-    $ mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
+    ```bash
+    mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
     'oidcIdentityProviders=[ {
        "issuer": "https://my-okta.okta.com/oauth2/austxj66qrgAVPlAj697",
        "audience": "example@mongodb.com",
@@ -213,13 +213,13 @@ db.getSiblingDB("$external").createUser({
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows auth-code 
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows auth-code 
     ```
 
 2. In the Okta login portal in your browser, specify the credentials of one of the users you defined in Okta and click Sign in.
 
-3. Upon successful log in you must see the **Login successful** screen. In your `mongo` client, you should see the output as follows:
+3. Upon successful log in you must see the **Login successful** screen. In your MongoDB client, you should see the output as follows:
 
     ```{.text .no-copy}
     Using MongoDB:		{{release}}
@@ -234,8 +234,8 @@ db.getSiblingDB("$external").createUser({
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows device-auth 
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows device-auth 
     ```
 
     ??? example "Sample output"
@@ -247,7 +247,7 @@ db.getSiblingDB("$external").createUser({
 
 2. Open the URL on another device that has the web browser.
 3. Enter the code in the **Activation Code** field and click **Next**
-4. You should see the **Device Activated** message on the screen. In your `mongo` client, you should see the output as follows:
+4. You should see the **Device Activated** message on the screen. In your MongoDB client, you should see the output as follows:
 
     ```{.text .no-copy}
     Using MongoDB:		{{release}}

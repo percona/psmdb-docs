@@ -41,7 +41,7 @@ security:
 
 #### Vault access policy configuration
 
-Percona Server for MongoDB checks the number of the secrets on the Vault server before adding a new one thus [preventing the loss of the old master key](#master-key-loss-prevention). For these checks, Percona Server for MongoDB requires read permissions for the secret’s metadata and the secrets engine configuration. You configure these permissions within the access policy on the Vault server.
+Percona Server for MongoDB checks the number of the secrets on the Vault server before adding a new one thus [preventing the loss of the old master key](#master-key-loss-prevention). For these checks, Percona Server for MongoDB requires read permissions for the secret's metadata and the secrets engine configuration. You configure these permissions within the access policy on the Vault server.
 
 Find the sample policy configuration below:
 
@@ -67,7 +67,7 @@ Namespaces are isolated environments in Vault that allow for separate secret key
 
 You can use Vault namespaces with Percona Server for MongoDB. Specify the namespace(s) for the `security.vault.secret` option value as follows:
 
-```{.bash data-prompt="$"}
+```bash
 <namespace>/secret/data/<secret_path>
 ```
 
@@ -79,8 +79,8 @@ You have the following options of how to target a particular namespace when conf
 
 1. Set the `VAULT_NAMESPACE` environment variable so that all subsequent commands are executed against that namespace. Use the following command to set the environment variable for the namespace `test`:
 
-   ```{.bash data-prompt="$"}
-   $ export VAULT_NAMESPACE=test
+   ```bash
+   export VAULT_NAMESPACE=test
    ```
 2. Provide the namespace with the `--namespace` flag in commands
 
@@ -126,7 +126,7 @@ Percona Server for MongoDB checks if the number of secret versions has reached t
 
 If the number of secrets reaches the maximum, Percona Server for MongoDB logs an error and exits. This prevents the Vault server from dropping the oldest secret version and the encryption key it stores.
 
-To continue, increase the maximum versions for the secret or the entire secrets engine on the Vault server, then restart Percona Server for MongoDB. To check the number of secrets on the Vault server, ensure Percona Server for MongoDB has [read permissions for the secret’s metadata and the secrets engine configuration](#vault-access-policy-configuration).
+To continue, increase the maximum versions for the secret or the entire secrets engine on the Vault server, then restart Percona Server for MongoDB. To check the number of secrets on the Vault server, ensure Percona Server for MongoDB has [read permissions for the secret's metadata and the secrets engine configuration](#vault-access-policy-configuration).
 
 
 --8<-- "encryption-status.md"

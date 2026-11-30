@@ -1,6 +1,6 @@
-# Migrate from key file encryption to HashiCorp Vault encryption
+# Migrate from key file encryption to HashiCorp Vault / OpenBao encryption
 
-The steps below describe how to migrate from the key file encryption to using  HashiCorp Vault.
+The steps below describe how to migrate from the key file encryption to using  HashiCorp Vault. This guide also applies to migration to [OpenBao](https://openbao.org/) - an open-source alternative to HashiCorp Vault. 
 
 !!! note 
 
@@ -13,28 +13,28 @@ We assume that you have installed and configured the vault server and enabled th
 
 1. Stop `mongod`.
 
-    ```{.bash data-prompt="$"}
-    $ sudo systemctl stop mongod
+    ```bash
+    sudo systemctl stop mongod
     ```
 
 2. Insert the key from keyfile into the HashiCorp Vault server to the desired secret path.
 
-   * Retrieve the key value from the keyfile
+    * Retrieve the key value from the keyfile
 
-       ```{.bash data-prompt="$"}
-       $ sudo cat /data/key/mongodb.key
+       ```bash
+       sudo cat /data/key/mongodb.key
        d0JTFcePmvROyLXwCbAH8fmiP/ZRm0nYbeJDMGaI7Zw=
        ```
 
-   * Insert the key into vault
+    * Insert the key into vault
 
-      ```{.bash data-prompt="$"}
-      $ vault kv put secret/dc/psmongodb1 value=d0JTFcePmvROyLXwCbAH8fmiP/ZRm0nYbeJDMGaI7Zw=
-      ```
+       ```bash
+       vault kv put secret/dc/psmongodb1 value=d0JTFcePmvROyLXwCbAH8fmiP/ZRm0nYbeJDMGaI7Zw=
+       ```
 
-     !!! note 
+    !!! note 
 
-         Vault KV Secrets Engine uses different read and write secrets paths. To insert data to Vault, specify the secret path without the `data/` prefix.
+        Vault KV Secrets Engine uses different read and write secrets paths. To insert data to Vault, specify the secret path without the `data/` prefix.
 
 
 3. Edit the configuration file to provision the HashiCorp Vault configuration options instead of the key file encryption options.
@@ -53,7 +53,7 @@ We assume that you have installed and configured the vault server and enabled th
 
 4. Start the `mongod` service
 
-    ```{.bash data-prompt="$"}
-    $ sudo systemctl start mongod
+    ```bash
+    sudo systemctl start mongod
     ```
 

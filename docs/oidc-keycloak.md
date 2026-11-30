@@ -15,9 +15,9 @@ The setup process consists of three main stages:
 
 ## Prerequisites
 
-1. Percona Server for MongoDB Pro 8.0.12-4 or later.
+1. Percona Server for MongoDB 8.0.12-4 or later.
 2. Keycloak server up and running. Use any installation method you prefer, such as Docker, Kubernetes, or a standalone server. Check [Keycloak Get started documentation :octicons-link-external-16:](https://www.keycloak.org/guides#getting-started) for installation guidelines. 
-3. Keycloak and Percona Server for MongoDB Pro must be able to communicate with each other over the network. Refer to the [Configuring Keycloak for production :octicons-link-external-16:](https://www.keycloak.org/server/configuration-production) guide for more information
+3. Keycloak and Percona Server for MongoDB must be able to communicate with each other over the network. Refer to the [Configuring Keycloak for production :octicons-link-external-16:](https://www.keycloak.org/server/configuration-production) guide for more information
 
     In the following commands we use a Keycloak server running at `https://my.keycloak.org`.
 
@@ -123,14 +123,14 @@ The `issuer` URL has the format `https://hostname:8443/realms/realm-name`. So if
     
     2. Start or restart Percona Server for MongoDB:
 
-        ```{.bash data-prompt="$"}
-        $ sudo systemctl start mongod
+        ```bash
+        sudo systemctl start mongod
         ```
 
 === "Command line"
 
-    ```{.bash data-prompt="$"}
-    $ mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
+    ```bash
+    mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
     'oidcIdentityProviders=[ {
        "issuer": "https://my.keycloak.org:8443/realms/mongodb",
        "audience": "mongodb-client",
@@ -192,13 +192,13 @@ db.getSiblingDB("$external").createUser({
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows auth-code
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows auth-code
     ```
 
 2. You will be redirected to the Keycloak login page in your web browser. 
 3. Log in with your credentials.
-4. Upon successful authentication, you will see a confirmation message. In your `mongo` client, you should see the output as follows:
+4. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
     ```{.text .no-copy}
     Using MongoDB:      {{release}}
@@ -213,8 +213,8 @@ db.getSiblingDB("$external").createUser({
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows device-auth
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcFlows device-auth
     ```
 
     ??? example "Sample output"
@@ -227,7 +227,7 @@ db.getSiblingDB("$external").createUser({
 
 2. Open the URL in your web browser and enter the code displayed in the terminal.
 3. Approve the sign in request.
-4. Upon successful authentication, you will see a confirmation message. In your `mongo` client, you should see the output as follows:
+4. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
     ```{.text .no-copy}
     Using MongoDB:      {{release}}

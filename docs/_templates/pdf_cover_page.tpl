@@ -1,12 +1,12 @@
 <!--<h1>'{{ config.site_name }}'</h1>-->
 {{ config.extra.added_key }}
 <p>
-<img src="_images/Percona_Logo_Color.png" />
+<img src="_images/Percona_Color_Dark.svg" alt="Percona logo" />
 </p>
-<h1>Server for MongoDB 8.0.12-4</h1>
+<h1>Server for MongoDB 8.0.38-16</h1>
 {% if config.site_description %}
 <h1>{{ config.site_description }}</h1>
 {% endif %} 
-<h2>8.0.12-4 (August 21, 2025)</h2>
+<h2>8.0.38-16 (November 13, 2026)</h2>
 <br>
 <br>

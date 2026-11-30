@@ -17,7 +17,7 @@ The setup process consists of three main stages:
 
 Before you start, ensure you have the following:
 
-1. Percona Server for MongoDB Pro 8.0.12-4 and higher
+1. Percona Server for MongoDB 8.0.12-4 and higher
 2. Ping Identity account with the active subscription
 
 ## Identity provider setup
@@ -120,14 +120,14 @@ The following table maps the Ping Identity configuration parameters to the Perco
     
     2. Start or restart Percona Server for MongoDB:
 
-        ```{.bash data-prompt="$"}
-        $ sudo systemctl start mongod
+        ```bash
+        sudo systemctl start mongod
         ```
 
 === "Command line"
 
-    ```{.bash data-prompt="$"}
-    $ mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
+    ```bash
+    mongod --auth --setParameter authenticationMechanisms=MONGODB-OIDC --setParameter \
     'oidcIdentityProviders=[ {
        "issuer": "https://auth.pingone.eu/9f1b3e82-7c45-4a1e-bd62-cc38f7a4e918/as",
        "audience": "01660c90-f988-4220-ad9d-32b60370d32c",
@@ -186,14 +186,14 @@ db.getSiblingDB("$external").createUser({
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcIdTokenAsAccessToken
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcIdTokenAsAccessToken
     ```
 
 2. You will be redirected to the Ping Identity login page in your web browser. 
 3. Log in with your credentials.
 4. Approve the sign in request.
-5. Upon successful authentication, you will see a confirmation message. In your `mongo` client, you should see the output as follows:
+5. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
     ```{.text .no-copy}
     Using MongoDB:      {{release}}
@@ -208,8 +208,8 @@ db.getSiblingDB("$external").createUser({
 
 1. Connect to Percona Server for MongoDB:
 
-    ```{.bash data-prompt="$"}
-    $ mongosh  --authenticationMechanism MONGODB-OIDC --oidcIdTokenAsAccessToken --oidcFlows device-auth
+    ```bash
+    mongosh  --authenticationMechanism MONGODB-OIDC --oidcIdTokenAsAccessToken --oidcFlows device-auth
     ```
 
     ??? example "Sample output"
@@ -222,7 +222,7 @@ db.getSiblingDB("$external").createUser({
 
 2. Open the URL in your web browser and enter the code displayed in the terminal.
 3. Approve the sign in request.
-4. Upon successful authentication, you will see a confirmation message. In your `mongo` client, you should see the output as follows:
+4. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
     ```{.text .no-copy}
     Using MongoDB:      {{release}}

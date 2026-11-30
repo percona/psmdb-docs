@@ -4,7 +4,7 @@ This document describes how to install Percona Server for MongoDB on RPM-based d
 
 !!! note
 
-    Percona Server for MongoDB should work on other RPM-based distributions (for example, Oracle Linux), but it is tested only on platforms listed on the [Percona Software and Platform Lifecycle](https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb) page. 
+    Percona Server for MongoDB should work on other RPM-based distributions (for example, Alma Linux), but it is tested only on platforms listed on the [Percona Software and Platform Lifecycle](https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb) page. 
 
 --8<-- "yum-install.md:1:48"
 
@@ -14,8 +14,8 @@ This document describes how to install Percona Server for MongoDB on RPM-based d
 
      1. List available versions:
 
-         ```{.bash data-prompt="$"}
-         $ sudo yum list percona-server-mongodb --showduplicates
+         ```bash
+         sudo yum list percona-server-mongodb --showduplicates
          ```
 
         Sample output:
@@ -28,8 +28,8 @@ This document describes how to install Percona Server for MongoDB on RPM-based d
 
      2. Install a specific version packages. For example, to install *Percona Server for MongoDB* {{release}}, run the following command:
 
-        ```{.bash data-prompt="$"}
-        $ sudo yum install percona-server-mongodb-{{release}}.el9
+        ```bash
+        sudo yum install percona-server-mongodb-{{release}}.el9
         ```
 
 --8<-- "yum-install.md:74:140"
