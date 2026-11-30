@@ -2,7 +2,7 @@
 
 !!! note "Version added: [8.0.8-3](release_notes/8.0.8-3.md)"
 
-Integrating Percona Server for MongoDB Pro with [Imperva Data Security Fabric (DSF) :octicons-link-external-16:](https://www.thalestct.com/imperva-data-security-fabric/) by Thales enables enterprise-grade auditing, monitoring, and behavioral analytics for sensitive data activity.
+Integrating Percona Server for MongoDB with [Imperva Data Security Fabric (DSF) :octicons-link-external-16:](https://www.thalestct.com/imperva-data-security-fabric/) by Thales enables enterprise-grade auditing, monitoring, and behavioral analytics for sensitive data activity.
 
 Data Security Fabric (DSF) includes three core components:
 
@@ -16,11 +16,11 @@ Together, these components provide continuous compliance coverage, rapid breach 
 
 Percona Server for MongoDB uses native audit logging that captures detailed user actions, administrative events, and query operations. These audit logs are ingested into the Imperva DSF Hub, where they are normalized, stored securely, and analyzed. Administrators can define policies, monitor activity, and trigger alerts based on access behavior. 
 
-Audit logs can be enriched with the debug symbols available in Percona Server for MongoDB Pro. This enrichment enhances event parsing, improves context accuracy, and supports deep operational visibility.
+Audit logs can be enriched with debug symbols. This enrichment enhances event parsing, improves context accuracy, and supports deep operational visibility.
 
 !!! note 
 
-    Non Percona Customers can include debug symbols by [building Percona Server for MongoDB from the source code](install/source.md).
+    You can include debug symbols by [building Percona Server for MongoDB from the source code](install/source.md).
 
 
 This integration provides the following benefits:
@@ -32,7 +32,7 @@ This integration provides the following benefits:
 
 ## Version compatibility
 
-* Percona Server for MongoDB Pro starting with versions 6.0.21-18, 7.0.18-11, 8.0.8-3
+* Percona Server for MongoDB starting with versions 6.0.21-18, 7.0.18-11, 8.0.8-3
 * Imperva DSF version 14.9 or later
 
 ## Configuration
