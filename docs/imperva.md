@@ -2,7 +2,7 @@
 
 !!! note "Version added: [8.0.8-3](release_notes/8.0.8-3.md)"
 
-Integrating [Percona Server for MongoDB Pro](psmdb-pro.md) with [Imperva Data Security Fabric (DSF) :octicons-link-external-16:](https://www.thalestct.com/imperva-data-security-fabric/) by Thales enables enterprise-grade auditing, monitoring, and behavioral analytics for sensitive data activity.
+Integrating Percona Server for MongoDB Pro with [Imperva Data Security Fabric (DSF) :octicons-link-external-16:](https://www.thalestct.com/imperva-data-security-fabric/) by Thales enables enterprise-grade auditing, monitoring, and behavioral analytics for sensitive data activity.
 
 Data Security Fabric (DSF) includes three core components:
 
