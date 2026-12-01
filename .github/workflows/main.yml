@@ -45,4 +45,4 @@ jobs:
       - name: Deploy docs
         run: |
           mike deploy 9.0 -b publish -p
-          mike retitle 9.0 "9.0" -b publish -p
+          mike retitle 9.0 "9.0 (Technical Preview)" -b publish -p
