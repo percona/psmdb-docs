@@ -6,7 +6,7 @@ Percona Server for MongoDB {{psmdb_version}} extends [MongoDB Community Edition 
 |------------------------| ------ | -------- |
 | **Storage Engines**    | - [WiredTiger](https://docs.mongodb.org/manual/core/wiredtiger/) (default) <br> - [Percona Memory Engine](inmemory.md) | - [WiredTiger](https://docs.mongodb.org/manual/core/wiredtiger/) (default) <br>- [In-Memory](https://www.mongodb.com/docs/v{{psmdb_version}}/core/inmemory/) (Enterprise only)|
 | **Encryption-at-Rest** | - Key servers = [Hashicorp Vault](vault.md), [KMIP](kmip.md) <br> - Fully open source | - Key server = KMIP <br> - Enterprise only |
-| **Hot Backup**         | [YES](hot-backup.md) (replica set) | NO  |
+| Built-in `createBackup` command | [NO (removed in 9.0.8-1)](hot-backup.md) | NO |
 | **LDAP Authentication**| (legacy) [LDAP authentication with SASL](authentication.md) | Enterprise only |
 | **LDAP Authorization** | [YES](authorization.md)| Enterprise only |
 | **Kerberos Authentication** | [YES](authentication.md)| Enterprise only |
