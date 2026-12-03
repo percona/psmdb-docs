@@ -7,6 +7,7 @@ version: &psmdb_version '9.0'
 psmdb_version: *psmdb_version
 
 mongosh: '2.14.2'
+mongo_tools: '100.20.1'
 year: "2026"
 
 product:
