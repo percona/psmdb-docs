@@ -1214,6 +1214,17 @@ memory to hold the data set, and ensure that the server does not shut down.">
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#how-wiredtiger-settings-apply" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How WiredTiger settings apply
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3016,7 +3027,7 @@ memory to hold the data set, and ensure that the server does not shut down.">
   
   
     <li class="md-nav__item">
-      <a href="release_notes/9.0.8-1.md" class="md-nav__link">
+      <a href="release_notes/9.0.8-1.html" class="md-nav__link">
         
   
   
@@ -3694,6 +3705,17 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#how-wiredtiger-settings-apply" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How WiredTiger settings apply
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3871,6 +3893,161 @@ configuration file (by default, <code>/etc/mongod.conf</code>):</p>
 </div>
 </div>
 </div>
+<h3 id="how-wiredtiger-settings-apply">How WiredTiger settings apply<a class="headerlink" href="#how-wiredtiger-settings-apply" title="Permanent link">¶</a></h3>
+<p>When you select <code>storage.engine: inMemory</code>, Percona Memory Engine inherits most WiredTiger settings.
+Exceptions apply to memory size, statistics logging, and custom configuration strings.</p>
+<p>Use the following configuration rules when you migrate a configuration from MongoDB Enterprise Advanced.</p>
+<h4 id="precedence-rules">Precedence rules<a class="headerlink" href="#precedence-rules" title="Permanent link">¶</a></h4>
+<p><code>storage.inMemory</code> settings take precedence over the corresponding <code>storage.wiredTiger</code> settings.
+For the settings in the table below, when you omit the <code>storage.inMemory</code> option, Percona Memory Engine uses its default and ignores the corresponding WiredTiger value.</p>
+<h4 id="settings-replaced-by-storageinmemory-options">Settings replaced by <code>storage.inMemory</code> options<a class="headerlink" href="#settings-replaced-by-storageinmemory-options" title="Permanent link">¶</a></h4>
+<p>Option names in this table are relative to <code>storage</code>.</p>
+<p>For example, <code>inMemory.engineConfig.inMemorySizeGB</code> means <code>storage.inMemory.engineConfig.inMemorySizeGB</code>.</p>
+<table>
+<thead>
+<tr>
+<th><strong>WiredTiger setting</strong></th>
+<th><strong>Use instead</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>wiredTiger.engineConfig.cacheSizeGB</code></td>
+<td><code>inMemory.engineConfig.inMemorySizeGB</code></td>
+</tr>
+<tr>
+<td><code>wiredTiger.engineConfig.cacheSizePct</code></td>
+<td><code>inMemory.engineConfig.inMemorySizeGB</code></td>
+</tr>
+<tr>
+<td><code>wiredTiger.engineConfig.statisticsLogDelaySecs</code></td>
+<td><code>inMemory.engineConfig.statisticsLogDelaySecs</code></td>
+</tr>
+<tr>
+<td><code>wiredTiger.engineConfig.configString</code></td>
+<td><code>inMemory.engineConfig.configString</code></td>
+</tr>
+<tr>
+<td><code>wiredTiger.collectionConfig.configString</code></td>
+<td><code>inMemory.collectionConfig.configString</code></td>
+</tr>
+<tr>
+<td><code>wiredTiger.indexConfig.configString</code></td>
+<td><code>inMemory.indexConfig.configString</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul>
+<li>
+<p><code>cacheSizePct</code> does not control the Percona Memory Engine memory limit. Set <code>inMemorySizeGB</code> instead.</p>
+</li>
+<li>
+<p>Percona Memory Engine ignores custom configuration strings from <code>storage.wiredTiger</code>.
+  Review each string before you copy the string to the corresponding <code>storage.inMemory</code> option.
+  Percona Memory Engine enforces <code>cache_resident=false</code> for collection and index configuration strings.</p>
+</li>
+</ul>
+</div>
+<h4 id="inherited-settings">Inherited settings<a class="headerlink" href="#inherited-settings" title="Permanent link">¶</a></h4>
+<p>Option names are relative to <code>storage.wiredTiger</code>.</p>
+<p>The following WiredTiger settings apply to Percona Memory Engine:</p>
+<table>
+<thead>
+<tr>
+<th><strong>WiredTiger setting</strong></th>
+<th><strong>Behavior with Percona Memory Engine</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>engineConfig.zstdCompressionLevel</code></td>
+<td>Percona Memory Engine applies this level to the <code>zstd</code> compressor; it only affects collections or indexes that use <code>zstd</code> compression.</td>
+</tr>
+<tr>
+<td><code>engineConfig.directoryForIndexes</code></td>
+<td>Percona Memory Engine records the value in storage metadata.</td>
+</tr>
+<tr>
+<td><code>collectionConfig.blockCompressor</code></td>
+<td>Applies this value as the default block compressor for newly created collections (overridable per collection).</td>
+</tr>
+<tr>
+<td><code>indexConfig.prefixCompression</code></td>
+<td>Applies this value as the default prefix compression for newly created indexes (overridable per index).</td>
+</tr>
+</tbody>
+</table>
+<h4 id="settings-not-used-by-percona-memory-engine">Settings not used by Percona Memory Engine<a class="headerlink" href="#settings-not-used-by-percona-memory-engine" title="Permanent link">¶</a></h4>
+<p>Option names are relative to <code>storage.wiredTiger</code>. Percona Memory Engine ignores these options.</p>
+<p>You can specify the following options:</p>
+<table>
+<thead>
+<tr>
+<th><strong>WiredTiger setting</strong></th>
+<th><strong>Reason</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>engineConfig.journalCompressor</code></td>
+<td>Percona Memory Engine disables journaling.</td>
+</tr>
+<tr>
+<td><code>engineConfig.checkpointSizeMB</code></td>
+<td>Percona Memory Engine disables checkpoints.</td>
+</tr>
+<tr>
+<td><code>engineConfig.liveRestoreSource</code>, <code>engineConfig.liveRestoreThreads</code>, <code>engineConfig.liveRestoreReadSizeMB</code></td>
+<td>Percona Memory Engine does not enable live restore.</td>
+</tr>
+<tr>
+<td><code>engineConfig.maxCacheOverflowFileSizeGB</code></td>
+<td>Deprecated.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="setparameter-settings"><code>setParameter</code> settings<a class="headerlink" href="#setparameter-settings" title="Permanent link">¶</a></h4>
+<p>The following <code>setParameter</code> settings also apply to Percona Memory Engine:</p>
+<ul>
+<li>
+<p><code>wiredTigerSessionMax</code></p>
+</li>
+<li>
+<p><code>wiredTigerEvictionDirtyTargetGB</code></p>
+</li>
+<li>
+<p><code>wiredTigerEvictionDirtyMaxGB</code></p>
+</li>
+<li>
+<p><code>wiredTigerEvictionUpdatesMaxGB</code></p>
+</li>
+</ul>
+<p>Specify these settings in <code>setParameter</code>.</p>
+<details class="example">
+<summary>Example with inherited settings</summary>
+<p>This configuration sets a memory limit of three GB.
+Percona Memory Engine logs statistics every two seconds.
+This configuration specifies inherited compression options for collections and indexes.</p>
+<p>The values are illustrative. Choose a memory limit that fits your data set and available memory.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">storage</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">engine</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">inMemory</span>
+<span class="w">  </span><span class="nt">inMemory</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">engineConfig</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">inMemorySizeGB</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">3</span>
+<span class="w">      </span><span class="nt">statisticsLogDelaySecs</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">  </span><span class="nt">wiredTiger</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">engineConfig</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">zstdCompressionLevel</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">6</span>
+<span class="w">    </span><span class="nt">collectionConfig</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">blockCompressor</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">zstd</span>
+<span class="w">    </span><span class="nt">indexConfig</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">prefixCompression</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</code></pre></div>
+<p>These options do not migrate existing data when you switch from another storage engine.
+Follow the <a href="#switching-storage-engines">storage engine migration procedure</a>.</p>
+</details>
 <h2 id="switching-storage-engines">Switching storage engines<a class="headerlink" href="#switching-storage-engines" title="Permanent link">¶</a></h2>
 <h3 id="considerations">Considerations<a class="headerlink" href="#considerations" title="Permanent link">¶</a></h3>
 <p>If you have data files in your database and want to change to Percona Memory Engine, consider the following:</p>
@@ -4037,7 +4214,7 @@ replica set member or from an imported backup.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="March 13, 2026 12:37:06 UTC">March 13, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 18, 2026 08:51:43 UTC">November 18, 2026</span>
   </span>
 
     

@@ -272,4 +272,8 @@
          <loc>https://docs.percona.com/percona-server-for-mongodb/9.0/release_notes/index.html</loc>
          <lastmod>2026-12-03</lastmod>
     </url>
+    <url>
+         <loc>https://docs.percona.com/percona-server-for-mongodb/9.0/release_notes/9.0.8-1.html</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
 </urlset>
