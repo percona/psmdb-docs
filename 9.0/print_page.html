@@ -7,6 +7,7 @@
 <html lang="en" class="no-js">
   <head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
@@ -27,6 +28,23 @@
       <link rel="icon" href="_images/mongodb-fav.svg">
       <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.2">
     
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'analytics_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'personalization_storage': 'denied',
+      'functionality_storage': 'granted',
+      'security_storage': 'granted',
+      'wait_for_update': 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+  </script>
+  <script src="https://cmp.osano.com/Azqe5vTyLOSbN3OuT/49ad85b5-0418-4794-ab81-7599dddd534c/osano.js"></script>
+  
     
       
         <title>Percona Server for MongoDB documentation - Percona Server for MongoDB 9.0</title>
@@ -93,8 +111,6 @@
 
     
     
-  
-  <script src="https://cmp.osano.com/Azqe5vTyLOSbN3OuT/49ad85b5-0418-4794-ab81-7599dddd534c/osano.js"></script>
   
   
   
@@ -1204,7 +1220,7 @@
   <span class="md-ellipsis">
     
   
-    Hot Backup
+    Back up with Percona Backup for MongoDB
   
 
     
@@ -2873,7 +2889,7 @@
   
   
     <li class="md-nav__item">
-      <a href="release_notes/9.0.8-1.md" class="md-nav__link">
+      <a href="release_notes/9.0.8-1.html" class="md-nav__link">
         
   
   
@@ -3857,6 +3873,17 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#release_notes-9.0.8-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Percona Server for MongoDB 9.0.8-1 (2026-12-03)
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -4001,7 +4028,12 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 <h1>Documentation</h1>
  
 <br>
-<br></section><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">Home</a></li><li><a href="#get-help">Get help from Percona</a></li><li><a href="#section-3">Get started</a><ul><li><a href="#install-index">Quickstart guides</a></li><li><a href="#section-3-2">Infrastructure requirements</a></li><li><a href="#section-3-3">1. Install</a></li><li><a href="#connect">2. Connect to Percona Server for MongoDB</a></li><li><a href="#crud">3. Manipulate data in Percona Server for MongoDB</a></li><li><a href="#what-next">4. What's next?</a></li></ul></li><li><a href="#section-4">Features</a><ul><li><a href="#comparison">Feature comparison with MongoDB</a></li><li><a href="#section-4-2">Storage</a></li><li><a href="#section-4-3">Backup</a></li><li><a href="#section-4-4">Authentication</a></li><li><a href="#section-4-5">Encryption</a></li><li><a href="#fcbis">File copy based initial sync</a></li><li><a href="#audit-logging">Auditing</a></li><li><a href="#rate-limit">Profiling rate limit</a></li><li><a href="#log-redaction">Log redaction</a></li><li><a href="#ngram-full-text-search">Additional text search algorithm - ngram</a></li></ul></li><li><a href="#section-5">Administration</a><ul><li><a href="#set-parameter">Tune parameters</a></li><li><a href="#log-rotation">Log rotation in Percona Server for MongoDB</a></li><li><a href="#section-5-3">Connect from an external network</a></li><li><a href="#mongos-config">Configure a systemd unit file for mongos</a></li><li><a href="#section-5-5">Upgrade</a></li><li><a href="#install-uninstall">Uninstall Percona Server for MongoDB</a></li></ul></li><li><a href="#section-6">Release notes</a><ul><li><a href="#release_notes-index">Release notes index</a></li></ul></li><li><a href="#faq">FAQ</a></li><li><a href="#section-8">Reference</a><ul><li><a href="#sbom">Software Bill of Materials (SBOM)</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#telemetry">Telemetry and data collection</a></li><li><a href="#code-of-conduct">Code of conduct</a></li><li><a href="#copyright">Copyright and licensing information</a></li><li><a href="#trademark-policy">Trademark policy</a></li></ul></li><li><a href="#lifecycle">Percona Software and Platform Lifecycle</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><html><head></head><body><h1 id="index-percona-server-for-mongodb-90-documentation">Percona Server for MongoDB 9.0 documentation<a class="headerlink" href="#index-percona-server-for-mongodb-90-documentation" title="Permanent link">¶</a></h1>
+<br></section><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">Home</a></li><li><a href="#get-help">Get help from Percona</a></li><li><a href="#section-3">Get started</a><ul><li><a href="#install-index">Quickstart guides</a></li><li><a href="#section-3-2">Infrastructure requirements</a></li><li><a href="#section-3-3">1. Install</a></li><li><a href="#connect">2. Connect to Percona Server for MongoDB</a></li><li><a href="#crud">3. Manipulate data in Percona Server for MongoDB</a></li><li><a href="#what-next">4. What's next?</a></li></ul></li><li><a href="#section-4">Features</a><ul><li><a href="#comparison">Feature comparison with MongoDB</a></li><li><a href="#section-4-2">Storage</a></li><li><a href="#section-4-3">Backup</a></li><li><a href="#section-4-4">Authentication</a></li><li><a href="#section-4-5">Encryption</a></li><li><a href="#fcbis">File copy based initial sync</a></li><li><a href="#audit-logging">Auditing</a></li><li><a href="#rate-limit">Profiling rate limit</a></li><li><a href="#log-redaction">Log redaction</a></li><li><a href="#ngram-full-text-search">Additional text search algorithm - ngram</a></li></ul></li><li><a href="#section-5">Administration</a><ul><li><a href="#set-parameter">Tune parameters</a></li><li><a href="#log-rotation">Log rotation in Percona Server for MongoDB</a></li><li><a href="#section-5-3">Connect from an external network</a></li><li><a href="#mongos-config">Configure a systemd unit file for mongos</a></li><li><a href="#section-5-5">Upgrade</a></li><li><a href="#install-uninstall">Uninstall Percona Server for MongoDB</a></li></ul></li><li><a href="#section-6">Release notes</a><ul><li><a href="#release_notes-index">Release notes index</a></li><li><a href="#release_notes-9.0.8-1">Percona Server for MongoDB 9.0.8-1 (2026-12-03)</a></li></ul></li><li><a href="#faq">FAQ</a></li><li><a href="#section-8">Reference</a><ul><li><a href="#sbom">Software Bill of Materials (SBOM)</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#telemetry">Telemetry and data collection</a></li><li><a href="#code-of-conduct">Code of conduct</a></li><li><a href="#copyright">Copyright and licensing information</a></li><li><a href="#trademark-policy">Trademark policy</a></li></ul></li><li><a href="#lifecycle">Percona Software and Platform Lifecycle</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><html><head></head><body><h1 id="index-percona-server-for-mongodb-90-documentation">Percona Server for MongoDB 9.0 documentation<a class="headerlink" href="#index-percona-server-for-mongodb-90-documentation" title="Permanent link">¶</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">Technical Preview</p>
+<p>Percona Server for MongoDB 9.0.8-1 is available as a technical preview.</p>
+<p>We recommend that early adopters use this release for testing purposes only and not in production environments.</p>
+</div>
 <p>Percona Server for MongoDB is an enhanced, fully compatible, source available, drop-in replacement
 for MongoDB 9.0 Community Edition with <a href="#comparison">enterprise-grade features</a>.</p>
 <p><a href="#install-upgrade-from-mongodb">To migrate to Percona Server for MongoDB</a> requires no changes to MongoDB applications or code.</p>
@@ -4022,7 +4054,8 @@ for MongoDB 9.0 Community Edition with <a href="#comparison">enterprise-grade fe
 </div>
 <div data-banner="data-banner">
 <h3 class="title" id="index-backup-and-restore"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-9 9H0l4 4 4-4H5a7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7c-1.5 0-2.91-.5-4.06-1.3L6.5 19.14A9.1 9.1 0 0 0 12 21a9 9 0 0 0 9-9 9 9 0 0 0-9-9m2 9a2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2"></path></svg></span> Backup and restore<a class="headerlink" href="#index-backup-and-restore" title="Permanent link">¶</a></h3>
-<p>Make enterprise-level backups and restores with guaranteed data consistency using Percona Backup for MongoDB (PBM). Or, create physical backups on a running server using the built-in <a href="#hot-backup">hot backup</a> functionality. </p>
+<p>Use Percona Backup for MongoDB (PBM) for consistent backups and restores of replica sets and sharded clusters.
+See <a href="#hot-backup">Backup workflow after <code>createBackup</code> removal</a> for prerequisites.</p>
 <p><a class="md-button" href="https://docs.percona.com/percona-backup-mongodb/installation.html">Get started with PBM <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg></span></a></p>
 </div>
 <div data-banner="data-banner">
@@ -5631,7 +5664,9 @@ test&gt;
 <p>Protecting your data from unauthorized access is crucial. Introducing data-at-rest encryption helps protect sensitive information when it is stored on storage devices, such as hard drives, solid-state drives, or other types of persistent storage. Percona Server for MongoDB is integrated with several external key managers.</p>
 <p><a class="md-button" href="#data-at-rest-encryption">Data-at-rest encryption <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg></span></a> </p>
 <h2 aria-level="3" id="what-next-backup-and-restore">Backup and restore<a class="headerlink" href="#what-next-backup-and-restore" title="Permanent link">¶</a></h2>
-<p>Protect your database against data loss by implementing a backup strategy. You can either use the built-in <a href="#hot-backup">hot backup feature</a> or consider deploying Percona Backup for MongoDB - an open source solution for making consistent backups and restores in sharded clusters and replica sets.</p>
+<p>Protect your database against data loss with a backup strategy.
+Use Percona Backup for MongoDB (PBM) for consistent backups and restores of replica sets and sharded clusters.
+See <a href="#hot-backup">Backup workflow after <code>createBackup</code> removal</a> for prerequisites.</p>
 <p><a class="md-button" href="https://docs.percona.com/percona-backup-mongodb/installation.html">Percona Backup for MongoDB <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg></span></a></p>
 <h2 aria-level="3" id="what-next-monitoring">Monitoring<a class="headerlink" href="#what-next-monitoring" title="Permanent link">¶</a></h2>
 <p>Get insights into the database health and performance using Percona Monitoring and Management (PMM) - an open-source database monitoring, management, and observability solution for MySQL, PostgreSQL, and MongoDB. It allows you to observe the health of your database systems, explore new patterns in their behavior, troubleshoot them and perform database management operations </p>
@@ -5660,8 +5695,8 @@ test&gt;
 <td>- Key server = KMIP <br> - Enterprise only</td>
 </tr>
 <tr>
-<td><strong>Hot Backup</strong></td>
-<td><a href="#hot-backup">YES</a> (replica set)</td>
+<td>Built-in <code>createBackup</code> command</td>
+<td><a href="#hot-backup">NO (removed in 9.0.8-1)</a></td>
 <td>NO</td>
 </tr>
 <tr>
@@ -6092,241 +6127,31 @@ value for the <code>storage.engine</code> variable. Set the engine-specific sett
 <p>Using <a href="#data-at-rest-encryption">Data at Rest Encryption</a> means using the same <code>storage.\*</code>
 configuration options as for <a href="https://docs.mongodb.org/manual/core/wiredtiger/">WiredTiger</a>. To change from normal to <a href="#data-at-rest-encryption">Data at Rest Encryption</a> mode or backward, you must clean up the <code>dbPath</code> data directory, just as if you change the storage engine. This is because <code>mongod</code> cannot convert the data files to an encrypted format <strong>in place</strong>. It
 must get the document data again, either via the initial sync from another
-replica set member or from an imported backup.</p></body></html></section></section><section class='print-page md-section' id='section-4-3' heading-number='4.3'><h1 aria-level="2">Backup<a class='headerlink' href='#section-4-3' title='Permanent link'></a></h1><section class="print-page" id="hot-backup" heading-number="4.3.1"><html><head></head><body><h1 aria-level="3" id="hot-backup-hot-backup">Hot backup<a class="headerlink" href="#hot-backup-hot-backup" title="Permanent link">¶</a></h1>
-<p>Percona Server for MongoDB includes an integrated open source hot backup system for the default
-<a href="https://docs.mongodb.org/manual/core/wiredtiger/">WiredTiger</a> storage engine.  It creates a physical data backup on a running
-server without notable performance and operating degradation.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Hot backups are done on <code>mongod</code> servers independently, without synchronizing them across replica set members and shards in a cluster. To ensure data consistency during backups and restores, we recommend using <a href="https://docs.percona.com/percona-backup-mongodb/index.html">Percona Backup for MongoDB</a>.</p>
-</div>
-<h2 aria-level="4" id="hot-backup-make-a-backup">Make a backup<a class="headerlink" href="#hot-backup-make-a-backup" title="Permanent link">¶</a></h2>
-<p class="power-number">To take a hot backup of the database in your current <code>dbpath</code>, do the following:</p>
+replica set member or from an imported backup.</p></body></html></section></section><section class='print-page md-section' id='section-4-3' heading-number='4.3'><h1 aria-level="2">Backup<a class='headerlink' href='#section-4-3' title='Permanent link'></a></h1><section class="print-page" id="hot-backup" heading-number="4.3.1"><html><head></head><body><h1 aria-level="3" id="hot-backup-back-up-with-percona-backup-for-mongodb">Back up with Percona Backup for MongoDB<a class="headerlink" href="#hot-backup-back-up-with-percona-backup-for-mongodb" title="Permanent link">¶</a></h1>
+<p>Percona Server for MongoDB 9.0.8-1 removes the built-in <code>createBackup</code> command.
+Use <a href="https://docs.percona.com/percona-backup-mongodb/latest/index.html">Percona Backup for MongoDB (PBM)</a> instead.</p>
+<h2 aria-level="4" id="hot-backup-prepare-your-backup-workflow">Prepare your backup workflow<a class="headerlink" href="#hot-backup-prepare-your-backup-workflow" title="Permanent link">¶</a></h2>
+<p>Before you upgrade to Percona Server for MongoDB 9.0, replace <code>createBackup</code> calls in scripts and scheduled jobs.
+The removal applies to all <code>createBackup</code> destinations: local directories, archive files, and S3-compatible storage.</p>
+<p>PBM supports consistent backups and restores for replica sets and sharded clusters.
+PBM does not support standalone MongoDB instances.
+For deployment requirements, see <a href="https://docs.percona.com/percona-backup-mongodb/latest/details/deployments.html">Supported MongoDB deployments</a>.</p>
+<p class="power-number">To prepare your PBM backup workflow:</p>
 <ol>
 <li>
-<p>Provide access to the backup directory for the <code>mongod</code> user:</p>
-<div class="highlight" id="hot-backup-__highlight_1"><pre><span></span><code>sudo<span class="w"> </span>chown<span class="w"> </span>mongod:mongod<span class="w"> </span>&lt;backupDir&gt;
-</code></pre></div>
+<p>Check the <a href="https://docs.percona.com/percona-backup-mongodb/latest/details/versions.html">PBM compatibility matrix</a> for support for your server version and backup type.</p>
 </li>
 <li>
-<p>Run the <code>createBackup</code> command as administrator on the <code>admin</code> database and specify the backup directory.</p>
-<div class="highlight" id="hot-backup-__highlight_2"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">admin</span>
-<span class="nx">switched</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="nx">db</span><span class="w"> </span><span class="nx">admin</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">backupDir</span><span class="o">:</span><span class="w"> </span><span class="s2">"&lt;backup_data_path&gt;"</span><span class="p">})</span>
-<span class="p">{</span><span class="w"> </span><span class="s2">"ok"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="p">}</span>
-</code></pre></div>
-</li>
-</ol>
-<p>The backup taken is the snapshot of the <code>mongod</code> server’s <code>dataDir</code> at the moment of the <code>createBackup</code> command start.</p>
-<p>If the backup was successful, you should receive an <code>{ "ok" : 1 }</code> object.
-If there was an error, you will receive a failing <code>ok</code> status
-with the error message, for example:</p>
-<div class="highlight" id="hot-backup-__highlight_3"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">backupDir</span><span class="o">:</span><span class="w"> </span><span class="s2">""</span><span class="p">})</span>
-<span class="p">{</span><span class="w"> </span><span class="s2">"ok"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="s2">"errmsg"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s2">"Destination path must be absolute"</span><span class="w"> </span><span class="p">}</span>
-</code></pre></div>
-<h2 aria-level="4" id="hot-backup-save-a-backup-to-a-tar-archive">Save a backup to a TAR archive<a class="headerlink" href="#hot-backup-save-a-backup-to-a-tar-archive" title="Permanent link">¶</a></h2>
-<p>To save a backup as a <em>tar</em> archive, use the <code>archive</code> field to
-specify the destination path:</p>
-<div class="highlight" id="hot-backup-__highlight_4"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">admin</span>
-<span class="p">...</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">archive</span><span class="o">:</span><span class="w"> </span><span class="o">&lt;</span><span class="nx">path_to_archive</span><span class="o">&gt;</span><span class="p">.</span><span class="nx">tar</span><span class="w"> </span><span class="p">})</span>
-</code></pre></div>
-<h2 aria-level="4" id="hot-backup-streaming-hot-backups-to-a-remote-destination">Streaming hot backups to a remote destination<a class="headerlink" href="#hot-backup-streaming-hot-backups-to-a-remote-destination" title="Permanent link">¶</a></h2>
-<p><em>Percona Server for MongoDB</em> enables uploading hot backups to an <a href="https://aws.amazon.com/s3/">Amazon S3</a> or a compatible storage service, such
-as <a href="https://min.io/">MinIO</a>.</p>
-<p>This method requires that you provide the <em>bucket</em> field in the <em>s3</em> object:</p>
-<div class="highlight" id="hot-backup-__highlight_5"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">admin</span>
-<span class="p">...</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup20240510"</span><span class="p">,</span><span class="w"> </span><span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="o">&lt;</span><span class="nx">some_optional_path</span><span class="o">&gt;</span><span class="p">}</span><span class="w"> </span><span class="p">})</span>
-</code></pre></div>
-<p>In addition to the mandatory <code>bucket</code> field, the <code>s3</code> object may contain the following fields:</p>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Type</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>bucket</td>
-<td>string</td>
-<td>The only mandatory field. Names are subject to restrictions described in the <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html">Bucket Restrictions and Limitations section of Amazon S3 documentation</a></td>
-</tr>
-<tr>
-<td>path</td>
-<td>string</td>
-<td>The virtual path inside the specified bucket where the backup will be created. If the <code>path</code> is not specified, then the backup is created in the root of the bucket. If there are any objects under the specified path, the backup will not be created and an error will be reported.</td>
-</tr>
-<tr>
-<td>endpoint</td>
-<td>string</td>
-<td>The endpoint address and port - mainly for AWS S3 compatible servers such as the <em>MinIO</em> server. For a local MinIO server, this can be “127.0.0.1:9000”. For AWS S3 this field can be omitted.</td>
-</tr>
-<tr>
-<td>scheme</td>
-<td>string</td>
-<td>“HTTP” or “HTTPS” (default). For a local MinIO server started with the <em>minio server</em> command this should field should contain <em>HTTP</em>.</td>
-</tr>
-<tr>
-<td>useVirtualAddressing</td>
-<td>bool</td>
-<td>The style of addressing buckets in the URL. By default ‘true’. For MinIO servers, set this field to <strong>false</strong>. For more information, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/VirtualHosting.html">Virtual Hosting of Buckets</a> in the Amazon S3 documentation.</td>
-</tr>
-<tr>
-<td>region</td>
-<td>string</td>
-<td>The name of an AWS region. The default region is <strong>US_EAST_1</strong>. For more information see <a href="https://docs.aws.amazon.com/general/latest/gr/rande.html">AWS Service Endpoints</a> in the Amazon S3 documentation.</td>
-</tr>
-<tr>
-<td>profile</td>
-<td>string</td>
-<td>The name of a credentials profile in the <em>credentials</em> configuration file. If not specified, the profile named <strong>default</strong> is used.</td>
-</tr>
-<tr>
-<td>accessKeyId</td>
-<td>string</td>
-<td>The access key id</td>
-</tr>
-<tr>
-<td>secretAccessKey</td>
-<td>string</td>
-<td>The secret access key</td>
-</tr>
-</tbody>
-</table>
-<h3 aria-level="5" id="hot-backup-credentials">Credentials<a class="headerlink" href="#hot-backup-credentials" title="Permanent link">¶</a></h3>
-<p>If the user provides the <em>access key id</em> and the <em>secret access key</em> parameters,
-these are used as credentials.</p>
-<p>If the <em>access key id</em> parameter is not specified then the credentials are loaded from
-the credentials configuration file. By default, it is <code>~/.aws/credentials</code>.</p>
-<h4 aria-level="6" id="hot-backup-example-credentials-file">Example credentials file<a class="headerlink" href="#hot-backup-example-credentials-file" title="Permanent link">¶</a></h4>
-<div class="highlight" id="hot-backup-__highlight_6"><span class="filename">~/.aws/credentials</span><pre><span></span><code>[default]
-aws_access_key_id = ABC123XYZ456QQQAAAFFF
-aws_secret_access_key = zuf+secretkey0secretkey1secretkey2
-[localminio]
-aws_access_key_id = ABCABCABCABC55566678
-aws_secret_access_key = secretaccesskey1secretaccesskey2secretaccesskey3
-</code></pre></div>
-<h3 aria-level="5" id="hot-backup-examples">Examples<a class="headerlink" href="#hot-backup-examples" title="Permanent link">¶</a></h3>
-<p><strong>Backup in root of bucket on local instance of MinIO server</strong></p>
-<div class="highlight" id="hot-backup-__highlight_7"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w">  </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup20190901500"</span><span class="p">,</span>
-<span class="nx">scheme</span><span class="o">:</span><span class="w"> </span><span class="s2">"HTTP"</span><span class="p">,</span>
-<span class="nx">endpoint</span><span class="o">:</span><span class="w"> </span><span class="s2">"127.0.0.1:9000"</span><span class="p">,</span>
-<span class="nx">useVirtualAddressing</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
-<span class="nx">profile</span><span class="o">:</span><span class="w"> </span><span class="s2">"localminio"</span><span class="p">}})</span>
-</code></pre></div>
-<p><strong>Backup on MinIO testing server with the default credentials profile</strong></p>
-<p>The following command creates a backup under the virtual path  “year2019/day42” in the <code>backup</code> bucket:</p>
-<div class="highlight" id="hot-backup-__highlight_8"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w">  </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup"</span><span class="p">,</span>
-<span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="s2">"year2019/day42"</span><span class="p">,</span>
-<span class="nx">endpoint</span><span class="o">:</span><span class="w"> </span><span class="s2">"sandbox.min.io:9000"</span><span class="p">,</span>
-<span class="nx">useVirtualAddressing</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">}})</span>
-</code></pre></div>
-<p><strong>Backup on AWS S3 service using default settings</strong></p>
-<div class="highlight" id="hot-backup-__highlight_9"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w">  </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup"</span><span class="p">,</span><span class="w"> </span><span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="s2">"year2019/day42"</span><span class="p">}})</span>
-</code></pre></div>
-<div class="admonition admonition">
-<p class="admonition-title">See also</p>
-<p>AWS Documentation: <a href="https://docs.aws.amazon.com/sdk-for-cpp/v1/developer-guide/credentials.html">Providing AWS Credentials</a></p>
-</div>
-<h2 aria-level="4" id="hot-backup-restoring-data-from-backup">Restoring data from backup<a class="headerlink" href="#hot-backup-restoring-data-from-backup" title="Permanent link">¶</a></h2>
-<h3 aria-level="5" id="hot-backup-on-a-standalone-server">On a standalone server<a class="headerlink" href="#hot-backup-on-a-standalone-server" title="Permanent link">¶</a></h3>
-<p>To restore your database on a standalone server, stop the <code>mongod</code> service, clean out the data directory and copy files from the backup directory to the data directory. The <code>mongod</code> user requires access to those files to start the service. Therefore, make the <code>mongod</code> user the owner of the data directory and all files and subdirectories under it, and restart the <code>mongod</code> service.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>If you try to restore the node into the existing replica set and there is more recent data, the restored node detects that it is out of date with the other replica set members, deletes the data and makes an initial sync.</p>
-</div>
-<p>Run the following commands as root or by using the <code>sudo</code> command</p>
-<ol>
-<li>
-<p>Stop the <code>mongod</code> service</p>
-<div class="highlight" id="hot-backup-__highlight_10"><pre><span></span><code>systemctl<span class="w"> </span>stop<span class="w"> </span>mongod
-</code></pre></div>
+<p>Follow the <a href="https://docs.percona.com/percona-backup-mongodb/latest/installation.html">PBM quickstart</a> for PBM installation and configuration.</p>
 </li>
 <li>
-<p>Clean out the data directory</p>
-<div class="highlight" id="hot-backup-__highlight_11"><pre><span></span><code>rm<span class="w"> </span>-rf<span class="w"> </span>/var/lib/mongodb/*
-</code></pre></div>
+<p>Choose a <a href="https://docs.percona.com/percona-backup-mongodb/latest/features/backup-types.html">backup type</a> that meets your backup and restore requirements.</p>
 </li>
 <li>
-<p>Copy backup files</p>
-<div class="highlight" id="hot-backup-__highlight_12"><pre><span></span><code>cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
+<p>Replace <code>createBackup</code> calls with the corresponding PBM backup workflow.</p>
 </li>
 <li>
-<p>Grant permissions to data files for the <code>mongod</code> user</p>
-<div class="highlight" id="hot-backup-__highlight_13"><pre><span></span><code>chown<span class="w"> </span>-R<span class="w"> </span>mongod:mongod<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
-</li>
-<li>
-<p>Start the <code>mongod</code> service</p>
-<div class="highlight" id="hot-backup-__highlight_14"><pre><span></span><code>systemctl<span class="w"> </span>start<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-</ol>
-<h3 aria-level="5" id="hot-backup-in-a-replica-set">In a replica set<a class="headerlink" href="#hot-backup-in-a-replica-set" title="Permanent link">¶</a></h3>
-<p>The recommended way to restore the replica set from a backup is to restore it into a standalone node and then initiate it as the first member of a new replica set.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>If you try to restore the node into the existing replica set and there is more recent data, the restored node detects that it is out of date with the other replica set members, deletes the data and makes an initial sync.</p>
-</div>
-<p>Run the following commands as root or by using the <strong>sudo</strong> command</p>
-<ol>
-<li>
-<p>Stop the <code>mongod</code> service:</p>
-<div class="highlight" id="hot-backup-__highlight_15"><pre><span></span><code>systemctl<span class="w"> </span>stop<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-<li>
-<p>Clean the data directory and then copy the files from the backup directory to your data directory. Assuming that the data directory is <code>/var/lib/mongodb/</code>, use the following commands:</p>
-<div class="highlight" id="hot-backup-__highlight_16"><pre><span></span><code>rm<span class="w"> </span>-rf<span class="w"> </span>/var/lib/mongodb/*
-cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
-</li>
-<li>
-<p>Grant permissions to the data files for the <code>mongod</code> user</p>
-<div class="highlight" id="hot-backup-__highlight_17"><pre><span></span><code>chown<span class="w"> </span>-R<span class="w"> </span>mongod:mongod<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
-</li>
-<li>
-<p>Make sure the replication is disabled in the config file and start the <code>mongod</code> service.</p>
-<div class="highlight" id="hot-backup-__highlight_18"><pre><span></span><code>systemctl<span class="w"> </span>start<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-<li>
-<p>Connect to your standalone node via the <code>mongo</code> shell and drop the local database</p>
-<div class="highlight" id="hot-backup-__highlight_19"><pre><span></span><code><span class="nx">mongo</span>
-<span class="nx">use</span><span class="w"> </span><span class="nx">local</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">dropDatabase</span><span class="p">()</span>
-</code></pre></div>
-</li>
-<li>
-<p>Restart the node with the replication enabled</p>
-<ul>
-<li>
-<p>Shut down the node.</p>
-<div class="highlight" id="hot-backup-__highlight_20"><pre><span></span><code>systemctl<span class="w"> </span>stop<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-<li>
-<p>Edit the configuration file and specify the <code>replication.replSetname</code> option</p>
-</li>
-<li>
-<p>Start the <code>mongod</code> node:</p>
-<div class="highlight" id="hot-backup-__highlight_21"><pre><span></span><code>systemctl<span class="w"> </span>start<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-</ul>
-</li>
-<li>
-<p>Initiate a new replica set</p>
-<div class="highlight" id="hot-backup-__highlight_22"><pre><span></span><code><span class="err">#</span><span class="w"> </span><span class="nx">Start</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">mongosh</span><span class="w"> </span><span class="nx">shell</span>
-<span class="nx">mongosh</span>
-<span class="err">#</span><span class="w"> </span><span class="nx">Initiate</span><span class="w"> </span><span class="nx">a</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">replica</span><span class="w"> </span><span class="nx">set</span>
-<span class="nx">rs</span><span class="p">.</span><span class="nx">initiate</span><span class="p">()</span>
-</code></pre></div>
+<p>Verify backups and restores in a test environment before you upgrade production servers.</p>
 </li>
 </ol></body></html></section><section class="print-page" id="backup-cursor" heading-number="4.3.2"><html><head></head><body><h1 aria-level="3" id="backup-cursor-backupcursor-and-backupcursorextend-aggregation-stages">$backupCursor and $backupCursorExtend aggregation stages<a class="headerlink" href="#backup-cursor-backupcursor-and-backupcursorextend-aggregation-stages" title="Permanent link">¶</a></h1>
 <p><code>$backupCursor</code> and <code>$backupCursorExtend</code> aggregation stages expose the WiredTiger API which allows making consistent backups. Running these stages allows listing and freezing the files so you can copy them without the files being deleted or necessary parts within them being overwritten.</p>
@@ -6563,14 +6388,15 @@ to authenticate the client or reject the request.</li>
 </ol>
 <h3 aria-level="6" id="aws-iam-setup-create-users-in-external-database">Create users in <code>$external</code> database<a class="headerlink" href="#aws-iam-setup-create-users-in-external-database" title="Permanent link">¶</a></h3>
 <p>During the authentication, Percona Server for MongoDB matches the ARN of the <abbr title="Identity Access Management">IAM</abbr> user or role retrieved from <abbr title="Amazon Web Service">AWS</abbr> STS against the user created in the <code>$external</code> database. Thus, the username for this user must include their ARN  and have the following format:</p>
+<p>Use the partition from the ARN that <abbr title="Amazon Web Service">AWS</abbr> returns. GovCloud ARNs use <code>aws-us-gov</code>. China ARNs use <code>aws-cn</code>. Preserve these partition values.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="aws-iam-setup-__tabbed_1_1" name="aws-iam-setup-__tabbed_1" type="radio"><input id="aws-iam-setup-__tabbed_1_2" name="aws-iam-setup-__tabbed_1" type="radio"><div class="tabbed-labels"><label for="aws-iam-setup-__tabbed_1_1">User authentication</label><label for="aws-iam-setup-__tabbed_1_2">Role authentication</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="highlight" id="aws-iam-setup-__highlight_1"><pre><span></span><code>arn:aws:iam::&lt;ARN&gt;:user/&lt;user_name&gt;
+<div class="highlight" id="aws-iam-setup-__highlight_1"><pre><span></span><code>arn:&lt;partition&gt;:iam::&lt;account_id&gt;:user/&lt;user_name&gt;
 </code></pre></div>
 </div>
 <div class="tabbed-block">
-<div class="highlight" id="aws-iam-setup-__highlight_2"><pre><span></span><code>arn:aws:iam::&lt;ARN&gt;:role/&lt;role_name&gt;
+<div class="highlight" id="aws-iam-setup-__highlight_2"><pre><span></span><code>arn:&lt;partition&gt;:iam::&lt;account_id&gt;:role/&lt;role_name&gt;
 </code></pre></div>
 </div>
 </div>
@@ -6591,10 +6417,10 @@ to authenticate the client or reject the request.</li>
 <div class="tabbed-block">
 <div class="highlight" id="aws-iam-setup-__highlight_4"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">$external</span>
 <span class="nx">db</span><span class="p">.</span><span class="nx">createUser</span><span class="p">(</span>
-<span class="w">   </span><span class="p">{</span>
-<span class="w">       </span><span class="nx">user</span><span class="o">:</span><span class="w"> </span><span class="s2">"arn:aws:iam::111111111111:role/myRole"</span><span class="p">,</span>
-<span class="w">       </span><span class="nx">roles</span><span class="o">:</span><span class="w"> </span><span class="p">[{</span><span class="nx">role</span><span class="o">:</span><span class="w"> </span><span class="s2">"read"</span><span class="p">,</span><span class="w"> </span><span class="nx">db</span><span class="o">:</span><span class="w"> </span><span class="s2">"admin"</span><span class="p">}]</span>
-<span class="w">   </span><span class="p">}</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="nx">user</span><span class="o">:</span><span class="w"> </span><span class="s2">"arn:aws:iam::111111111111:role/myRole"</span><span class="p">,</span>
+<span class="w">        </span><span class="nx">roles</span><span class="o">:</span><span class="w"> </span><span class="p">[{</span><span class="nx">role</span><span class="o">:</span><span class="w"> </span><span class="s2">"read"</span><span class="p">,</span><span class="w"> </span><span class="nx">db</span><span class="o">:</span><span class="w"> </span><span class="s2">"admin"</span><span class="p">}]</span>
+<span class="w">    </span><span class="p">}</span>
 <span class="p">)</span>
 </code></pre></div>
 </div>
@@ -11667,7 +11493,7 @@ sudo<span class="w"> </span>chown<span class="w"> </span>-R<span class="w"> </sp
 <div class="no-copy highlight" id="install-upgrade-from-mongodb-__highlight_11"><pre><span></span><code>mongodb-org-shell-9.0.8-1.el9.x86_64
 mongodb-org-database-9.0.8-1.el9.x86_64
 mongodb-org-9.0.8-1.el9.x86_64
-mongodb-database-tools-{{ mongo_tools }}-1.x86_64
+mongodb-database-tools-100.20.1-1.x86_64
 mongodb-org-server-9.0.8-1.el9.x86_64
 mongodb-org-mongos-9.0.8-1.el9.x86_64
 mongodb-org-tools-9.0.8-1.el9.x86_64
@@ -11847,8 +11673,237 @@ sudo<span class="w"> </span>rm<span class="w"> </span>-f<span class="w"> </span>
 </div>
 </div></body></html></section></section><section class='print-page md-section' id='section-6' heading-number='6'><h1>Release notes<a class='headerlink' href='#section-6' title='Permanent link'></a></h1><section class="print-page" id="release_notes-index" heading-number="6.1"><html><head></head><body><h1 aria-level="2" id="release_notes-index-percona-server-for-mongodb-90-release-notes">Percona Server for MongoDB 9.0 release notes<a class="headerlink" href="#release_notes-index-percona-server-for-mongodb-90-release-notes" title="Permanent link">¶</a></h1>
 <ul>
-<li><a href="release_notes/9.0.8-1.md">Percona Server for MongoDB 9.0.8-1 (2026-12-03)</a></li>
-</ul></body></html></section></section><section class="print-page" id="faq" heading-number="7"><html><head></head><body><h1 id="faq-faq">FAQ<a class="headerlink" href="#faq-faq" title="Permanent link">¶</a></h1>
+<li><a href="#release_notes-9.0.8-1">Percona Server for MongoDB 9.0.8-1 (2026-12-03)</a></li>
+</ul></body></html></section><section class="print-page" id="release_notes-9.0.8-1" heading-number="6.2"><html><head></head><body><h1 aria-level="2" id="release_notes-9.0.8-1-percona-server-for-mongodb-908-1-2026-12-03">Percona Server for MongoDB 9.0.8-1 (2026-12-03)<a class="headerlink" href="#release_notes-9.0.8-1-percona-server-for-mongodb-908-1-2026-12-03" title="Permanent link">¶</a></h1>
+<p><a class="md-button" href="#install-index">Installation</a>
+<a class="md-button" href="https://www.mongodb.com/docs/manual/release-notes/9.0-upgrade-standalone/">Upgrade</a></p>
+<div class="admonition warning">
+<p class="admonition-title">Technical Preview</p>
+<p>Percona Server for MongoDB 9.0.8-1 is available as a technical preview.</p>
+<p>We recommend that early adopters use this release for testing purposes only and not in production environments.</p>
+</div>
+<p>We are pleased to announce Percona Server for MongoDB 9.0.8-1, the first release in the 9.0 series. Percona Server for MongoDB is a drop-in replacement for MongoDB Community Edition. The server supports MongoDB Community protocols and drivers and provides <a href="#comparison">enterprise-grade features for free</a>. These features help you meet your organization’s requirements for high availability, reliability, and data security.</p>
+<p>This release includes the improvements and bug fixes from <a href="https://www.mongodb.com/docs/manual/release-notes/9.0/#900---sept-28-2026" target="_blank">MongoDB 9.0.0 Community Edition <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> through <a href="https://www.mongodb.com/docs/manual/release-notes/9.0/#908---nov-10-2026" target="_blank">MongoDB 9.0.8 Community Edition <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-upgrade-considerations">Upgrade considerations<a class="headerlink" href="#release_notes-9.0.8-1-upgrade-considerations" title="Permanent link">¶</a></h2>
+<p>Before you upgrade, read the <a href="https://www.mongodb.com/docs/manual/release-notes/9.0-compatibility/" target="_blank">MongoDB 9.0 compatibility changes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>. Confirm that your drivers support 9.0. Check the following Percona-specific changes:</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-createbackup-command-removed"><code>createBackup</code> command removed<a class="headerlink" href="#release_notes-9.0.8-1-createbackup-command-removed" title="Permanent link">¶</a></h3>
+<p>The <code>createBackup</code> command was deprecated in 8.3.17-5 and no longer exists in 9.0. If your scripts call <code>createBackup</code>, migrate those scripts to <a href="https://docs.percona.com/percona-backup-mongodb/latest/installation.html" target="_blank">Percona Backup for MongoDB <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> before you upgrade.</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-percona-memory-engine-settings">Percona Memory Engine settings<a class="headerlink" href="#release_notes-9.0.8-1-percona-memory-engine-settings" title="Permanent link">¶</a></h3>
+<p>Before you upgrade, review the <a href="#release_notes-9.0.8-1-percona-memory-engine-configuration">Percona Memory Engine configuration changes</a>.</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-aws-iam-role-users-outside-the-commercial-partition">AWS IAM role users outside the commercial partition<a class="headerlink" href="#release_notes-9.0.8-1-aws-iam-role-users-outside-the-commercial-partition" title="Permanent link">¶</a></h3>
+<p>This change affects MONGODB-AWS authentication in AWS GovCloud, China, and other non-commercial partitions. Assumed-role sessions authenticate as the <code>$external</code> user whose name matches the IAM role ARN. Commercial regions use the same authentication behavior. This change has two effects:</p>
+<ul>
+<li>
+<p>Every session of a role can use an existing role ARN user, such as <code>arn:aws-us-gov:iam::&lt;account_id&gt;:role/&lt;role_name&gt;</code>. Check the privileges of these users before you upgrade.</p>
+</li>
+<li>
+<p>Users whose names contain a full STS session ARN no longer match assumed-role sessions. Those users cannot authenticate. Replace those users with role ARN users.</p>
+</li>
+</ul>
+<p>See <a href="#aws-iam-setup">Configure AWS IAM authentication</a> for the user format.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-release-highlights">Release highlights<a class="headerlink" href="#release_notes-9.0.8-1-release-highlights" title="Permanent link">¶</a></h2>
+<h3 aria-level="4" id="release_notes-9.0.8-1-percona-memory-engine-configuration">Percona Memory Engine configuration<a class="headerlink" href="#release_notes-9.0.8-1-percona-memory-engine-configuration" title="Permanent link">¶</a></h3>
+<p>Percona Memory Engine inherits <code>storage.wiredTiger</code> settings, including collection block compression, the Zstandard compression level, and index prefix compression. Memory size, the statistics logging interval, and custom configuration strings always come from <code>storage.inMemory</code>. If you omit one of those settings, Percona Memory Engine uses its own default rather than the WiredTiger value. The engine ignores journaling, checkpoint, and live restore settings, which do not apply to in-memory storage.</p>
+<p>For the full list of inherited, replaced, and ignored settings, see <a href="#inmemory-how-wiredtiger-settings-apply">How WiredTiger settings apply</a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-upstream-improvements">Upstream improvements<a class="headerlink" href="#release_notes-9.0.8-1-upstream-improvements" title="Permanent link">¶</a></h2>
+<p>MongoDB 9.0 includes the following improvements. For the complete list, see <a href="https://www.mongodb.com/docs/manual/release-notes/9.0/" target="_blank">Release Notes for MongoDB 9.0 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-resource-management">Resource management<a class="headerlink" href="#release_notes-9.0.8-1-resource-management" title="Permanent link">¶</a></h3>
+<p>A single query operation has a memory limit. The default limit is one GB or 20% of the memory available to the server process, whichever is greater. Queries that exceed the limit fail with an <code>ExceededMemoryLimit</code> error. You can adjust the limit with <code>internalQueryMaxMemoryUsageBytesPerOperation</code>. The existing 100 MB per-stage limit and spill-to-disk behavior remain unchanged. See <a href="https://www.mongodb.com/docs/manual/core/aggregation-pipeline-limits/" target="_blank">Aggregation pipeline limits <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<p>The server also limits how many multi-document transactions external clients can keep open at once. The default limit is 10,000. You can change the limit with <code>maxConcurrentMultiDocumentTransactions</code>. When the server reaches the limit, additional transactions fail with a <code>TooManyOpenTransactions</code> error.</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-query-controls-and-diagnostics">Query controls and diagnostics<a class="headerlink" href="#release_notes-9.0.8-1-query-controls-and-diagnostics" title="Permanent link">¶</a></h3>
+<p>You can pass <code>querySettings</code> directly to a <code>find</code>, <code>distinct</code>, or <code>aggregate</code> command. These settings apply to that execution only. The cluster does not store these settings. For the same query shape, cluster query settings override command-level settings that specify the same field. With feature compatibility version (FCV) 9.0, you can also set <code>maxTimeMS</code> for a query shape with <code>setQuerySettings</code>. See <a href="https://www.mongodb.com/docs/manual/reference/command/setquerysettings/" target="_blank">Query settings <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<p>Additional diagnostic details include:</p>
+<ul>
+<li>
+<p><code>serverStatus</code> reports query memory usage and change stream cursor activity.</p>
+</li>
+<li>
+<p>Query statistics cover <code>insert</code>, <code>update</code>, and <code>delete</code> commands.</p>
+</li>
+<li>
+<p>During logical initial sync, <code>replSetGetStatus</code> shows the active phase, transfer rate, and attempt history.</p>
+</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.8-1-server-side-javascript">Server-side JavaScript<a class="headerlink" href="#release_notes-9.0.8-1-server-side-javascript" title="Permanent link">¶</a></h3>
+<p><code>$accumulator</code>, <code>$function</code>, and <code>$where</code> are no longer deprecated. These operators run on a WebAssembly-based JavaScript engine with stronger isolation.</p>
+<p>The JavaScript engine evaluates local <code>Date</code> operations in UTC, regardless of the host time zone. Code that calls methods such as <code>getHours()</code> can return different results after the upgrade. Review the <a href="https://www.mongodb.com/docs/manual/release-notes/9.0-compatibility/" target="_blank">JavaScript compatibility changes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> before you upgrade.</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-time-series-collections-and-document-validation">Time series collections and document validation<a class="headerlink" href="#release_notes-9.0.8-1-time-series-collections-and-document-validation" title="Permanent link">¶</a></h3>
+<p>MongoDB stores time series collections as a single namespace. You can rename time series collections with <code>renameCollection</code>. If a database holds more than 5,000 time series collections, expect a longer upgrade. Such databases can also experience write latency spikes during the upgrade.</p>
+<p>The <code>constraint</code> validation level applies your validation rules to every insert and update. This validation level guarantees that every document in the collection satisfies those rules. The guarantee covers existing documents too. See <a href="https://www.mongodb.com/docs/manual/core/schema-validation/specify-validation-level/" target="_blank">Validation levels <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-key-upstream-fixes">Key upstream fixes<a class="headerlink" href="#release_notes-9.0.8-1-key-upstream-fixes" title="Permanent link">¶</a></h2>
+<ul>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-134533">SERVER-134533</a>: Fixed an issue that caused metadata inconsistencies when shard draining started during <code>movePrimary</code>.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-133518">SERVER-133518</a>: Fixed an issue where a hang during step-up blocked a shard from becoming primary after an interrupted chunk operation.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-127745">SERVER-127745</a>: Fixed an issue that caused a resharding deadlock after a quick step-down and step-up of the primary.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-114507">SERVER-114507</a>: Fixed an issue where <code>$out</code> recreated an unsharded output collection on the primary shard instead of its existing shard. The output collection now remains on its existing shard.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-134723">SERVER-134723</a>: Fixed an issue where a newly elected primary crashed when it couldn’t find a sync source for catch-up.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-135249">SERVER-135249</a>: Fixed an issue where change stream metric errors blocked <code>serverStatus</code>.</p>
+</li>
+</ul>
+<p>For the complete list, see the <a href="https://www.mongodb.com/docs/manual/release-notes/9.0-changelog/" target="_blank">MongoDB 9.0 changelog <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-security-fixes-from-upstream-mongodb">Security fixes from upstream MongoDB<a class="headerlink" href="#release_notes-9.0.8-1-security-fixes-from-upstream-mongodb" title="Permanent link">¶</a></h2>
+<p>MongoDB 9.0.8 includes every security fix from the earlier 9.0 patch releases. The following fixes apply to Percona Server for MongoDB. Severity levels follow MongoDB’s CVSS 4.0 ratings.</p>
+<h3 aria-level="4" id="release_notes-9.0.8-1-critical-severity">Critical severity<a class="headerlink" href="#release_notes-9.0.8-1-critical-severity" title="Permanent link">¶</a></h3>
+<ul>
+<li><a href="https://jira.mongodb.org/browse/SERVER-138119">SERVER-138119</a>, <a href="https://jira.mongodb.org/browse/SERVER-138175">SERVER-138175</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-118383">CVE-2026-118383</a>): Fixed an issue that caused a memory error during primary catch-up in replica sets. An unauthenticated attacker could exploit the error to crash replica set members. The error could also enable arbitrary code execution. The error does not affect standalone servers.</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.8-1-high-severity">High severity<a class="headerlink" href="#release_notes-9.0.8-1-high-severity" title="Permanent link">¶</a></h3>
+<ul>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-130431">SERVER-130431</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-96299">CVE-2026-96299</a>): Fixed an issue where an internal aggregation stage lacked an authorization check. An authenticated user with read and write privileges could crash <code>mongos</code>.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-131412">SERVER-131412</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-104004">CVE-2026-104004</a>): Fixed an issue where collection validators could crash the server when an authenticated user inserted a document.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-131411">SERVER-131411</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-104005">CVE-2026-104005</a>): Fixed an issue with authorization for bulk writes routed through <code>mongos</code>. An authenticated user with write access to a regular collection could target internal system namespaces. The router accepted those bulk writes without the required namespace authorization.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-135180">SERVER-135180</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120803">CVE-2026-120803</a>): Fixed an issue that caused a memory error in the <code>$locf</code> window operator. An authenticated user with read and write privileges could exploit the error to expose server memory. The error could also crash <code>mongod</code>.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-130261">SERVER-130261</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120806">CVE-2026-120806</a>): Fixed an issue where role removal left stale role references. Stale role references could grant unintended privileges once a role with the same name was recreated.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-130169">SERVER-130169</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120807">CVE-2026-120807</a>): Fixed an issue where an X.509 cluster membership check could grant internal privileges. Exploitation requires a valid cluster member certificate, specific user lookup conditions, and a non-default cluster authentication configuration.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-132430">SERVER-132430</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120810">CVE-2026-120810</a>): Fixed an issue where an aggregation expression lacked a memory limit. An authenticated user with read privileges could use the expression to exhaust server memory.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-132517">SERVER-132517</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120813">CVE-2026-120813</a>): Fixed an issue with client-side field level encryption (CSFLE) schema parsing. A crafted schema with duplicate keys could cause CSFLE clients to discard encryption metadata. The clients could then store sensitive fields in plaintext.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-133600">SERVER-133600</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120814">CVE-2026-120814</a>): Fixed an issue with privilege checks in sharding operations. A user with shard administration privileges could create a persistent cluster-wide root user.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-134872">SERVER-134872</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120815">CVE-2026-120815</a>): Fixed an issue where the localhost exception could stay active after an <code>$external</code> user was created. An unauthenticated local connection could gain administrative access.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-135655">SERVER-135655</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120817">CVE-2026-120817</a>): Fixed an issue that caused a race condition in geospatial schema validation. Concurrent writes from authenticated users could crash the server.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136285">SERVER-136285</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120821">CVE-2026-120821</a>): Fixed an issue that caused a memory error in aggregation sub-pipelines. An authenticated user with read privileges could exploit the error to crash the server.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136182">SERVER-136182</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120822">CVE-2026-120822</a>): Fixed an issue where <code>applyOps</code> lacked an authorization check. Users with backup and restore privileges could read collections outside their permitted scope. Those users could also relocate collections without the required authorization.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136505">SERVER-136505</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120824">CVE-2026-120824</a>): Fixed an issue that caused a memory error in time series bucket validation. A user with direct write access to buckets could crash the server. The error could also enable arbitrary code execution.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136876">SERVER-136876</a>, <a href="https://jira.mongodb.org/browse/SERVER-136878">SERVER-136878</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120825">CVE-2026-120825</a>): Fixed an issue with privilege checks for nested pipelines in view definitions. Users without read access could see restricted collections. This access includes stored authentication data.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137361">SERVER-137361</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120826">CVE-2026-120826</a>): Fixed an issue with view authorization in sharded clusters. Users with read and write privileges on one database could read another database on the same shard.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-138119">SERVER-138119</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120828">CVE-2026-120828</a>): Fixed an issue that caused unbounded memory growth when clients requested a read timestamp a replica set member never reached. Unauthenticated requests could exhaust memory.</p>
+</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.8-1-medium-severity">Medium severity<a class="headerlink" href="#release_notes-9.0.8-1-medium-severity" title="Permanent link">¶</a></h3>
+<ul>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-132946">SERVER-132946</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-96297">CVE-2026-96297</a>): Fixed an issue that caused a memory error in aggregation when the batch size was <code>0</code>. The error could return unrelated server memory in query results. The error could also crash the server.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-134618">SERVER-134618</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-103965">CVE-2026-103965</a>): Fixed an issue where aggregation rewrites could treat constant values as field references. Those rewrites could expose field values outside the intended output.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-134893">SERVER-134893</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120819">CVE-2026-120819</a>): Fixed an issue that caused a memory error in server-side JavaScript. Users with read privileges could read up to 24 KiB of process memory through <code>$accumulator</code>.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-132279">SERVER-132279</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120809">CVE-2026-120809</a>): Fixed an issue that caused a memory error in time series aggregation. With a non-default query engine setting, an authenticated user could read server memory. The error could also crash the server under those conditions.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-135353">SERVER-135353</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120811">CVE-2026-120811</a>): Fixed an issue that caused a memory error in the query plan cache. Diagnostic output could expose server memory to an authenticated user. The error could also crash the server.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-131961">SERVER-131961</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120812">CVE-2026-120812</a>): Fixed an issue with time series queries. An authenticated user with read privileges could crash the server.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-135737">SERVER-135737</a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-120820">CVE-2026-120820</a>): Fixed an issue that caused unbounded memory use in encrypted field statistics. A user with basic read access could cause the server to retain memory. This memory retention could reduce server performance.</p>
+</li>
+</ul>
+<p>For more details, see the <a href="https://www.mongodb.com/docs/manual/release-notes/9.0-changelog/" target="_blank">MongoDB 9.0 changelog <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> and <a href="https://www.mongodb.com/resources/products/alerts" target="_blank">MongoDB security bulletins <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-known-issues">Known issues<a class="headerlink" href="#release_notes-9.0.8-1-known-issues" title="Permanent link">¶</a></h2>
+<p>These upstream issues are still open in MongoDB 9.0.8:</p>
+<ul>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136226">SERVER-136226</a>: Each node opens at least <code>ShardingTaskExecutorPoolMinSize</code> connections to every config server. These connections can exhaust config server connections. If you use dedicated config servers, check whether <code>ShardingTaskExecutorPoolMinSize</code> exceeds <code>1</code> before you upgrade. If so, set <code>ShardingTaskExecutorPoolMinSizeForConfigServers</code> to <code>1</code>.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-89953">SERVER-89953</a>: At FCV 9.0, <code>listIndexes</code> shows the simple collation explicitly. Some object-document mappers (ODMs) read that as a change and drop and rebuild indexes that haven’t changed. Don’t sync indexes automatically when your application starts. Instead, review the index differences and apply them as a separate deployment step. If you use <a href="https://mongoosejs.com/docs/" target="_blank">Mongoose <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>, upgrade to 9.10.4 or 8.24.5.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136961">SERVER-136961</a>: After an unclean shutdown, a node configured for file copy based initial sync can crash on restart. To recover, restart the node with <code>initialSyncMethod</code> set to <code>logical</code>.</p>
+</li>
+</ul>
+<p>Check <a href="https://www.mongodb.com/docs/manual/release-notes/9.0/#known-issues" target="_blank">MongoDB 9.0 known issues <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> for updates.</p>
+<h2 aria-level="3" id="release_notes-9.0.8-1-changelog">Changelog<a class="headerlink" href="#release_notes-9.0.8-1-changelog" title="Permanent link">¶</a></h2>
+<h3 aria-level="4" id="release_notes-9.0.8-1-features">Features<a class="headerlink" href="#release_notes-9.0.8-1-features" title="Permanent link">¶</a></h3>
+<ul>
+<li><a href="https://perconadev.atlassian.net/browse/PSMDB-2003">PSMDB-2003</a>: Caches LDAP user-to-DN mappings to reduce LDAP lookups during authentication. You can tune the cache with <code>ldapUserToDNCacheTTLSeconds</code> and <code>ldapUserToDNCacheSize</code>.</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.8-1-improvements">Improvements<a class="headerlink" href="#release_notes-9.0.8-1-improvements" title="Permanent link">¶</a></h3>
+<ul>
+<li>
+<p><a href="https://perconadev.atlassian.net/browse/PSMDB-1832">PSMDB-1832</a>: Percona Memory Engine inherits <code>storage.wiredTiger</code> settings, except those that <code>storage.inMemory</code> options replace. See <a href="#inmemory">Percona Memory Engine</a>.</p>
+</li>
+<li>
+<p><a href="https://perconadev.atlassian.net/browse/PSMDB-2038">PSMDB-2038</a>: Adds LDAP user-to-DN cache metrics to <code>serverStatus</code> under <code>ldap.userToDNCache</code>.</p>
+</li>
+<li>
+<p><a href="https://perconadev.atlassian.net/browse/PSMDB-2150">PSMDB-2150</a>, <a href="https://perconadev.atlassian.net/browse/PSMDB-2257">PSMDB-2257</a>: Binary packages, Docker images, and tarballs include a <a href="#sbom">software bill of materials (SBOM)</a>.</p>
+</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.8-1-removed-features">Removed features<a class="headerlink" href="#release_notes-9.0.8-1-removed-features" title="Permanent link">¶</a></h3>
+<ul>
+<li><a href="https://perconadev.atlassian.net/browse/PSMDB-2291">PSMDB-2291</a>: Removes the <code>createBackup</code> command. Use Percona Backup for MongoDB instead.</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.8-1-fixed-bugs">Fixed bugs<a class="headerlink" href="#release_notes-9.0.8-1-fixed-bugs" title="Permanent link">¶</a></h3>
+<ul>
+<li>
+<p><a href="https://perconadev.atlassian.net/browse/PSMDB-1766">PSMDB-1766</a>: Fixed an issue with LDAP user cache invalidation. The server didn’t clear cached <code>$external</code> users at the <code>ldapUserCacheInvalidationInterval</code>, so role changes in LDAP weren’t picked up. See <a href="#authorization-ldap-cache-refresh-parameters">LDAP cache refresh parameters</a>.</p>
+</li>
+<li>
+<p><a href="https://perconadev.atlassian.net/browse/PSMDB-2279">PSMDB-2279</a>: Fixed an issue with MONGODB-AWS authentication for assumed roles in AWS GovCloud, China, and other non-commercial partitions. The server now keeps the ARN’s partition when it maps an assumed-role session to its IAM role.</p>
+</li>
+</ul>
+<h2 aria-level="3" id="release_notes-9.0.8-1-tools-packaged-with-this-release">Tools packaged with this release<a class="headerlink" href="#release_notes-9.0.8-1-tools-packaged-with-this-release" title="Permanent link">¶</a></h2>
+<p>Percona Server for MongoDB packages the following tools:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Tool</strong></th>
+<th><strong>Base version</strong></th>
+<th><strong>Release notes</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MongoDB Shell (<code>mongosh</code>)</td>
+<td>2.14.2</td>
+<td><a href="https://www.mongodb.com/docs/mongodb-shell/changelog/#v2142" target="_blank">Upstream release notes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a></td>
+</tr>
+<tr>
+<td>MongoDB Database Tools</td>
+<td>100.20.1</td>
+<td><a href="https://www.mongodb.com/docs/database-tools/release-notes/dbtools-100.20.0-changelog/#std-label-dbtools-100.20.0-changelog" target="_blank">Upstream release notes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a></td>
+</tr>
+</tbody>
+</table></body></html></section></section><section class="print-page" id="faq" heading-number="7"><html><head></head><body><h1 id="faq-faq">FAQ<a class="headerlink" href="#faq-faq" title="Permanent link">¶</a></h1>
 <h2 id="faq-how-to-check-percona-server-for-mongodb-version">How to check Percona Server for MongoDB version?<a class="headerlink" href="#faq-how-to-check-percona-server-for-mongodb-version" title="Permanent link">¶</a></h2>
 <p>To see which version of Percona Server for MongoDB you are using, check the value of the <code>psmdbVersion</code> key in the output of the <a href="https://docs.mongodb.com/manual/reference/command/buildInfo/#dbcmd.buildInfo">buildInfo</a> database command. If this key does not exist, Percona Server for MongoDB is not installed on the server.</p>
 <h2 id="faq-where-is-the-location-of-the-configuration-and-data-files">Where is the location of the configuration and data files?<a class="headerlink" href="#faq-where-is-the-location-of-the-configuration-and-data-files" title="Permanent link">¶</a></h2>
@@ -12534,6 +12589,7 @@ we will do our very best to be helpful.</p></body></html></section></section><se
 
 
 
+
 </style><style>.md-sidebar--primary, .md-tabs, .md-search, .navbar { display: none !important; }</style>
 
 
@@ -12639,15 +12695,14 @@ we will do our very best to be helpful.</p></body></html></section></section><se
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
-    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["search.highlight", "search.share", "search.suggest", "navigation.top", "navigation.tracking", "navigation.instant", "navigation.instant.progress", "content.tooltips", "content.tabs.link", "content.action.view", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["search.highlight", "search.share", "search.suggest", "navigation.top", "navigation.tracking", "content.tooltips", "content.tabs.link", "content.action.view", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
+
       <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="js/version-select.js"></script>
@@ -12659,5 +12714,21 @@ we will do our very best to be helpful.</p></body></html></section></section><se
         <script src="js/kapa.js"></script>
       
     
+<script
+  id="kapa-widget-script"
+  async
+  data-osano="ESSENTIAL"
+  src="https://widget.kapa.ai/kapa-widget.bundle.js"
+  data-website-id="0e0d55cf-6370-4a6d-a987-96670a7fe935"
+  data-modal-override-open-selector="#ask-percona-ai"
+  data-button-hide="true"
+  data-project-name="Percona"
+  data-modal-title="Percona AI Assistant"
+  font-size="0.875rem"
+  data-modal-disclaimer="The **Percona AI Assistant** helps you find simple, clear answers to your Percona questions using [official documentation](https://docs.percona.com/), resolved [forum posts](https://forums.percona.com/) and [blog posts](https://www.percona.com/blog/). Note, do not enter personal or confidential information. Before using Percona AI assistant, read the [Legal Notice](https://docs.percona.com/percona-server-for-mongodb/9.0/legal-notice.html)."
+  data-modal-example-questions="How do I get started quickly with Percona Server for MongoDB?, How do I install Percona Server for MongoDB?, How do I use Percona Server for MongoDB binaries?, How do I manage backups?"
+  data-project-logo="https://docs.percona.com/percona-server-for-mongodb/9.0/_images/percona-logomark-one-color-dark.png"
+></script>
+
   </body>
 </html>

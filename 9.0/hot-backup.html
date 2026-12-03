@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="en" class="no-js"><head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Percona Server for MongoDB includes an integrated open source hot backup system for the default
-WiredTiger storage engine.  It creates a physical data backup on a running
-server without notable performance and operating degradation.">
+        <meta name="description" content="Percona Server for MongoDB 9.0.8-1 removes the built-in createBackup command.
+Use Percona Backup for MongoDB (PBM) instead.">
       
       
         <meta name="author" content="Percona LLC">
@@ -26,9 +26,26 @@ server without notable performance and operating degradation.">
       <link rel="icon" href="_images/mongodb-fav.svg">
       <meta name="generator" content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.2">
     
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'analytics_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'personalization_storage': 'denied',
+      'functionality_storage': 'granted',
+      'security_storage': 'granted',
+      'wait_for_update': 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+  </script>
+  <script src="https://cmp.osano.com/Azqe5vTyLOSbN3OuT/49ad85b5-0418-4794-ab81-7599dddd534c/osano.js"></script>
+  
     
       
-        <title>Hot Backup - Percona Server for MongoDB 9.0</title>
+        <title>Back up with Percona Backup for MongoDB - Percona Server for MongoDB 9.0</title>
       
     
     
@@ -93,8 +110,6 @@ server without notable performance and operating degradation.">
     
     
   
-  <script src="https://cmp.osano.com/Azqe5vTyLOSbN3OuT/49ad85b5-0418-4794-ab81-7599dddd534c/osano.js"></script>
-  
   
   
                    
@@ -107,7 +122,7 @@ server without notable performance and operating degradation.">
   
   <meta property="og:type" content="website">
   
-  <meta property="og:title" content="Percona Server for MongoDB 9.0 - Hot Backup">
+  <meta property="og:title" content="Percona Server for MongoDB 9.0 - Back up with Percona Backup for MongoDB">
   
   <meta property="og:image" content="https://docs.percona.com/percona-server-for-mongodb/9.0/_images/mongodb.png">
   
@@ -143,7 +158,7 @@ server without notable performance and operating degradation.">
     <div data-md-component="skip">
       
         
-        <a href="#hot-backup" class="md-skip">
+        <a href="#back-up-with-percona-backup-for-mongodb" class="md-skip">
           Skip to content
         </a>
       
@@ -231,7 +246,7 @@ server without notable performance and operating degradation.">
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Hot Backup
+              Back up with Percona Backup for MongoDB
             
           </span>
         </div>
@@ -1217,7 +1232,7 @@ server without notable performance and operating degradation.">
   <span class="md-ellipsis">
     
   
-    Hot Backup
+    Back up with Percona Backup for MongoDB
   
 
     
@@ -1235,7 +1250,7 @@ server without notable performance and operating degradation.">
   <span class="md-ellipsis">
     
   
-    Hot Backup
+    Back up with Percona Backup for MongoDB
   
 
     
@@ -1263,102 +1278,13 @@ server without notable performance and operating degradation.">
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#make-a-backup" class="md-nav__link">
+  <a href="#prepare-your-backup-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Make a backup
+        Prepare your backup workflow
       
     </span>
   </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#save-a-backup-to-a-tar-archive" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Save a backup to a TAR archive
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#streaming-hot-backups-to-a-remote-destination" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Streaming hot backups to a remote destination
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Streaming hot backups to a remote destination">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#credentials" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Credentials
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Examples
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#restoring-data-from-backup" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Restoring data from backup
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Restoring data from backup">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#on-a-standalone-server" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        On a standalone server
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#in-a-replica-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        In a replica set
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -3026,7 +2952,7 @@ server without notable performance and operating degradation.">
   
   
     <li class="md-nav__item">
-      <a href="release_notes/9.0.8-1.md" class="md-nav__link">
+      <a href="release_notes/9.0.8-1.html" class="md-nav__link">
         
   
   
@@ -3671,102 +3597,13 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#make-a-backup" class="md-nav__link">
+  <a href="#prepare-your-backup-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Make a backup
+        Prepare your backup workflow
       
     </span>
   </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#save-a-backup-to-a-tar-archive" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Save a backup to a TAR archive
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#streaming-hot-backups-to-a-remote-destination" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Streaming hot backups to a remote destination
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Streaming hot backups to a remote destination">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#credentials" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Credentials
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Examples
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#restoring-data-from-backup" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Restoring data from backup
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Restoring data from backup">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#on-a-standalone-server" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        On a standalone server
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#in-a-replica-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        In a replica set
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -3805,241 +3642,31 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
   
 
 
-<h1 id="hot-backup">Hot backup<a class="headerlink" href="#hot-backup" title="Permanent link">¶</a></h1>
-<p>Percona Server for MongoDB includes an integrated open source hot backup system for the default
-<a href="https://docs.mongodb.org/manual/core/wiredtiger/">WiredTiger</a> storage engine.  It creates a physical data backup on a running
-server without notable performance and operating degradation.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Hot backups are done on <code>mongod</code> servers independently, without synchronizing them across replica set members and shards in a cluster. To ensure data consistency during backups and restores, we recommend using <a href="https://docs.percona.com/percona-backup-mongodb/index.html">Percona Backup for MongoDB</a>.</p>
-</div>
-<h2 id="make-a-backup">Make a backup<a class="headerlink" href="#make-a-backup" title="Permanent link">¶</a></h2>
-<p class="power-number">To take a hot backup of the database in your current <code>dbpath</code>, do the following:</p>
+<h1 id="back-up-with-percona-backup-for-mongodb">Back up with Percona Backup for MongoDB<a class="headerlink" href="#back-up-with-percona-backup-for-mongodb" title="Permanent link">¶</a></h1>
+<p>Percona Server for MongoDB 9.0.8-1 removes the built-in <code>createBackup</code> command.
+Use <a href="https://docs.percona.com/percona-backup-mongodb/latest/index.html">Percona Backup for MongoDB (PBM)</a> instead.</p>
+<h2 id="prepare-your-backup-workflow">Prepare your backup workflow<a class="headerlink" href="#prepare-your-backup-workflow" title="Permanent link">¶</a></h2>
+<p>Before you upgrade to Percona Server for MongoDB 9.0, replace <code>createBackup</code> calls in scripts and scheduled jobs.
+The removal applies to all <code>createBackup</code> destinations: local directories, archive files, and S3-compatible storage.</p>
+<p>PBM supports consistent backups and restores for replica sets and sharded clusters.
+PBM does not support standalone MongoDB instances.
+For deployment requirements, see <a href="https://docs.percona.com/percona-backup-mongodb/latest/details/deployments.html">Supported MongoDB deployments</a>.</p>
+<p class="power-number">To prepare your PBM backup workflow:</p>
 <ol>
 <li>
-<p>Provide access to the backup directory for the <code>mongod</code> user:</p>
-<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>chown<span class="w"> </span>mongod:mongod<span class="w"> </span>&lt;backupDir&gt;
-</code></pre></div>
+<p>Check the <a href="https://docs.percona.com/percona-backup-mongodb/latest/details/versions.html">PBM compatibility matrix</a> for support for your server version and backup type.</p>
 </li>
 <li>
-<p>Run the <code>createBackup</code> command as administrator on the <code>admin</code> database and specify the backup directory.</p>
-<div class="highlight"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">admin</span>
-<span class="nx">switched</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="nx">db</span><span class="w"> </span><span class="nx">admin</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">backupDir</span><span class="o">:</span><span class="w"> </span><span class="s2">"&lt;backup_data_path&gt;"</span><span class="p">})</span>
-<span class="p">{</span><span class="w"> </span><span class="s2">"ok"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="p">}</span>
-</code></pre></div>
-</li>
-</ol>
-<p>The backup taken is the snapshot of the <code>mongod</code> server’s <code>dataDir</code> at the moment of the <code>createBackup</code> command start.</p>
-<p>If the backup was successful, you should receive an <code>{ "ok" : 1 }</code> object.
-If there was an error, you will receive a failing <code>ok</code> status
-with the error message, for example:</p>
-<div class="highlight"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">backupDir</span><span class="o">:</span><span class="w"> </span><span class="s2">""</span><span class="p">})</span>
-<span class="p">{</span><span class="w"> </span><span class="s2">"ok"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="s2">"errmsg"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s2">"Destination path must be absolute"</span><span class="w"> </span><span class="p">}</span>
-</code></pre></div>
-<h2 id="save-a-backup-to-a-tar-archive">Save a backup to a TAR archive<a class="headerlink" href="#save-a-backup-to-a-tar-archive" title="Permanent link">¶</a></h2>
-<p>To save a backup as a <em>tar</em> archive, use the <code>archive</code> field to
-specify the destination path:</p>
-<div class="highlight"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">admin</span>
-<span class="p">...</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">archive</span><span class="o">:</span><span class="w"> </span><span class="o">&lt;</span><span class="nx">path_to_archive</span><span class="o">&gt;</span><span class="p">.</span><span class="nx">tar</span><span class="w"> </span><span class="p">})</span>
-</code></pre></div>
-<h2 id="streaming-hot-backups-to-a-remote-destination">Streaming hot backups to a remote destination<a class="headerlink" href="#streaming-hot-backups-to-a-remote-destination" title="Permanent link">¶</a></h2>
-<p><em>Percona Server for MongoDB</em> enables uploading hot backups to an <a href="https://aws.amazon.com/s3/">Amazon S3</a> or a compatible storage service, such
-as <a href="https://min.io/">MinIO</a>.</p>
-<p>This method requires that you provide the <em>bucket</em> field in the <em>s3</em> object:</p>
-<div class="highlight"><pre><span></span><code><span class="nx">use</span><span class="w"> </span><span class="nx">admin</span>
-<span class="p">...</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup20240510"</span><span class="p">,</span><span class="w"> </span><span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="o">&lt;</span><span class="nx">some_optional_path</span><span class="o">&gt;</span><span class="p">}</span><span class="w"> </span><span class="p">})</span>
-</code></pre></div>
-<p>In addition to the mandatory <code>bucket</code> field, the <code>s3</code> object may contain the following fields:</p>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Type</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>bucket</td>
-<td>string</td>
-<td>The only mandatory field. Names are subject to restrictions described in the <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html">Bucket Restrictions and Limitations section of Amazon S3 documentation</a></td>
-</tr>
-<tr>
-<td>path</td>
-<td>string</td>
-<td>The virtual path inside the specified bucket where the backup will be created. If the <code>path</code> is not specified, then the backup is created in the root of the bucket. If there are any objects under the specified path, the backup will not be created and an error will be reported.</td>
-</tr>
-<tr>
-<td>endpoint</td>
-<td>string</td>
-<td>The endpoint address and port - mainly for AWS S3 compatible servers such as the <em>MinIO</em> server. For a local MinIO server, this can be “127.0.0.1:9000”. For AWS S3 this field can be omitted.</td>
-</tr>
-<tr>
-<td>scheme</td>
-<td>string</td>
-<td>“HTTP” or “HTTPS” (default). For a local MinIO server started with the <em>minio server</em> command this should field should contain <em>HTTP</em>.</td>
-</tr>
-<tr>
-<td>useVirtualAddressing</td>
-<td>bool</td>
-<td>The style of addressing buckets in the URL. By default ‘true’. For MinIO servers, set this field to <strong>false</strong>. For more information, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/VirtualHosting.html">Virtual Hosting of Buckets</a> in the Amazon S3 documentation.</td>
-</tr>
-<tr>
-<td>region</td>
-<td>string</td>
-<td>The name of an AWS region. The default region is <strong>US_EAST_1</strong>. For more information see <a href="https://docs.aws.amazon.com/general/latest/gr/rande.html">AWS Service Endpoints</a> in the Amazon S3 documentation.</td>
-</tr>
-<tr>
-<td>profile</td>
-<td>string</td>
-<td>The name of a credentials profile in the <em>credentials</em> configuration file. If not specified, the profile named <strong>default</strong> is used.</td>
-</tr>
-<tr>
-<td>accessKeyId</td>
-<td>string</td>
-<td>The access key id</td>
-</tr>
-<tr>
-<td>secretAccessKey</td>
-<td>string</td>
-<td>The secret access key</td>
-</tr>
-</tbody>
-</table>
-<h3 id="credentials">Credentials<a class="headerlink" href="#credentials" title="Permanent link">¶</a></h3>
-<p>If the user provides the <em>access key id</em> and the <em>secret access key</em> parameters,
-these are used as credentials.</p>
-<p>If the <em>access key id</em> parameter is not specified then the credentials are loaded from
-the credentials configuration file. By default, it is <code>~/.aws/credentials</code>.</p>
-<h4 id="example-credentials-file">Example credentials file<a class="headerlink" href="#example-credentials-file" title="Permanent link">¶</a></h4>
-<div class="highlight"><span class="filename">~/.aws/credentials</span><pre><span></span><code>[default]
-aws_access_key_id = ABC123XYZ456QQQAAAFFF
-aws_secret_access_key = zuf+secretkey0secretkey1secretkey2
-[localminio]
-aws_access_key_id = ABCABCABCABC55566678
-aws_secret_access_key = secretaccesskey1secretaccesskey2secretaccesskey3
-</code></pre></div>
-<h3 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">¶</a></h3>
-<p><strong>Backup in root of bucket on local instance of MinIO server</strong></p>
-<div class="highlight"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w">  </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup20190901500"</span><span class="p">,</span>
-<span class="nx">scheme</span><span class="o">:</span><span class="w"> </span><span class="s2">"HTTP"</span><span class="p">,</span>
-<span class="nx">endpoint</span><span class="o">:</span><span class="w"> </span><span class="s2">"127.0.0.1:9000"</span><span class="p">,</span>
-<span class="nx">useVirtualAddressing</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
-<span class="nx">profile</span><span class="o">:</span><span class="w"> </span><span class="s2">"localminio"</span><span class="p">}})</span>
-</code></pre></div>
-<p><strong>Backup on MinIO testing server with the default credentials profile</strong></p>
-<p>The following command creates a backup under the virtual path  “year2019/day42” in the <code>backup</code> bucket:</p>
-<div class="highlight"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w">  </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup"</span><span class="p">,</span>
-<span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="s2">"year2019/day42"</span><span class="p">,</span>
-<span class="nx">endpoint</span><span class="o">:</span><span class="w"> </span><span class="s2">"sandbox.min.io:9000"</span><span class="p">,</span>
-<span class="nx">useVirtualAddressing</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">}})</span>
-</code></pre></div>
-<p><strong>Backup on AWS S3 service using default settings</strong></p>
-<div class="highlight"><pre><span></span><code><span class="nx">db</span><span class="p">.</span><span class="nx">runCommand</span><span class="p">({</span><span class="nx">createBackup</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w">  </span><span class="nx">s3</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">bucket</span><span class="o">:</span><span class="w"> </span><span class="s2">"backup"</span><span class="p">,</span><span class="w"> </span><span class="nx">path</span><span class="o">:</span><span class="w"> </span><span class="s2">"year2019/day42"</span><span class="p">}})</span>
-</code></pre></div>
-<div class="admonition admonition">
-<p class="admonition-title">See also</p>
-<p>AWS Documentation: <a href="https://docs.aws.amazon.com/sdk-for-cpp/v1/developer-guide/credentials.html">Providing AWS Credentials</a></p>
-</div>
-<h2 id="restoring-data-from-backup">Restoring data from backup<a class="headerlink" href="#restoring-data-from-backup" title="Permanent link">¶</a></h2>
-<h3 id="on-a-standalone-server">On a standalone server<a class="headerlink" href="#on-a-standalone-server" title="Permanent link">¶</a></h3>
-<p>To restore your database on a standalone server, stop the <code>mongod</code> service, clean out the data directory and copy files from the backup directory to the data directory. The <code>mongod</code> user requires access to those files to start the service. Therefore, make the <code>mongod</code> user the owner of the data directory and all files and subdirectories under it, and restart the <code>mongod</code> service.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>If you try to restore the node into the existing replica set and there is more recent data, the restored node detects that it is out of date with the other replica set members, deletes the data and makes an initial sync.</p>
-</div>
-<p>Run the following commands as root or by using the <code>sudo</code> command</p>
-<ol>
-<li>
-<p>Stop the <code>mongod</code> service</p>
-<div class="highlight"><pre><span></span><code>systemctl<span class="w"> </span>stop<span class="w"> </span>mongod
-</code></pre></div>
+<p>Follow the <a href="https://docs.percona.com/percona-backup-mongodb/latest/installation.html">PBM quickstart</a> for PBM installation and configuration.</p>
 </li>
 <li>
-<p>Clean out the data directory</p>
-<div class="highlight"><pre><span></span><code>rm<span class="w"> </span>-rf<span class="w"> </span>/var/lib/mongodb/*
-</code></pre></div>
+<p>Choose a <a href="https://docs.percona.com/percona-backup-mongodb/latest/features/backup-types.html">backup type</a> that meets your backup and restore requirements.</p>
 </li>
 <li>
-<p>Copy backup files</p>
-<div class="highlight"><pre><span></span><code>cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
+<p>Replace <code>createBackup</code> calls with the corresponding PBM backup workflow.</p>
 </li>
 <li>
-<p>Grant permissions to data files for the <code>mongod</code> user</p>
-<div class="highlight"><pre><span></span><code>chown<span class="w"> </span>-R<span class="w"> </span>mongod:mongod<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
-</li>
-<li>
-<p>Start the <code>mongod</code> service</p>
-<div class="highlight"><pre><span></span><code>systemctl<span class="w"> </span>start<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-</ol>
-<h3 id="in-a-replica-set">In a replica set<a class="headerlink" href="#in-a-replica-set" title="Permanent link">¶</a></h3>
-<p>The recommended way to restore the replica set from a backup is to restore it into a standalone node and then initiate it as the first member of a new replica set.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>If you try to restore the node into the existing replica set and there is more recent data, the restored node detects that it is out of date with the other replica set members, deletes the data and makes an initial sync.</p>
-</div>
-<p>Run the following commands as root or by using the <strong>sudo</strong> command</p>
-<ol>
-<li>
-<p>Stop the <code>mongod</code> service:</p>
-<div class="highlight"><pre><span></span><code>systemctl<span class="w"> </span>stop<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-<li>
-<p>Clean the data directory and then copy the files from the backup directory to your data directory. Assuming that the data directory is <code>/var/lib/mongodb/</code>, use the following commands:</p>
-<div class="highlight"><pre><span></span><code>rm<span class="w"> </span>-rf<span class="w"> </span>/var/lib/mongodb/*
-cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
-</li>
-<li>
-<p>Grant permissions to the data files for the <code>mongod</code> user</p>
-<div class="highlight"><pre><span></span><code>chown<span class="w"> </span>-R<span class="w"> </span>mongod:mongod<span class="w"> </span>/var/lib/mongodb/
-</code></pre></div>
-</li>
-<li>
-<p>Make sure the replication is disabled in the config file and start the <code>mongod</code> service.</p>
-<div class="highlight"><pre><span></span><code>systemctl<span class="w"> </span>start<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-<li>
-<p>Connect to your standalone node via the <code>mongo</code> shell and drop the local database</p>
-<div class="highlight"><pre><span></span><code><span class="nx">mongo</span>
-<span class="nx">use</span><span class="w"> </span><span class="nx">local</span>
-<span class="nx">db</span><span class="p">.</span><span class="nx">dropDatabase</span><span class="p">()</span>
-</code></pre></div>
-</li>
-<li>
-<p>Restart the node with the replication enabled</p>
-<ul>
-<li>
-<p>Shut down the node.</p>
-<div class="highlight"><pre><span></span><code>systemctl<span class="w"> </span>stop<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-<li>
-<p>Edit the configuration file and specify the <code>replication.replSetname</code> option</p>
-</li>
-<li>
-<p>Start the <code>mongod</code> node:</p>
-<div class="highlight"><pre><span></span><code>systemctl<span class="w"> </span>start<span class="w"> </span>mongod
-</code></pre></div>
-</li>
-</ul>
-</li>
-<li>
-<p>Initiate a new replica set</p>
-<div class="highlight"><pre><span></span><code><span class="err">#</span><span class="w"> </span><span class="nx">Start</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">mongosh</span><span class="w"> </span><span class="nx">shell</span>
-<span class="nx">mongosh</span>
-<span class="err">#</span><span class="w"> </span><span class="nx">Initiate</span><span class="w"> </span><span class="nx">a</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">replica</span><span class="w"> </span><span class="nx">set</span>
-<span class="nx">rs</span><span class="p">.</span><span class="nx">initiate</span><span class="p">()</span>
-</code></pre></div>
+<p>Verify backups and restores in a test environment before you upgrade production servers.</p>
 </li>
 </ol>
 
@@ -4064,7 +3691,7 @@ cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<sp
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 2, 2025 14:37:28 UTC">December 2, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 26, 2026 08:24:12 UTC">November 26, 2026</span>
   </span>
 
     
@@ -4079,6 +3706,39 @@ cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<sp
 
     
     
+    
+      
+  <span class="md-source-file__fact">
+    
+      
+  <span class="md-icon" title="Contributors">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"></path></svg>
+  </span>
+  <span>GitHub</span>
+
+    
+    <nav>
+      
+        <a href="https://github.com/rasika-chivate" class="md-author" title="@rasika-chivate">
+          
+          <img src="https://avatars.githubusercontent.com/u/95711051?v=4&amp;size=72" alt="rasika-chivate">
+        </a>
+      
+        <a href="https://github.com/nastena1606" class="md-author" title="@nastena1606">
+          
+          <img src="https://avatars.githubusercontent.com/u/60600800?v=4&amp;size=72" alt="nastena1606">
+        </a>
+      
+        <a href="https://github.com/web-flow" class="md-author" title="@web-flow">
+          
+          <img src="https://avatars.githubusercontent.com/u/19864447?v=4&amp;size=72" alt="web-flow">
+        </a>
+      
+      
+      
+    </nav>
+  </span>
+
     
   </aside>
 
@@ -4178,15 +3838,14 @@ cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<sp
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
-    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["search.highlight", "search.share", "search.suggest", "navigation.top", "navigation.tracking", "navigation.instant", "navigation.instant.progress", "content.tooltips", "content.tabs.link", "content.action.view", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["search.highlight", "search.share", "search.suggest", "navigation.top", "navigation.tracking", "content.tooltips", "content.tabs.link", "content.action.view", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
+
       <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="js/version-select.js"></script>
@@ -4198,6 +3857,8 @@ cp<span class="w"> </span>-RT<span class="w"> </span>&lt;backup_data_path&gt;<sp
         <script src="js/kapa.js"></script>
       
     
+<script id="kapa-widget-script" async="" data-osano="ESSENTIAL" src="https://widget.kapa.ai/kapa-widget.bundle.js" data-website-id="0e0d55cf-6370-4a6d-a987-96670a7fe935" data-modal-override-open-selector="#ask-percona-ai" data-button-hide="true" data-project-name="Percona" data-modal-title="Percona AI Assistant" font-size="0.875rem" data-modal-disclaimer="The **Percona AI Assistant** helps you find simple, clear answers to your Percona questions using [official documentation](https://docs.percona.com/), resolved [forum posts](https://forums.percona.com/) and [blog posts](https://www.percona.com/blog/). Note, do not enter personal or confidential information. Before using Percona AI assistant, read the [Legal Notice](https://docs.percona.com/percona-server-for-mongodb/9.0/legal-notice.html)." data-modal-example-questions="How do I get started quickly with Percona Server for MongoDB?, How do I install Percona Server for MongoDB?, How do I use Percona Server for MongoDB binaries?, How do I manage backups?" data-project-logo="https://docs.percona.com/percona-server-for-mongodb/9.0/_images/percona-logomark-one-color-dark.png"></script>
+
   
 <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": false, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
 document$.subscribe(()=>{ lightbox.reload(); });
