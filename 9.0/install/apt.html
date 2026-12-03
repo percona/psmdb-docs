@@ -822,17 +822,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install-mongosh-testing-packages-on-ubuntu-2604" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Install mongosh testing packages on Ubuntu 26.04
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#next-steps" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1338,7 +1327,7 @@
   <span class="md-ellipsis">
     
   
-    Back up with Percona Backup for MongoDB
+    Hot Backup
   
 
     
@@ -3007,7 +2996,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../release_notes/9.0.8-1.html" class="md-nav__link">
+      <a href="../release_notes/9.0.8-1.md" class="md-nav__link">
         
   
   
@@ -3713,17 +3702,6 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 </li>
       
         <li class="md-nav__item">
-  <a href="#install-mongosh-testing-packages-on-ubuntu-2604" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Install mongosh testing packages on Ubuntu 26.04
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#next-steps" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3817,7 +3795,7 @@ but it is tested only on platforms listed on the <a href="https://www.percona.co
 <h2 id="procedure">Procedure<a class="headerlink" href="#procedure" title="Permanent link">¶</a></h2>
 <p>Before you start, check the <a href="../system-requirements.html">system requirements</a>.</p>
 <h3 id="configure-percona-repository">Configure Percona repository<a class="headerlink" href="#configure-percona-repository" title="Permanent link">¶</a></h3>
-<p class="power-number">Percona provides the <a href="https://docs.percona.com/percona-software-repositories/index.html"><code>percona-release</code></a> configuration tool that simplifies operating repositories and enables to install and update both Percona Server for MongoDB packages and required dependencies smoothly.</p>
+<p>Percona provides the <a href="https://docs.percona.com/percona-software-repositories/index.html"><code>percona-release</code></a> configuration tool that simplifies operating repositories and enables to install and update both Percona Server for MongoDB packages and required dependencies smoothly.    </p>
 <ol>
 <li>
 <p>Fetch <code>percona-release</code> packages from Percona web:</p>
@@ -3894,51 +3872,6 @@ See <a href="https://www.mongodb.com/docs/manual/administration/tcmalloc-perform
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>systemctl<span class="w"> </span>restart<span class="w"> </span>mongod
 </code></pre></div>
 <p>Congratulations! Your Percona Server for MongoDB is up and running. </p>
-<h2 id="install-mongosh-testing-packages-on-ubuntu-2604">Install <code>mongosh</code> testing packages on Ubuntu 26.04<a class="headerlink" href="#install-mongosh-testing-packages-on-ubuntu-2604" title="Permanent link">¶</a></h2>
-<p>MongoDB Shell (<code>mongosh</code>) 2.14.1 testing packages are available for Ubuntu 26.04 LTS (Resolute Raccoon). Download the packages from the <a href="https://repo.percona.com/psmdb-90/apt/pool/testing/p/percona-mongodb-mongosh/">Percona Server for MongoDB 9.0 testing repository</a>.</p>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p>These packages are for testing only and don’t mean that Ubuntu 26.04 is supported in production. To see which platforms Percona supports, check the <a href="https://www.percona.com/services/policies/percona-software-support-lifecycle#mongodb">Percona Software and Platform Lifecycle</a>.</p>
-</div>
-<p>Select the <code>percona-mongodb-mongosh</code> package that matches your system architecture:</p>
-<table>
-<thead>
-<tr>
-<th><strong>Architecture</strong></th>
-<th><strong>Package</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>AMD64 (x86_64)</td>
-<td><code>percona-mongodb-mongosh_2.14.1.resolute_amd64.deb</code></td>
-</tr>
-<tr>
-<td>ARM64 (AArch64)</td>
-<td><code>percona-mongodb-mongosh_2.14.1.resolute_arm64.deb</code></td>
-</tr>
-</tbody>
-</table>
-<p class="power-number">To install the package:</p>
-<ol>
-<li>
-<p>Not sure which package fits your system? Check your architecture:</p>
-<div class="highlight"><pre><span></span><code>dpkg<span class="w"> </span>--print-architecture
-</code></pre></div>
-<p>The command returns <code>amd64</code> or <code>arm64</code>.</p>
-</li>
-<li>
-<p>Download and install the package. The following commands pick the right file for your architecture automatically:</p>
-<div class="highlight"><pre><span></span><code>wget<span class="w"> </span>https://repo.percona.com/psmdb-90/apt/pool/testing/p/percona-mongodb-mongosh/percona-mongodb-mongosh_2.14.1.resolute_<span class="k">$(</span>dpkg<span class="w"> </span>--print-architecture<span class="k">)</span>.deb
-sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>./percona-mongodb-mongosh_2.14.1.resolute_<span class="k">$(</span>dpkg<span class="w"> </span>--print-architecture<span class="k">)</span>.deb
-</code></pre></div>
-</li>
-<li>
-<p>Confirm the installation:</p>
-<div class="highlight"><pre><span></span><code>mongosh<span class="w"> </span>--version
-</code></pre></div>
-</li>
-</ol>
 <h2 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">¶</a></h2>
 <p><a class="md-button" href="../connect.html">Connect to MongoDB <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg></span></a></p>
 
@@ -3978,6 +3911,44 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 
     
     
+    
+      
+  <span class="md-source-file__fact">
+    
+      
+  <span class="md-icon" title="Contributors">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"></path></svg>
+  </span>
+  <span>GitHub</span>
+
+    
+    <nav>
+      
+        <a href="https://github.com/rasika-chivate" class="md-author" title="@rasika-chivate">
+          
+          <img src="https://avatars.githubusercontent.com/u/95711051?v=4&amp;size=72" alt="rasika-chivate">
+        </a>
+      
+        <a href="https://github.com/web-flow" class="md-author" title="@web-flow">
+          
+          <img src="https://avatars.githubusercontent.com/u/19864447?v=4&amp;size=72" alt="web-flow">
+        </a>
+      
+        <a href="https://github.com/nastena1606" class="md-author" title="@nastena1606">
+          
+          <img src="https://avatars.githubusercontent.com/u/60600800?v=4&amp;size=72" alt="nastena1606">
+        </a>
+      
+        <a href="https://github.com/igroene" class="md-author" title="@igroene">
+          
+          <img src="https://avatars.githubusercontent.com/u/9805809?v=4&amp;size=72" alt="igroene">
+        </a>
+      
+      
+      
+    </nav>
+  </span>
+
     
   </aside>
 
