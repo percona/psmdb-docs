@@ -5,7 +5,7 @@
 release: '7.0.50-26'
 version: '7.0'
 
-mongosh: '2.14.1'
+mongosh: '2.14.3'
 year: '2026'
 
 product:
