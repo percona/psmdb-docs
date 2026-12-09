@@ -3,10 +3,11 @@
 <p>
 <img src="_images/Percona_Color_Dark.svg" alt="Percona logo" />
 </p>
-<h1>Server for MongoDB 7.0.50-26</h1>
+{% set variables = config.plugins['macros'].variables %}
+<h1>Server for MongoDB {{ variables.release }}</h1>
 {% if config.site_description %}
 <h1>{{ config.site_description }}</h1>
 {% endif %} 
-<h2>7.0.50-26 (December 14, 2026)</h2>
+<h2>{{ variables.release }} ({{ variables.date[variables.release.split('-')[0].replace('.', '') | int] }})</h2>
 <br>
 <br>
