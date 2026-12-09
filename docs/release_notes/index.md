@@ -1,6 +1,8 @@
 
 # Percona Server for MongoDB 8.0 release notes
 
+* [Percona Server for MongoDB 8.0.40-17 ({{date.8_0_40}})](8.0.40.md)
+
 * [Percona Server for MongoDB 8.0.38-16 ({{date.8_0_38}})](8.0.38-16.md)
 
 * [Percona Server for MongoDB 8.0.34-15 ({{date.8_0_34}})](8.0.34-15.md)
