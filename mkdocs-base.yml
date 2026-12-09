@@ -250,7 +250,7 @@ nav:
       - install/uninstall.md
   - Release notes:
       - "Release notes index": "release_notes/index.md"
-      - release_notes/7.0.50.md
+      - release_notes/7.0.50-26.md
       - release_notes/7.0.48-25.md
       - release_notes/7.0.45-24.md
       - release_notes/7.0.43-23.md
