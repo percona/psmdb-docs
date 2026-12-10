@@ -1,7 +1,7 @@
 
 # Percona Server for MongoDB 7.0 release notes
 
-* [Percona Server for MongoDB 7.0.50-26 ({{date.7_0_50}})](7.0.50.md)
+* [Percona Server for MongoDB 7.0.50-26 ({{date.7_0_50}})](7.0.50-26.md)
 
 * [Percona Server for MongoDB 7.0.48-25 ({{date.7_0_48}})](7.0.48-25.md)
 
