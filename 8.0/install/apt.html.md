@@ -78,13 +78,13 @@ To install a specific version of Percona Server for MongoDB, do the following:
    Sample output:
 
    ```bash
-   percona-server-mongodb | 8.0.38-16.bullseye | http://repo.percona.com/psmdb-80/apt bullseye/main amd64 Packages
+   percona-server-mongodb | 8.0.40-17.bullseye | http://repo.percona.com/psmdb-80/apt bullseye/main amd64 Packages
    ```
 
-1. Install a specific version packages. You must specify each package with the version number. For example, to install Percona Server for MongoDB 8.0.38-16, run the following command:
+1. Install a specific version packages. You must specify each package with the version number. For example, to install Percona Server for MongoDB 8.0.40-17, run the following command:
 
    ```bash
-   sudo apt install percona-server-mongodb=8.0.38-16.bullseye percona-server-mongodb-mongos=8.0.38-16.bullseye percona-server-mongodb-shell=8.0.38-16.bullseye percona-server-mongodb-server=8.0.38-16.bullseye percona-server-mongodb-tools=8.0.38-16.bullseye
+   sudo apt install percona-server-mongodb=8.0.40-17.bullseye percona-server-mongodb-mongos=8.0.40-17.bullseye percona-server-mongodb-shell=8.0.40-17.bullseye percona-server-mongodb-server=8.0.40-17.bullseye percona-server-mongodb-tools=8.0.40-17.bullseye
    ```
 
 By default, Percona Server for MongoDB stores data files in `/var/lib/mongodb/` and configuration parameters in `/etc/mongod.conf`.

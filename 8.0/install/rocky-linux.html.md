@@ -70,13 +70,13 @@ To install a specific version of *Percona Server for MongoDB*, do the following:
    ```bash
        Available Packages
 
-   percona-server-mongodb.x86_64    8.0.38-16.el9       psmdb-80-release-x86_64
+   percona-server-mongodb.x86_64    8.0.40-17.el9       psmdb-80-release-x86_64
    ```
 
-1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.0.38-16, run the following command:
+1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.0.40-17, run the following command:
 
    ```bash
-   sudo yum install percona-server-mongodb-8.0.38-16.el9
+   sudo yum install percona-server-mongodb-8.0.40-17.el9
    ```
 
 and configuration parameters in `/etc/mongod.conf`.

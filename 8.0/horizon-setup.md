@@ -303,9 +303,9 @@ docker run -d \
 
    ```text
    Current Mongosh Log ID: 68e90919857364d663248377
-   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.1
-   Using MongoDB:      8.0.38-16
-   Using Mongosh:      2.14.1
+   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.3
+   Using MongoDB:      8.0.40-17
+   Using Mongosh:      2.14.3
 
    rs0 [primary] test>
    ```
@@ -341,9 +341,9 @@ docker run -d \
 
    ```text
    Current Mongosh Log ID: 68e90919857364d663248377
-   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.1
-   Using MongoDB:  8.0.38-16
-   Using Mongosh:  2.14.1
+   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.3
+   Using MongoDB:  8.0.40-17
+   Using Mongosh:  2.14.3
 
    rs0 [primary] test>
    ```

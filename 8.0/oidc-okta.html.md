@@ -230,8 +230,8 @@ db.getSiblingDB("$external").createUser({
 1. Upon successful log in you must see the **Login successful** screen. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.0.38-16
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.0.40-17
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -260,8 +260,8 @@ db.getSiblingDB("$external").createUser({
 1. You should see the **Device Activated** message on the screen. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.0.38-16
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.0.40-17
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
