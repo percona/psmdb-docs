@@ -15,7 +15,7 @@ for MongoDB 9.0 Community Edition with [enterprise-grade features](comparison.md
     To see which version of Percona Server for MongoDB you are using check the value of the `psmdbVersion` key in the output of the [buildInfo](https://docs.mongodb.com/manual/reference/command/buildInfo/#dbcmd.buildInfo) database command. If this key does not exist, Percona Server for MongoDB is not installed on the server.
 
 
-[What's new in Percona Server for MongoDB {{release}}](release_notes/9.0.9.md){ .md-button .md-button }
+[What's new in Percona Server for MongoDB {{release}}](release_notes/{{release}}.md){ .md-button .md-button }
     
 <div data-grid markdown><div data-banner markdown>
 
