@@ -238,7 +238,7 @@ The command does the following:
 - `--name psmdb` - Assigns the name “psmdb” to the container.
 - `--restart always` - Configures the container to restart automatically if it stops or crashes.
 - `-e PERCONA_TELEMETRY_DISABLE=1` - Sets an environment variable within the container. In this case, it disables telemetry for Percona Server for MongoDB.
-- `percona/percona-server-mongodb:<TAG>-multi` - Specifies the image to use for the container. For example, `7.0.48-25-multi`. The `multi` part of the tag serves to identify the architecture (x86_64 or ARM64) and use the respective image.
+- `percona/percona-server-mongodb:<TAG>-multi` - Specifies the image to use for the container. For example, `7.0.50-26-multi`. The `multi` part of the tag serves to identify the architecture (x86_64 or ARM64) and use the respective image.
 
 ## Disable telemetry for the installed software
 

@@ -8,7 +8,7 @@ Percona Server for MongoDB is an enhanced, fully compatible, source available, d
 
 To see which version of Percona Server for MongoDB you are using check the value of the `psmdbVersion` key in the output of the [buildInfo](https://docs.mongodb.com/manual/reference/command/buildInfo/#dbcmd.buildInfo) database command. If this key does not exist, Percona Server for MongoDB is not installed on the server.
 
-[What’s new in Percona Server for MongoDB 7.0.48-25](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.48-25.md)
+[What’s new in Percona Server for MongoDB 7.0.50-26](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.50-26.md)
 
 ## Installation guides
 

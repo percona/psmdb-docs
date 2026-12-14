@@ -83,7 +83,8 @@ Each page below is also available as markdown. For the documentation of all Perc
 
 ## Optional
 
-- [Release notes: Release notes index](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/index.md): Percona Server for MongoDB 7.0.48-25 (2026-11-13)
+- [Release notes: Release notes index](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/index.md): Percona Server for MongoDB 7.0.50-26 (2026-12-14)
+- [Percona Server for MongoDB 7.0.50-26 (2026-12-14)](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.50-26.md): Installation Upgrade
 - [Percona Server for MongoDB 7.0.48-25 (2026-11-13)](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.48-25.md): Installation Upgrade
 - [Percona Server for MongoDB 7.0.45-24 (2026-10-21)](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.45-24.md)
 - [Percona Server for MongoDB 7.0.43-23 (2026-09-22)](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.43-23.md)

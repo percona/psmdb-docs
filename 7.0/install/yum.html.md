@@ -72,13 +72,13 @@ To install a specific version of *Percona Server for MongoDB*, do the following:
    ```bash
        Available Packages
 
-   percona-server-mongodb.x86_64    7.0.48-25.el9       psmdb-70-release-x86_64
+   percona-server-mongodb.x86_64    7.0.50-26.el9       psmdb-70-release-x86_64
    ```
 
-1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 7.0.48-25, run the following command:
+1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 7.0.50-26, run the following command:
 
    ```bash
-   sudo yum install percona-server-mongodb-7.0.48-25.el9
+   sudo yum install percona-server-mongodb-7.0.50-26.el9
    ```
 
 By default, Percona Server for MongoDB stores data files in `/var/lib/mongodb/` and configuration parameters in `/etc/mongod.conf`.

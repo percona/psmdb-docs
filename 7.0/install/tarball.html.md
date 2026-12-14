@@ -6,9 +6,9 @@ You can find links to the binary tarballs under the *Generic Linux* menu item on
 
 There are the following tarballs available:
 
-`percona-server-mongodb-7.0.48-25-x86_64.<operating-system>.tar.gz` is the tarball for a [supported operating system](https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb).
+`percona-server-mongodb-7.0.50-26-x86_64.<operating-system>.tar.gz` is the tarball for a [supported operating system](https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb).
 
-- `percona-mongodb-mongosh-2.14.1-x86_64.tar.gz` is the tarball for `mongosh` shell.
+- `percona-mongodb-mongosh-2.14.3-x86_64.tar.gz` is the tarball for `mongosh` shell.
 
 Note that tarballs are available only for the x86_64 architecture.
 
@@ -16,9 +16,9 @@ Note that tarballs are available only for the x86_64 architecture.
 
 | Type     | Name                                                              | Description                                                                         |
 | -------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Full     | percona-server-mongodb-7.0.48-25-x86_64..tar.gz                   | Contains binaries and libraries                                                     |
-| Minimal  | percona-server-mongodb-7.0.48-25-x86_64.-minimal.tar.gz           | Contains binaries and libraries without debug symbols                               |
-| Checksum | percona-server-mongodb-7.0.48-25-x86_64.-minimal.tar.gz.sha256sum | Contains the MD5 checksum to verify the integrity of the files after the extraction |
+| Full     | percona-server-mongodb-7.0.50-26-x86_64..tar.gz                   | Contains binaries and libraries                                                     |
+| Minimal  | percona-server-mongodb-7.0.50-26-x86_64.-minimal.tar.gz           | Contains binaries and libraries without debug symbols                               |
+| Checksum | percona-server-mongodb-7.0.50-26-x86_64.-minimal.tar.gz.sha256sum | Contains the MD5 checksum to verify the integrity of the files after the extraction |
 
 ## Preconditions
 
@@ -61,21 +61,21 @@ The following steps describe how to install Percona Server for MongoDB **on Orac
 1. Fetch the binary tarballs:
 
    ```bash
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.48-25/binary/tarball/percona-server-mongodb-7.0.48-25-x86_64.ol9.tar.gz\
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.48-25/binary/tarball/percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.50-26/binary/tarball/percona-server-mongodb-7.0.50-26-x86_64.ol9.tar.gz\
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.50-26/binary/tarball/percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Extract the tarballs
 
    ```bash
-   tar -xf percona-server-mongodb-7.0.48-25-x86_64.ol9.tar.gz
-   tar -xf percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   tar -xf percona-server-mongodb-7.0.50-26-x86_64.ol9.tar.gz
+   tar -xf percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Add the location of the binaries to the `PATH` variable:
 
    ```bash
-   export PATH=~/percona-server-mongodb-7.0.48-25-x86_64.ol9/bin/:~/percona-mongodb-mongosh-2.14.1-x86_64/bin/:$PATH
+   export PATH=~/percona-server-mongodb-7.0.50-26-x86_64.ol9/bin/:~/percona-mongodb-mongosh-2.14.3-x86_64/bin/:$PATH
    ```
 
 1. Create the default data directory:
@@ -95,21 +95,21 @@ The following steps describe how to install Percona Server for MongoDB **on Ubun
 1. Fetch the binary tarballs:
 
    ```bash
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.48-25/binary/tarball/percona-server-mongodb-7.0.48-25-x86_64.jammy.tar.gz\
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.48-25/binary/tarball/percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.50-26/binary/tarball/percona-server-mongodb-7.0.50-26-x86_64.jammy.tar.gz\
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-7.0/percona-server-mongodb-7.0.50-26/binary/tarball/percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Extract the tarballs
 
    ```bash
-   tar -xf percona-server-mongodb-7.0.48-25-x86_64.jammy.tar.gz
-   tar -xf percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   tar -xf percona-server-mongodb-7.0.50-26-x86_64.jammy.tar.gz
+   tar -xf percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Add the location of the binaries to the `PATH` variable:
 
    ```bash
-   export PATH=~/percona-server-mongodb-7.0.48-25-x86_64.jammy/bin/:~/percona-mongodb-mongosh-2.14.1-x86_64/bin/:$PATH
+   export PATH=~/percona-server-mongodb-7.0.50-26-x86_64.jammy/bin/:~/percona-mongodb-mongosh-2.14.3-x86_64/bin/:$PATH
    ```
 
 1. Create the default data directory:
