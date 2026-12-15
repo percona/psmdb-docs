@@ -141,10 +141,8 @@
   }
 
   function fitQuery(text) {
-    const encoder = new TextEncoder();
-    const chars = Array.from(text);
-    while (encoder.encode(chars.join('')).length > MAX_QUERY_BYTES) chars.pop();
-    return chars.join('');
+    const { read } = new TextEncoder().encodeInto(text, new Uint8Array(MAX_QUERY_BYTES));
+    return text.slice(0, read);
   }
 
   async function searchDocs(query) {
@@ -448,7 +446,7 @@
     input.addEventListener('input', () => {
       const query = input.value.trim();
       root.classList.toggle('has-query', input.value !== '');
-      clearTimeout(debounceTimer);
+      cancelPendingSearch();
       setActive(-1);
       if (!query) {
         closePopup();
