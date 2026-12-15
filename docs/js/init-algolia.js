@@ -29,6 +29,7 @@
     `${encodeURIComponent(ALGOLIA_CONFIG.indexName)}/query`;
 
   const MAX_HITS = 1000;
+  const MAX_QUERY_BYTES = 512;
   const HIGHLIGHT_START = '\u0002';
   const HIGHLIGHT_END = '\u0003';
   const DEBOUNCE_MS = 200;
@@ -139,8 +140,16 @@
     });
   }
 
+  function fitQuery(text) {
+    const encoder = new TextEncoder();
+    const chars = Array.from(text);
+    while (encoder.encode(chars.join('')).length > MAX_QUERY_BYTES) chars.pop();
+    return chars.join('');
+  }
+
   async function searchDocs(query) {
     const { expanded, product } = expandQuery(query);
+    const queryText = fitQuery(expanded) === expanded ? expanded : fitQuery(query);
 
     const response = await fetch(SEARCH_ENDPOINT, {
       method: 'POST',
@@ -149,7 +158,7 @@
         'X-Algolia-API-Key': ALGOLIA_CONFIG.apiKey,
       },
       body: JSON.stringify({
-        query: expanded,
+        query: queryText,
         hitsPerPage: MAX_HITS,
         attributesToRetrieve: ['title', 'url', 'image'],
         attributesToHighlight: ['title'],
@@ -168,7 +177,7 @@
         ...results.filter((hit) => productOf(hit.title) !== product),
       ];
     }
-    const queryWords = [...new Set(expanded.toLowerCase().split(/\s+/).filter(Boolean))]
+    const queryWords = [...new Set(queryText.toLowerCase().split(/\s+/).filter(Boolean))]
       .sort((a, b) => b.length - a.length);
     results.forEach((hit) => {
       hit.queryWords = queryWords;
@@ -296,7 +305,6 @@
     input.setAttribute('aria-label', SEARCH_LABEL);
     openInNewTab(seeAll);
 
-    let lastQuery = '';
     let requestId = 0;
     let debounceTimer = null;
     let activeIndex = -1;
@@ -418,6 +426,7 @@
     function showError() {
       hitsContainer.replaceChildren();
       resultsPanel.classList.add('no-results');
+      shownQuery = '';
       summary.textContent = 'Search is not available right now.';
       seeAll.hidden = true;
     }
@@ -442,13 +451,11 @@
       clearTimeout(debounceTimer);
       setActive(-1);
       if (!query) {
-        lastQuery = '';
         closePopup();
         return;
       }
       debounceTimer = setTimeout(() => {
-        if (query === lastQuery && isPopupOpen()) return;
-        lastQuery = query;
+        if (query === shownQuery && isPopupOpen()) return;
         runSearch(query);
       }, DEBOUNCE_MS);
     });
@@ -504,7 +511,6 @@
       event.stopPropagation();
       input.value = '';
       root.classList.remove('has-query');
-      lastQuery = '';
       shownQuery = '';
       cancelPendingSearch();
       hitsContainer.replaceChildren();
