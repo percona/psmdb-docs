@@ -2889,6 +2889,34 @@
   
   
     <li class="md-nav__item">
+      <a href="release_notes/9.0.9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Percona Server for MongoDB 9.0.9-2 (2026-12-15)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="release_notes/9.0.8-1.html" class="md-nav__link">
         
   
@@ -3874,6 +3902,17 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 </li>
         
           <li class="md-nav__item">
+  <a href="#release_notes-9.0.9-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Percona Server for MongoDB 9.0.9-2 (2026-12-15)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#release_notes-9.0.8-1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4028,10 +4067,10 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 <h1>Documentation</h1>
  
 <br>
-<br></section><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">Home</a></li><li><a href="#get-help">Get help from Percona</a></li><li><a href="#section-3">Get started</a><ul><li><a href="#install-index">Quickstart guides</a></li><li><a href="#section-3-2">Infrastructure requirements</a></li><li><a href="#section-3-3">1. Install</a></li><li><a href="#connect">2. Connect to Percona Server for MongoDB</a></li><li><a href="#crud">3. Manipulate data in Percona Server for MongoDB</a></li><li><a href="#what-next">4. What's next?</a></li></ul></li><li><a href="#section-4">Features</a><ul><li><a href="#comparison">Feature comparison with MongoDB</a></li><li><a href="#section-4-2">Storage</a></li><li><a href="#section-4-3">Backup</a></li><li><a href="#section-4-4">Authentication</a></li><li><a href="#section-4-5">Encryption</a></li><li><a href="#fcbis">File copy based initial sync</a></li><li><a href="#audit-logging">Auditing</a></li><li><a href="#rate-limit">Profiling rate limit</a></li><li><a href="#log-redaction">Log redaction</a></li><li><a href="#ngram-full-text-search">Additional text search algorithm - ngram</a></li></ul></li><li><a href="#section-5">Administration</a><ul><li><a href="#set-parameter">Tune parameters</a></li><li><a href="#log-rotation">Log rotation in Percona Server for MongoDB</a></li><li><a href="#section-5-3">Connect from an external network</a></li><li><a href="#mongos-config">Configure a systemd unit file for mongos</a></li><li><a href="#section-5-5">Upgrade</a></li><li><a href="#install-uninstall">Uninstall Percona Server for MongoDB</a></li></ul></li><li><a href="#section-6">Release notes</a><ul><li><a href="#release_notes-index">Release notes index</a></li><li><a href="#release_notes-9.0.8-1">Percona Server for MongoDB 9.0.8-1 (2026-12-03)</a></li></ul></li><li><a href="#faq">FAQ</a></li><li><a href="#section-8">Reference</a><ul><li><a href="#sbom">Software Bill of Materials (SBOM)</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#telemetry">Telemetry and data collection</a></li><li><a href="#code-of-conduct">Code of conduct</a></li><li><a href="#copyright">Copyright and licensing information</a></li><li><a href="#trademark-policy">Trademark policy</a></li></ul></li><li><a href="#lifecycle">Percona Software and Platform Lifecycle</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><html><head></head><body><h1 id="index-percona-server-for-mongodb-90-documentation">Percona Server for MongoDB 9.0 documentation<a class="headerlink" href="#index-percona-server-for-mongodb-90-documentation" title="Permanent link">¶</a></h1>
+<br></section><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">Home</a></li><li><a href="#get-help">Get help from Percona</a></li><li><a href="#section-3">Get started</a><ul><li><a href="#install-index">Quickstart guides</a></li><li><a href="#section-3-2">Infrastructure requirements</a></li><li><a href="#section-3-3">1. Install</a></li><li><a href="#connect">2. Connect to Percona Server for MongoDB</a></li><li><a href="#crud">3. Manipulate data in Percona Server for MongoDB</a></li><li><a href="#what-next">4. What's next?</a></li></ul></li><li><a href="#section-4">Features</a><ul><li><a href="#comparison">Feature comparison with MongoDB</a></li><li><a href="#section-4-2">Storage</a></li><li><a href="#section-4-3">Backup</a></li><li><a href="#section-4-4">Authentication</a></li><li><a href="#section-4-5">Encryption</a></li><li><a href="#fcbis">File copy based initial sync</a></li><li><a href="#audit-logging">Auditing</a></li><li><a href="#rate-limit">Profiling rate limit</a></li><li><a href="#log-redaction">Log redaction</a></li><li><a href="#ngram-full-text-search">Additional text search algorithm - ngram</a></li></ul></li><li><a href="#section-5">Administration</a><ul><li><a href="#set-parameter">Tune parameters</a></li><li><a href="#log-rotation">Log rotation in Percona Server for MongoDB</a></li><li><a href="#section-5-3">Connect from an external network</a></li><li><a href="#mongos-config">Configure a systemd unit file for mongos</a></li><li><a href="#section-5-5">Upgrade</a></li><li><a href="#install-uninstall">Uninstall Percona Server for MongoDB</a></li></ul></li><li><a href="#section-6">Release notes</a><ul><li><a href="#release_notes-index">Release notes index</a></li><li><a href="#release_notes-9.0.9-2">Percona Server for MongoDB 9.0.9-2 (2026-12-15)</a></li><li><a href="#release_notes-9.0.8-1">Percona Server for MongoDB 9.0.8-1 (2026-12-03)</a></li></ul></li><li><a href="#faq">FAQ</a></li><li><a href="#section-8">Reference</a><ul><li><a href="#sbom">Software Bill of Materials (SBOM)</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#telemetry">Telemetry and data collection</a></li><li><a href="#code-of-conduct">Code of conduct</a></li><li><a href="#copyright">Copyright and licensing information</a></li><li><a href="#trademark-policy">Trademark policy</a></li></ul></li><li><a href="#lifecycle">Percona Software and Platform Lifecycle</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><html><head></head><body><h1 id="index-percona-server-for-mongodb-90-documentation">Percona Server for MongoDB 9.0 documentation<a class="headerlink" href="#index-percona-server-for-mongodb-90-documentation" title="Permanent link">¶</a></h1>
 <div class="admonition warning">
 <p class="admonition-title">Technical Preview</p>
-<p>Percona Server for MongoDB 9.0.8-1 is available as a technical preview.</p>
+<p>Percona Server for MongoDB 9.0.9-2 is available as a technical preview.</p>
 <p>We recommend that early adopters use this release for testing purposes only and not in production environments.</p>
 </div>
 <p>Percona Server for MongoDB is an enhanced, fully compatible, source available, drop-in replacement
@@ -4040,7 +4079,7 @@ for MongoDB 9.0 Community Edition with <a href="#comparison">enterprise-grade fe
 <div class="admonition hint">
 <p>To see which version of Percona Server for MongoDB you are using check the value of the <code>psmdbVersion</code> key in the output of the <a href="https://docs.mongodb.com/manual/reference/command/buildInfo/#dbcmd.buildInfo">buildInfo</a> database command. If this key does not exist, Percona Server for MongoDB is not installed on the server.</p>
 </div>
-<p><a class="md-button md-button" href="#release_notes-9.0.8-1">What’s new in Percona Server for MongoDB 9.0.8-1</a></p>
+<p><a class="md-button md-button" href="#release_notes-9.0.9-2">What’s new in Percona Server for MongoDB 9.0.9-2</a></p>
 <div data-grid="data-grid">
 <div data-banner="data-banner">
 <h2 class="title" id="index-installation-guides"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 2.03c4.73.47 8.5 4.22 8.95 8.97A9.976 9.976 0 0 1 13 21.93v-2c3.64-.43 6.5-3.32 6.96-6.96A7.994 7.994 0 0 0 13 4.05V2.03m-2 .03v2c-1.43.2-2.78.78-3.9 1.68L5.67 4.26A9.83 9.83 0 0 1 11 2.06M4.26 5.67 5.69 7.1A8 8 0 0 0 4.05 11h-2c.2-1.96.95-3.81 2.21-5.33M2.06 13h2c.18 1.42.75 2.77 1.63 3.9l-1.42 1.43A10.04 10.04 0 0 1 2.06 13m5.04 5.37c1.13.88 2.48 1.45 3.9 1.63v2c-1.96-.21-3.82-1-5.33-2.26zM12 16.5 7.5 12H11V8h2v4h3.5z"></path></svg></span> Installation guides<a class="headerlink" href="#index-installation-guides" title="Permanent link">¶</a></h2>
@@ -4380,12 +4419,12 @@ but it is tested only on platforms listed on the <a href="https://www.percona.co
 <div class="highlight" id="install-apt-__highlight_6"><pre><span></span><code>sudo<span class="w"> </span>apt-cache<span class="w"> </span>madison<span class="w"> </span>percona-server-mongodb
 </code></pre></div>
 <p>Sample output:</p>
-<div class="no-copy highlight" id="install-apt-__highlight_7"><pre><span></span><code>percona-server-mongodb<span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="m">9</span>.0.8-1.bullseye<span class="w"> </span><span class="p">|</span><span class="w"> </span>http://repo.percona.com/psmdb-90/apt<span class="w"> </span>bullseye/main<span class="w"> </span>amd64<span class="w"> </span>Packages
+<div class="no-copy highlight" id="install-apt-__highlight_7"><pre><span></span><code>percona-server-mongodb<span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="m">9</span>.0.9-2.bullseye<span class="w"> </span><span class="p">|</span><span class="w"> </span>http://repo.percona.com/psmdb-90/apt<span class="w"> </span>bullseye/main<span class="w"> </span>amd64<span class="w"> </span>Packages
 </code></pre></div>
 </li>
 <li>
-<p>Install a specific version packages. You must specify each package with the version number. For example, to install Percona Server for MongoDB 9.0.8-1, run the following command:</p>
-<div class="highlight" id="install-apt-__highlight_8"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb<span class="o">=</span><span class="m">9</span>.0.8-1.bullseye<span class="w"> </span>percona-server-mongodb-mongos<span class="o">=</span><span class="m">9</span>.0.8-1.bullseye<span class="w"> </span>percona-server-mongodb-shell<span class="o">=</span><span class="m">9</span>.0.8-1.bullseye<span class="w"> </span>percona-server-mongodb-server<span class="o">=</span><span class="m">9</span>.0.8-1.bullseye<span class="w"> </span>percona-server-mongodb-tools<span class="o">=</span><span class="m">9</span>.0.8-1.bullseye
+<p>Install a specific version packages. You must specify each package with the version number. For example, to install Percona Server for MongoDB 9.0.9-2, run the following command:</p>
+<div class="highlight" id="install-apt-__highlight_8"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb<span class="o">=</span><span class="m">9</span>.0.9-2.bullseye<span class="w"> </span>percona-server-mongodb-mongos<span class="o">=</span><span class="m">9</span>.0.9-2.bullseye<span class="w"> </span>percona-server-mongodb-shell<span class="o">=</span><span class="m">9</span>.0.9-2.bullseye<span class="w"> </span>percona-server-mongodb-server<span class="o">=</span><span class="m">9</span>.0.9-2.bullseye<span class="w"> </span>percona-server-mongodb-tools<span class="o">=</span><span class="m">9</span>.0.9-2.bullseye
 </code></pre></div>
 </li>
 </ol>
@@ -4547,12 +4586,12 @@ Preparing...<span class="w">                </span><span class="c1">############
 <p>Sample output:</p>
 <div class="no-copy highlight" id="install-yum-__highlight_6"><pre><span></span><code><span class="w">    </span>Available<span class="w"> </span>Packages
 
-percona-server-mongodb.x86_64<span class="w">    </span><span class="m">9</span>.0.8-1.el9<span class="w">       </span>psmdb-90-release-x86_64
+percona-server-mongodb.x86_64<span class="w">    </span><span class="m">9</span>.0.9-2.el9<span class="w">       </span>psmdb-90-release-x86_64
 </code></pre></div>
 </li>
 <li>
-<p>Install a specific version packages. For example, to install <em>Percona Server for MongoDB</em> 9.0.8-1, run the following command:</p>
-<div class="highlight" id="install-yum-__highlight_7"><pre><span></span><code>sudo<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb-9.0.8-1.el9
+<p>Install a specific version packages. For example, to install <em>Percona Server for MongoDB</em> 9.0.9-2, run the following command:</p>
+<div class="highlight" id="install-yum-__highlight_7"><pre><span></span><code>sudo<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb-9.0.9-2.el9
 </code></pre></div>
 </li>
 </ol>
@@ -4679,12 +4718,12 @@ Preparing...<span class="w">                </span><span class="c1">############
 <p>Sample output:</p>
 <div class="no-copy highlight" id="install-rocky-linux-__highlight_6"><pre><span></span><code><span class="w">    </span>Available<span class="w"> </span>Packages
 
-percona-server-mongodb.x86_64<span class="w">    </span><span class="m">9</span>.0.8-1.el9<span class="w">       </span>psmdb-90-release-x86_64
+percona-server-mongodb.x86_64<span class="w">    </span><span class="m">9</span>.0.9-2.el9<span class="w">       </span>psmdb-90-release-x86_64
 </code></pre></div>
 </li>
 <li>
-<p>Install a specific version packages. For example, to install <em>Percona Server for MongoDB</em> 9.0.8-1, run the following command:</p>
-<div class="highlight" id="install-rocky-linux-__highlight_7"><pre><span></span><code>sudo<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb-9.0.8-1.el9
+<p>Install a specific version packages. For example, to install <em>Percona Server for MongoDB</em> 9.0.9-2, run the following command:</p>
+<div class="highlight" id="install-rocky-linux-__highlight_7"><pre><span></span><code>sudo<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb-9.0.9-2.el9
 </code></pre></div>
 </li>
 </ol>
@@ -4835,12 +4874,12 @@ Preparing...<span class="w">                </span><span class="c1">############
 <p>Sample output:</p>
 <div class="no-copy highlight" id="install-amazon-linux-__highlight_6"><pre><span></span><code><span class="w">    </span>Available<span class="w"> </span>Packages
 
-percona-server-mongodb.aarch64<span class="w">    </span><span class="m">9</span>.0.8-1.amzn2023<span class="w">       </span>psmdb-90-release-aarch64
+percona-server-mongodb.aarch64<span class="w">    </span><span class="m">9</span>.0.9-2.amzn2023<span class="w">       </span>psmdb-90-release-aarch64
 </code></pre></div>
 </li>
 <li>
-<p>Install a specific version packages. For example, to install <em>Percona Server for MongoDB</em> 9.0.8-1, run the following command:</p>
-<div class="highlight" id="install-amazon-linux-__highlight_7"><pre><span></span><code>sudo<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb-9.0.8-1.amzn2023
+<p>Install a specific version packages. For example, to install <em>Percona Server for MongoDB</em> 9.0.9-2, run the following command:</p>
+<div class="highlight" id="install-amazon-linux-__highlight_7"><pre><span></span><code>sudo<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </span>percona-server-mongodb-9.0.9-2.amzn2023
 </code></pre></div>
 </li>
 </ol>
@@ -4891,10 +4930,10 @@ after you reboot the system.</p>
 <p>There are the following tarballs available:</p>
 <ul>
 <li>
-<p><code>percona-server-mongodb-9.0.8-1-x86_64.&lt;operating-system&gt;.tar.gz</code> is the  tarball for a <a href="https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb">supported operating system</a>.</p>
+<p><code>percona-server-mongodb-9.0.9-2-x86_64.&lt;operating-system&gt;.tar.gz</code> is the  tarball for a <a href="https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb">supported operating system</a>.</p>
 </li>
 <li>
-<p><code>percona-mongodb-mongosh-2.14.2-x86_64.tar.gz</code> is the tarball for <code>mongosh</code> shell.</p>
+<p><code>percona-mongodb-mongosh-2.14.3-x86_64.tar.gz</code> is the tarball for <code>mongosh</code> shell.</p>
 </li>
 </ul>
 <p>Note that tarballs are available only for the x86_64 architecture.</p>
@@ -4910,17 +4949,17 @@ after you reboot the system.</p>
 <tbody>
 <tr>
 <td>Full</td>
-<td>percona-server-mongodb-9.0.8-1-x86_64.<operating-system>.tar.gz</operating-system></td>
+<td>percona-server-mongodb-9.0.9-2-x86_64.<operating-system>.tar.gz</operating-system></td>
 <td>Contains binaries and libraries</td>
 </tr>
 <tr>
 <td>Minimal</td>
-<td>percona-server-mongodb-9.0.8-1-x86_64.<operating-system>-minimal.tar.gz</operating-system></td>
+<td>percona-server-mongodb-9.0.9-2-x86_64.<operating-system>-minimal.tar.gz</operating-system></td>
 <td>Contains binaries and libraries without debug symbols</td>
 </tr>
 <tr>
 <td>Checksum</td>
-<td>percona-server-mongodb-9.0.8-1-x86_64.<operating-system>-minimal.tar.gz.sha256sum</operating-system></td>
+<td>percona-server-mongodb-9.0.9-2-x86_64.<operating-system>-minimal.tar.gz.sha256sum</operating-system></td>
 <td>Contains the MD5 checksum to verify the integrity of the files after the extraction</td>
 </tr>
 </tbody>
@@ -4957,19 +4996,19 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 <ol>
 <li>
 <p>Fetch the binary tarballs:    </p>
-<div class="highlight" id="install-tarball-__highlight_4"><pre><span></span><code>curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.8-1/binary/tarball/percona-server-mongodb-9.0.8-1-x86_64.ol9.tar.gz
-curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.8-1/binary/tarball/percona-mongodb-mongosh-2.14.2-x86_64.tar.gz
+<div class="highlight" id="install-tarball-__highlight_4"><pre><span></span><code>curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.9-2/binary/tarball/percona-server-mongodb-9.0.9-2-x86_64.ol9.tar.gz
+curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.9-2/binary/tarball/percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
 </code></pre></div>
 </li>
 <li>
 <p>Extract the tarballs    </p>
-<div class="highlight" id="install-tarball-__highlight_5"><pre><span></span><code>tar<span class="w"> </span>-xf<span class="w"> </span>percona-server-mongodb-9.0.8-1-x86_64.ol9.tar.gz
-tar<span class="w"> </span>-xf<span class="w"> </span>percona-mongodb-mongosh-2.14.2-x86_64.tar.gz
+<div class="highlight" id="install-tarball-__highlight_5"><pre><span></span><code>tar<span class="w"> </span>-xf<span class="w"> </span>percona-server-mongodb-9.0.9-2-x86_64.ol9.tar.gz
+tar<span class="w"> </span>-xf<span class="w"> </span>percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
 </code></pre></div>
 </li>
 <li>
 <p>Add the location of the binaries to the <code>PATH</code> variable:    </p>
-<div class="highlight" id="install-tarball-__highlight_6"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span>~/percona-server-mongodb-9.0.8-1-x86_64.ol9/bin/:~/percona-mongodb-mongosh-2.14.2-x86_64/bin/:<span class="nv">$PATH</span>
+<div class="highlight" id="install-tarball-__highlight_6"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span>~/percona-server-mongodb-9.0.9-2-x86_64.ol9/bin/:~/percona-mongodb-mongosh-2.14.3-x86_64/bin/:<span class="nv">$PATH</span>
 </code></pre></div>
 </li>
 <li>
@@ -5040,19 +5079,19 @@ sudo<span class="w"> </span>systemctl<span class="w"> </span><span class="nb">en
 <ol>
 <li>
 <p>Fetch the binary tarballs:    </p>
-<div class="highlight" id="install-tarball-__highlight_11"><pre><span></span><code>curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.8-1/binary/tarball/percona-server-mongodb-9.0.8-1-x86_64.jammy.tar.gz
-curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.8-1/binary/tarball/percona-mongodb-mongosh-2.14.2-x86_64.tar.gz
+<div class="highlight" id="install-tarball-__highlight_11"><pre><span></span><code>curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.9-2/binary/tarball/percona-server-mongodb-9.0.9-2-x86_64.jammy.tar.gz
+curl<span class="w"> </span>-O<span class="w"> </span>https://downloads.percona.com/downloads/percona-server-mongodb-9.0/percona-server-mongodb-9.0.9-2/binary/tarball/percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
 </code></pre></div>
 </li>
 <li>
 <p>Extract the tarballs    </p>
-<div class="highlight" id="install-tarball-__highlight_12"><pre><span></span><code>tar<span class="w"> </span>-xf<span class="w"> </span>percona-server-mongodb-9.0.8-1-x86_64.jammy.tar.gz
-tar<span class="w"> </span>-xf<span class="w"> </span>percona-mongodb-mongosh-2.14.2-x86_64.tar.gz
+<div class="highlight" id="install-tarball-__highlight_12"><pre><span></span><code>tar<span class="w"> </span>-xf<span class="w"> </span>percona-server-mongodb-9.0.9-2-x86_64.jammy.tar.gz
+tar<span class="w"> </span>-xf<span class="w"> </span>percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
 </code></pre></div>
 </li>
 <li>
 <p>Add the location of the binaries to the <code>PATH</code> variable:    </p>
-<div class="highlight" id="install-tarball-__highlight_13"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span>~/percona-server-mongodb-9.0.8-1-x86_64.jammy/bin/:~/percona-mongodb-mongosh-2.14.2-x86_64/bin/:<span class="nv">$PATH</span>
+<div class="highlight" id="install-tarball-__highlight_13"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span>~/percona-server-mongodb-9.0.9-2-x86_64.jammy/bin/:~/percona-mongodb-mongosh-2.14.3-x86_64/bin/:<span class="nv">$PATH</span>
 </code></pre></div>
 </li>
 <li>
@@ -5137,7 +5176,7 @@ For other targets, see <a href="https://github.com/percona/percona-server-mongod
 creates source archives, binary tarballs, and DEB or RPM packages.
 Use a disposable build environment for the target operating system.
 The dependency installation step requires root access.</p>
-<p>The examples use version <code>9.0.8-1</code> as the package version.
+<p>The examples use version <code>9.0.9-2</code> as the package version.
 The <code>v9.0</code> branch selects branch sources, rather than an immutable release snapshot.
 For release builds, use the matching release tag for both the script and <code>--branch</code>.</p>
 <h3 aria-level="5" class="power-number" id="install-source-prepare-the-build-environment">Prepare the build environment<a class="headerlink" href="#install-source-prepare-the-build-environment" title="Permanent link">¶</a></h3>
@@ -5164,7 +5203,7 @@ For release builds, use the matching release tag for both the script and <code>-
 <div class="highlight" id="install-source-__highlight_10"><pre><span></span><code>bash<span class="w"> </span>./psmdb_builder.sh<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--builddir<span class="o">=</span>/tmp/psmdb/build<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--repo<span class="o">=</span>https://github.com/percona/percona-server-mongodb.git<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--branch<span class="o">=</span>v9.0<span class="w"> </span>--psm_ver<span class="o">=</span><span class="m">9</span>.0.8<span class="w"> </span>--psm_release<span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--branch<span class="o">=</span>v9.0<span class="w"> </span>--psm_ver<span class="o">=</span><span class="m">9</span>.0.9<span class="w"> </span>--psm_release<span class="o">=</span><span class="m">2</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--get_sources<span class="o">=</span><span class="m">1</span><span class="w"> </span>--build_tarball<span class="o">=</span><span class="m">1</span>
 </code></pre></div>
 <p>Find the generated tarballs in <code>/tmp/psmdb/build/tarball/</code>.</p>
@@ -5176,7 +5215,7 @@ For release builds, use the matching release tag for both the script and <code>-
 <div class="highlight" id="install-source-__highlight_11"><pre><span></span><code>bash<span class="w"> </span>./psmdb_builder.sh<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--builddir<span class="o">=</span>/tmp/psmdb/build<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--repo<span class="o">=</span>https://github.com/percona/percona-server-mongodb.git<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--branch<span class="o">=</span>v9.0<span class="w"> </span>--psm_ver<span class="o">=</span><span class="m">9</span>.0.8<span class="w"> </span>--psm_release<span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--branch<span class="o">=</span>v9.0<span class="w"> </span>--psm_ver<span class="o">=</span><span class="m">9</span>.0.9<span class="w"> </span>--psm_release<span class="o">=</span><span class="m">2</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--get_sources<span class="o">=</span><span class="m">1</span><span class="w"> </span>--build_src_deb<span class="o">=</span><span class="m">1</span><span class="w"> </span>--build_deb<span class="o">=</span><span class="m">1</span>
 </code></pre></div>
 <p>Find source packages in <code>/tmp/psmdb/build/source_deb/</code> and binary packages in <code>/tmp/psmdb/build/deb/</code>.</p>
@@ -5185,7 +5224,7 @@ For release builds, use the matching release tag for both the script and <code>-
 <div class="highlight" id="install-source-__highlight_12"><pre><span></span><code>bash<span class="w"> </span>./psmdb_builder.sh<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--builddir<span class="o">=</span>/tmp/psmdb/build<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--repo<span class="o">=</span>https://github.com/percona/percona-server-mongodb.git<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--branch<span class="o">=</span>v9.0<span class="w"> </span>--psm_ver<span class="o">=</span><span class="m">9</span>.0.8<span class="w"> </span>--psm_release<span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--branch<span class="o">=</span>v9.0<span class="w"> </span>--psm_ver<span class="o">=</span><span class="m">9</span>.0.9<span class="w"> </span>--psm_release<span class="o">=</span><span class="m">2</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--get_sources<span class="o">=</span><span class="m">1</span><span class="w"> </span>--build_src_rpm<span class="o">=</span><span class="m">1</span><span class="w"> </span>--build_rpm<span class="o">=</span><span class="m">1</span>
 </code></pre></div>
 <p>Find source packages in <code>/tmp/psmdb/build/srpm/</code> and binary packages in <code>/tmp/psmdb/build/rpm/</code>.</p>
@@ -5236,7 +5275,7 @@ and restart it if the container exits.</p>
 <p><code>percona/percona-server-mongodb</code> is the name of the image to derive the container from.</p>
 </li>
 <li>
-<p><code>&lt;TAG&gt;</code> is the tag specifying the version you need. For example, <code>9.0.8-1</code>. Docker automatically identifies the architecture (x86_64 or ARM64) and pulls the respective image. <a href="https://hub.docker.com/r/percona/percona-server-mongodb/tags">See the full list of tags</a>.</p>
+<p><code>&lt;TAG&gt;</code> is the tag specifying the version you need. For example, <code>9.0.9-2</code>. Docker automatically identifies the architecture (x86_64 or ARM64) and pulls the respective image. <a href="https://hub.docker.com/r/percona/percona-server-mongodb/tags">See the full list of tags</a>.</p>
 </li>
 </ul>
 <h2 aria-level="4" id="install-docker-access-container-shell">Access container shell<a class="headerlink" href="#install-docker-access-container-shell" title="Permanent link">¶</a></h2>
@@ -5441,9 +5480,9 @@ run the following command: </p>
 <details class="example">
 <summary>Sample output</summary>
 <div class="no-copy highlight" id="connect-__highlight_2"><pre><span></span><code>Current Mongosh Log ID: 6598270a3a0c418751550ded
-Connecting to:      mongodb://127.0.0.1:27017/?directConnection=true&amp;serverSelectionTimeoutMS=2000&amp;appName=mongosh+2.14.2
-Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+Connecting to:      mongodb://127.0.0.1:27017/?directConnection=true&amp;serverSelectionTimeoutMS=2000&amp;appName=mongosh+2.14.3
+Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://docs.mongodb.com/mongodb-shell/    
 
@@ -8128,8 +8167,8 @@ In this case, the <code>useAuthorizationClaim</code> option must be set to false
 </li>
 <li>
 <p>Upon successful log in you must see the <strong>Login successful</strong> screen. In your MongoDB client, you should see the output as follows:</p>
-<div class="no-copy highlight" id="oidc-okta-__highlight_9"><pre><span></span><code>Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+<div class="no-copy highlight" id="oidc-okta-__highlight_9"><pre><span></span><code>Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -8156,8 +8195,8 @@ Enter the following code on that page: LRVCRLXP
 <li>Enter the code in the <strong>Activation Code</strong> field and click <strong>Next</strong></li>
 <li>
 <p>You should see the <strong>Device Activated</strong> message on the screen. In your MongoDB client, you should see the output as follows:</p>
-<div class="no-copy highlight" id="oidc-okta-__highlight_12"><pre><span></span><code>Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+<div class="no-copy highlight" id="oidc-okta-__highlight_12"><pre><span></span><code>Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -8588,8 +8627,8 @@ Waiting....
 <li>Approve the sign in request.</li>
 <li>
 <p>Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:</p>
-<div class="no-copy highlight" id="oidc-ping-__highlight_8"><pre><span></span><code>Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+<div class="no-copy highlight" id="oidc-ping-__highlight_8"><pre><span></span><code>Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -8617,8 +8656,8 @@ Waiting...
 <li>Approve the sign in request.</li>
 <li>
 <p>Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:</p>
-<div class="no-copy highlight" id="oidc-ping-__highlight_11"><pre><span></span><code>Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+<div class="no-copy highlight" id="oidc-ping-__highlight_11"><pre><span></span><code>Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -8842,8 +8881,8 @@ test&gt;
 <li>Log in with your credentials.</li>
 <li>
 <p>Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:</p>
-<div class="no-copy highlight" id="oidc-keycloak-__highlight_8"><pre><span></span><code>Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+<div class="no-copy highlight" id="oidc-keycloak-__highlight_8"><pre><span></span><code>Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -8871,8 +8910,8 @@ Waiting...
 <li>Approve the sign in request.</li>
 <li>
 <p>Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:</p>
-<div class="no-copy highlight" id="oidc-keycloak-__highlight_11"><pre><span></span><code>Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+<div class="no-copy highlight" id="oidc-keycloak-__highlight_11"><pre><span></span><code>Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -10480,7 +10519,7 @@ use the <code>setParameter</code> command as follows:</p>
     "isFromUserConnection": true,
     "ns": "admin.mytestcol",
     "collectionType": "admin",
-    "appName": "mongosh 2.14.2",
+    "appName": "mongosh 2.14.3",
     "command": {
       "insert": "###",
       "documents": [
@@ -11074,9 +11113,9 @@ to make changes at runtime:    </p>
 <details class="example">
 <summary>Sample output</summary>
 <div class="no-copy highlight" id="horizon-setup-__highlight_16"><pre><span></span><code>Current Mongosh Log ID: 68e90919857364d663248377
-Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&amp;tls=true&amp;tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&amp;tlsCAFile=%2Fcerts%2Fca.pem&amp;appName=mongosh+2.14.2
-Using MongoDB:      9.0.8-1
-Using Mongosh:      2.14.2
+Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&amp;tls=true&amp;tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&amp;tlsCAFile=%2Fcerts%2Fca.pem&amp;appName=mongosh+2.14.3
+Using MongoDB:      9.0.9-2
+Using Mongosh:      2.14.3
 
 rs0 [primary] test&gt;
 </code></pre></div>
@@ -11109,9 +11148,9 @@ rs0 [primary] test&gt;
 <details class="example">
 <summary>Sample output</summary>
 <div class="no-copy highlight" id="horizon-setup-__highlight_20"><pre><span></span><code>Current Mongosh Log ID: 68e90919857364d663248377
-Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&amp;tls=true&amp;tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&amp;tlsCAFile=%2Fcerts%2Fca.pem&amp;appName=mongosh+2.14.2
-Using MongoDB:  9.0.8-1
-Using Mongosh:  2.14.2
+Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&amp;tls=true&amp;tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&amp;tlsCAFile=%2Fcerts%2Fca.pem&amp;appName=mongosh+2.14.3
+Using MongoDB:  9.0.9-2
+Using Mongosh:  2.14.3
 
 rs0 [primary] test&gt;
 </code></pre></div>
@@ -11428,13 +11467,13 @@ See <a href="#install-upgrade-from-80">Upgrade from 8.0 to 9.0</a> for the major
 </code></pre></div>
 <details class="example">
 <summary>Sample output</summary>
-<div class="no-copy highlight" id="install-upgrade-from-mongodb-__highlight_4"><pre><span></span><code>ii  mongodb-org                      9.0.8                       amd64        MongoDB open source document-oriented database system (metapackage)
-ii  mongodb-org-database             9.0.8                       amd64        MongoDB open source document-oriented database system (metapackage)
-ii  mongodb-org-database-tools-extra 9.0.8                       amd64        Extra MongoDB database tools
-ii  mongodb-org-mongos               9.0.8                       amd64        MongoDB sharded cluster query router
-ii  mongodb-org-server               9.0.8                       amd64        MongoDB database server
-ii  mongodb-org-shell                9.0.8                       amd64        MongoDB shell client
-ii  mongodb-org-tools                9.0.8                       amd64        MongoDB tools
+<div class="no-copy highlight" id="install-upgrade-from-mongodb-__highlight_4"><pre><span></span><code>ii  mongodb-org                      9.0.9                       amd64        MongoDB open source document-oriented database system (metapackage)
+ii  mongodb-org-database             9.0.9                       amd64        MongoDB open source document-oriented database system (metapackage)
+ii  mongodb-org-database-tools-extra 9.0.9                       amd64        Extra MongoDB database tools
+ii  mongodb-org-mongos               9.0.9                       amd64        MongoDB sharded cluster query router
+ii  mongodb-org-server               9.0.9                       amd64        MongoDB database server
+ii  mongodb-org-shell                9.0.9                       amd64        MongoDB shell client
+ii  mongodb-org-tools                9.0.9                       amd64        MongoDB tools
 </code></pre></div>
 </details>
 </li>
@@ -11490,13 +11529,13 @@ sudo<span class="w"> </span>chown<span class="w"> </span>-R<span class="w"> </sp
 </code></pre></div>
 <details class="example">
 <summary>Sample output</summary>
-<div class="no-copy highlight" id="install-upgrade-from-mongodb-__highlight_11"><pre><span></span><code>mongodb-org-shell-9.0.8-1.el9.x86_64
-mongodb-org-database-9.0.8-1.el9.x86_64
-mongodb-org-9.0.8-1.el9.x86_64
+<div class="no-copy highlight" id="install-upgrade-from-mongodb-__highlight_11"><pre><span></span><code>mongodb-org-shell-9.0.9-1.el9.x86_64
+mongodb-org-database-9.0.9-1.el9.x86_64
+mongodb-org-9.0.9-1.el9.x86_64
 mongodb-database-tools-100.20.1-1.x86_64
-mongodb-org-server-9.0.8-1.el9.x86_64
-mongodb-org-mongos-9.0.8-1.el9.x86_64
-mongodb-org-tools-9.0.8-1.el9.x86_64
+mongodb-org-server-9.0.9-1.el9.x86_64
+mongodb-org-mongos-9.0.9-1.el9.x86_64
+mongodb-org-tools-9.0.9-1.el9.x86_64
 </code></pre></div>
 </details>
 </li>
@@ -11673,8 +11712,151 @@ sudo<span class="w"> </span>rm<span class="w"> </span>-f<span class="w"> </span>
 </div>
 </div></body></html></section></section><section class='print-page md-section' id='section-6' heading-number='6'><h1>Release notes<a class='headerlink' href='#section-6' title='Permanent link'></a></h1><section class="print-page" id="release_notes-index" heading-number="6.1"><html><head></head><body><h1 aria-level="2" id="release_notes-index-percona-server-for-mongodb-90-release-notes">Percona Server for MongoDB 9.0 release notes<a class="headerlink" href="#release_notes-index-percona-server-for-mongodb-90-release-notes" title="Permanent link">¶</a></h1>
 <ul>
+<li><a href="#release_notes-9.0.9-2">Percona Server for MongoDB 9.0.9-2 (2026-12-15)</a></li>
 <li><a href="#release_notes-9.0.8-1">Percona Server for MongoDB 9.0.8-1 (2026-12-03)</a></li>
-</ul></body></html></section><section class="print-page" id="release_notes-9.0.8-1" heading-number="6.2"><html><head></head><body><h1 aria-level="2" id="release_notes-9.0.8-1-percona-server-for-mongodb-908-1-2026-12-03">Percona Server for MongoDB 9.0.8-1 (2026-12-03)<a class="headerlink" href="#release_notes-9.0.8-1-percona-server-for-mongodb-908-1-2026-12-03" title="Permanent link">¶</a></h1>
+</ul></body></html></section><section class="print-page" id="release_notes-9.0.9-2" heading-number="6.2"><html><head></head><body><h1 aria-level="2" id="release_notes-9.0.9-2-percona-server-for-mongodb-909-2-2026-12-15">Percona Server for MongoDB 9.0.9-2 (2026-12-15)<a class="headerlink" href="#release_notes-9.0.9-2-percona-server-for-mongodb-909-2-2026-12-15" title="Permanent link">¶</a></h1>
+<p><a class="md-button" href="#install-index">Installation</a>
+<a class="md-button" href="#install-upgrade-from-mongodb">Upgrade from MongoDB Community</a></p>
+<div class="admonition warning">
+<p class="admonition-title">Technical Preview</p>
+<p>Percona Server for MongoDB 9.0.9-2 is available as a technical preview.</p>
+<p>We recommend that early adopters use this release for testing purposes only and not in production environments.</p>
+</div>
+<p><strong>Percona Server for MongoDB 9.0.9-2</strong> is a drop-in replacement for MongoDB Community Edition with <a href="#comparison">enterprise-grade features at no cost</a>. It supports the protocols and drivers of MongoDB Community 9.0.9 and includes the improvements and bug fixes from <a href="https://www.mongodb.com/docs/manual/release-notes/9.0/#909---dec-8-2026" target="_blank">MongoDB 9.0.9 Community Edition <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.9-2-upgrade-recommendation">Upgrade recommendation<a class="headerlink" href="#release_notes-9.0.9-2-upgrade-recommendation" title="Permanent link">¶</a></h2>
+<p>This release fixes security vulnerabilities inherited from upstream MongoDB. If you are testing an earlier 9.0 release, we strongly recommend <a href="#install-minor-upgrade">upgrading to <strong>9.0.9-2</strong></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.9-2-changelog">Changelog<a class="headerlink" href="#release_notes-9.0.9-2-changelog" title="Permanent link">¶</a></h2>
+<h3 aria-level="4" id="release_notes-9.0.9-2-improvements">Improvements<a class="headerlink" href="#release_notes-9.0.9-2-improvements" title="Permanent link">¶</a></h3>
+<ul>
+<li><a href="https://perconadev.atlassian.net/browse/PSMDB-2280">PSMDB-2280</a>: Percona Server for MongoDB is now built with the Clang compiler, following the same change in upstream MongoDB.</li>
+</ul>
+<h2 aria-level="3" id="release_notes-9.0.9-2-security-fixes-from-upstream-mongodb">Security fixes from upstream MongoDB<a class="headerlink" href="#release_notes-9.0.9-2-security-fixes-from-upstream-mongodb" title="Permanent link">¶</a></h2>
+<p>The severity categories below follow MongoDB’s <a href="https://nvd.nist.gov/vuln-metrics/cvss" target="_blank">CVSS 4.0 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> scores.</p>
+<h3 aria-level="4" id="release_notes-9.0.9-2-high-severity">High severity<a class="headerlink" href="#release_notes-9.0.9-2-high-severity" title="Permanent link">¶</a></h3>
+<ul>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-130939" target="_blank">SERVER-130939 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141604" target="_blank">CVE-2026-141604 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed unbounded memory growth when <code>$indexOfArray</code> processed large constant arrays. An authenticated user could send a crafted aggregation pipeline that exhausted server memory and terminated <code>mongod</code>, resulting in a denial-of-service.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136686" target="_blank">SERVER-136686 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141607" target="_blank">CVE-2026-141607 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a crash in the server-side JavaScript engine. An authenticated user with read access could cause the server to terminate.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-131772" target="_blank">SERVER-131772 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141609" target="_blank">CVE-2026-141609 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a use-after-free in the WiredTiger storage engine. An authenticated user with administrative privileges could crash the server or write attacker-controlled values into freed heap memory.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136677" target="_blank">SERVER-136677 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141613" target="_blank">CVE-2026-141613 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed unbounded memory allocation during index key generation. A user with read-write privileges could cause <code>mongod</code> to crash. On replica sets, automatic retries after restart could cause repeated outages until an operator intervened.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-134079" target="_blank">SERVER-134079 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141615" target="_blank">CVE-2026-141615 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed missing permission checks in sharding administration commands. An authenticated user with certain cluster or sharding management privileges could retrieve stored field values from collections they had no privileges to read.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137773" target="_blank">SERVER-137773 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141617" target="_blank">CVE-2026-141617 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a crash in the slot-based execution engine when aggregating time series data. A user with read-write privileges could insert a bucket whose <code>control.count</code> did not match its encoded measurements, causing <code>mongod</code> to terminate when it processed the bucket.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136662" target="_blank">SERVER-136662 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141618" target="_blank">CVE-2026-141618 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed enforcement of inherited authentication restrictions in <code>mongos</code> for roles granted through X.509 client certificates. A user with a trusted certificate and its key could read or modify data from a network location the restrictions should have blocked.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136744" target="_blank">SERVER-136744 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141620" target="_blank">CVE-2026-141620 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an authorization check on an administrative command. A user with certain cluster administrative privileges could drop collections outside their permissions, including protected system collections. Losing those collections could prevent all users from authenticating until an operator intervened.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136852" target="_blank">SERVER-136852 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141621" target="_blank">CVE-2026-141621 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed inconsistent replication of updates to documents with duplicate top-level field names. Updates from a user with write privileges could leave replica set members with different data, cause members to shut down, or prevent further writes.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136855" target="_blank">SERVER-136855 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141622" target="_blank">CVE-2026-141622 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where diagnostic output could expose credentials from the initial handshake. A user with cluster monitoring privileges could read another user’s credentials and authenticate as that user.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136887" target="_blank">SERVER-136887 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141626" target="_blank">CVE-2026-141626 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an ordering error that could cause an array update to process the same element twice. A user with write privileges on a single collection could cause the server to terminate with one update.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136889" target="_blank">SERVER-136889 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141627" target="_blank">CVE-2026-141627 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a missing type check during aggregation plan compilation. A user with read privileges could terminate the server process with a crafted aggregation request.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136930" target="_blank">SERVER-136930 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141628" target="_blank">CVE-2026-141628 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a null pointer dereference when processing a profiling filter containing server-side JavaScript. A user with privileges to configure profiling on a database could cause <code>mongod</code> to terminate.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137416" target="_blank">SERVER-137416 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141634" target="_blank">CVE-2026-141634 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a missing authorization check in aggregation pipelines that combine search results. A user with access only to collection metadata could read documents in that collection.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137571" target="_blank">SERVER-137571 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141636" target="_blank">CVE-2026-141636 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed missing limits on client-supplied input in session management. An authenticated user with basic database access could make the server retain a growing amount of data in memory and perform unbounded background cleanup, exhausting memory and CPU and causing a denial-of-service.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137592" target="_blank">SERVER-137592 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141639" target="_blank">CVE-2026-141639 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where collection validation could stop the server instead of returning an error. A user with database maintenance privileges could cause an outage until the server restarted.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136369" target="_blank">SERVER-136369 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141641" target="_blank">CVE-2026-141641 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an authorization issue in aggregations that combine ranked results from several inputs. A user with read access only to a view could see documents and fields the view should hide.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-136361" target="_blank">SERVER-136361 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141642" target="_blank">CVE-2026-141642 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where an aggregation could skip a view’s filters when it accessed the view through another view. A user with read access to the outer view could see documents or fields the inner view should hide.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-138580" target="_blank">SERVER-138580 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141644" target="_blank">CVE-2026-141644 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a crash during X.509 authentication. An unauthenticated client could stop a server that used an X.509-capable cluster authentication mode and accepted client connections without a certificate.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-138873" target="_blank">SERVER-138873 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141645" target="_blank">CVE-2026-141645 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a heap buffer overflow when decompressing time series data. A user with read-write privileges could corrupt server memory and cause the server to stop.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-138665" target="_blank">SERVER-138665 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141646" target="_blank">CVE-2026-141646 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a crash when creating a time series collection with simple collation. A user authorized to create collections or insert documents could cause the server to terminate.</p>
+</li>
+</ul>
+<h3 aria-level="4" id="release_notes-9.0.9-2-medium-severity">Medium severity<a class="headerlink" href="#release_notes-9.0.9-2-medium-severity" title="Permanent link">¶</a></h3>
+<ul>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-130757" target="_blank">SERVER-130757 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141605" target="_blank">CVE-2026-141605 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where hybrid search could skip a view filter. An authenticated user could read documents that the view excluded.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-135003" target="_blank">SERVER-135003 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141616" target="_blank">CVE-2026-141616 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where server-side JavaScript operations on a shard could share an execution environment across users. An authenticated user without collection privileges could see another user’s arguments or alter that user’s results.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137004" target="_blank">SERVER-137004 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141629" target="_blank">CVE-2026-141629 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed excessive CPU usage when parsing certain query filters. A query from a user with read privileges could slow the server for other users, even after the user disconnected. Operators could not cancel the work through normal controls.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137006" target="_blank">SERVER-137006 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141630" target="_blank">CVE-2026-141630 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where <code>$merge</code> could treat source values that resembled query operators as query predicates. A user with write access only to the source collection could influence an aggregation running with higher privileges and cause it to modify or remove target data without authorization.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137292" target="_blank">SERVER-137292 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141633" target="_blank">CVE-2026-141633 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a race condition in document validation that could release the same memory twice during concurrent writes. A user with basic write privileges could corrupt server memory and make the server unavailable.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137529" target="_blank">SERVER-137529 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141635" target="_blank">CVE-2026-141635 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a query planner issue that affected certain non-default configurations. A user with read access to a filtered view could see records the view should exclude.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137591" target="_blank">SERVER-137591 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141637" target="_blank">CVE-2026-141637 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed inefficient hashing of client-supplied session IDs. An authenticated user, even without assigned privileges, could make a shared server cache do excessive work. This could slow other clients and require an operator to intervene to complete a shutdown.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-132644" target="_blank">SERVER-132644 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141640" target="_blank">CVE-2026-141640 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an issue where the query optimizer ignored collation when rewriting a filter. A user with read privileges could receive incorrect results, including documents the filter should exclude.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137654" target="_blank">SERVER-137654 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141643" target="_blank">CVE-2026-141643 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a use-after-free during aggregation on a view. A user with read privileges could cause <code>mongod</code> to terminate.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137637" target="_blank">SERVER-137637 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-141647" target="_blank">CVE-2026-141647 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed a use-after-free during document lookup in a search aggregation. On deployments with search enabled, interrupting a query from a user with read access to a view could cause the server to terminate.</p>
+</li>
+<li>
+<p><a href="https://jira.mongodb.org/browse/SERVER-137126" target="_blank">SERVER-137126 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> (<a href="https://www.cve.org/CVERecord?id=CVE-2026-147580" target="_blank">CVE-2026-147580 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>): Fixed an authorization issue in nested aggregation pipelines. A user with read access only to a view could see data that its filters should exclude.</p>
+</li>
+</ul>
+<p>For the complete upstream changelog, see the <a href="https://www.mongodb.com/docs/manual/release-notes/9.0-changelog/#909-changelog" target="_blank">MongoDB 9.0.9 changelog <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<h2 aria-level="3" id="release_notes-9.0.9-2-tools-packaged-with-this-release">Tools packaged with this release<a class="headerlink" href="#release_notes-9.0.9-2-tools-packaged-with-this-release" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th><strong>Tool</strong></th>
+<th><strong>Base version</strong></th>
+<th><strong>Release notes</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MongoDB Shell (<code>mongosh</code>)</td>
+<td>2.14.3</td>
+<td><a href="https://www.mongodb.com/docs/mongodb-shell/changelog/#v2143" target="_blank">Upstream release notes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a></td>
+</tr>
+<tr>
+<td>MongoDB Database Tools</td>
+<td>100.20.1</td>
+<td><a href="https://www.mongodb.com/docs/database-tools/release-notes/dbtools-100.20.0-changelog/#100201-changelog" target="_blank">Upstream release notes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a></td>
+</tr>
+</tbody>
+</table></body></html></section><section class="print-page" id="release_notes-9.0.8-1" heading-number="6.3"><html><head></head><body><h1 aria-level="2" id="release_notes-9.0.8-1-percona-server-for-mongodb-908-1-2026-12-03">Percona Server for MongoDB 9.0.8-1 (2026-12-03)<a class="headerlink" href="#release_notes-9.0.8-1-percona-server-for-mongodb-908-1-2026-12-03" title="Permanent link">¶</a></h1>
 <p><a class="md-button" href="#install-index">Installation</a>
 <a class="md-button" href="https://www.mongodb.com/docs/manual/release-notes/9.0-upgrade-standalone/">Upgrade</a></p>
 <div class="admonition warning">
@@ -11955,13 +12137,13 @@ and configuration parameters in <code>/etc/mongod.conf</code>.</p></body></html>
 </div>
 <h3 aria-level="4" id="sbom-binary-tarball">Binary tarball<a class="headerlink" href="#sbom-binary-tarball" title="Permanent link">¶</a></h3>
 <div class="highlight" id="sbom-__highlight_1"><pre><span></span><code><span class="c1"># Confirm the SBOM is bundled</span>
-tar<span class="w"> </span>tzf<span class="w"> </span>percona-server-mongodb-9.0.8-1-x86_64.&lt;os_codename&gt;.tar.gz<span class="w"> </span><span class="se">\</span>
+tar<span class="w"> </span>tzf<span class="w"> </span>percona-server-mongodb-9.0.9-2-x86_64.&lt;os_codename&gt;.tar.gz<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>doc/sbom.cdx.json
 
 <span class="c1"># Extract and scan</span>
-tar<span class="w"> </span>xzf<span class="w"> </span>percona-server-mongodb-9.0.8-1-x86_64.&lt;os_codename&gt;.tar.gz<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>-C<span class="w"> </span>/tmp<span class="w"> </span>percona-server-mongodb-9.0.8-1-x86_64.&lt;os_codename&gt;/doc/sbom.cdx.json
-grype<span class="w"> </span>sbom:/tmp/percona-server-mongodb-9.0.8-1-x86_64.&lt;os_codename&gt;/doc/sbom.cdx.json
+tar<span class="w"> </span>xzf<span class="w"> </span>percona-server-mongodb-9.0.9-2-x86_64.&lt;os_codename&gt;.tar.gz<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>-C<span class="w"> </span>/tmp<span class="w"> </span>percona-server-mongodb-9.0.9-2-x86_64.&lt;os_codename&gt;/doc/sbom.cdx.json
+grype<span class="w"> </span>sbom:/tmp/percona-server-mongodb-9.0.9-2-x86_64.&lt;os_codename&gt;/doc/sbom.cdx.json
 </code></pre></div>
 <h3 aria-level="4" id="sbom-rpm-package">RPM package<a class="headerlink" href="#sbom-rpm-package" title="Permanent link">¶</a></h3>
 <div class="highlight" id="sbom-__highlight_2"><pre><span></span><code><span class="c1"># Confirm the package installs the SBOM</span>
@@ -12006,12 +12188,12 @@ grype<span class="w"> </span>--distro<span class="w"> </span>ubuntu:24.04<span c
 <h4 aria-level="5" id="sbom-scan-via-oci-referrers-api-recommended">Scan via OCI Referrers API (recommended)<a class="headerlink" href="#sbom-scan-via-oci-referrers-api-recommended" title="Permanent link">¶</a></h4>
 <p><code>trivy image --sbom-sources oci</code> fetches the attached SBOM via the OCI Referrers API and scans it, without pulling the image:</p>
 <div class="highlight" id="sbom-__highlight_4"><pre><span></span><code>trivy<span class="w"> </span>image<span class="w"> </span>--severity<span class="w"> </span>HIGH,CRITICAL<span class="w"> </span>--sbom-sources<span class="w"> </span>oci<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>docker.io/percona/percona-server-mongodb:9.0.8-1-amd64
+<span class="w">    </span>docker.io/percona/percona-server-mongodb:9.0.9-2-amd64
 </code></pre></div>
 <h4 aria-level="5" id="sbom-scan-the-embedded-sbom">Scan the embedded SBOM<a class="headerlink" href="#sbom-scan-the-embedded-sbom" title="Permanent link">¶</a></h4>
-<p>Scan the embedded SBOM from inside the container image: <code>9.0.8-1-amd64</code>:</p>
+<p>Scan the embedded SBOM from inside the container image: <code>9.0.9-2-amd64</code>:</p>
 <div class="highlight" id="sbom-__highlight_5"><pre><span></span><code>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-it<span class="w"> </span>--entrypoint<span class="w"> </span>cat<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>docker.io/percona/percona-server-mongodb:9.0.8-1-amd64<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>docker.io/percona/percona-server-mongodb:9.0.9-2-amd64<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>/usr/share/doc/percona-server-mongodb-server/sbom.cdx.json<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span><span class="p">|</span><span class="w"> </span>grype<span class="w"> </span>--from<span class="w"> </span>sbom
 </code></pre></div>
@@ -12022,7 +12204,7 @@ grype<span class="w"> </span>--distro<span class="w"> </span>ubuntu:24.04<span c
 <li>
 <p>Use the per-architecture tag to resolve directly to the image manifest:</p>
 <div class="highlight" id="sbom-__highlight_6"><pre><span></span><code>oras<span class="w"> </span>discover<span class="w"> </span>--format<span class="w"> </span>tree<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>docker.io/percona/percona-server-mongodb:9.0.8-1-amd64
+<span class="w">    </span>docker.io/percona/percona-server-mongodb:9.0.9-2-amd64
 </code></pre></div>
 <details class="example">
 <summary>Output</summary>
@@ -12046,7 +12228,7 @@ grype<span class="w"> </span>--distro<span class="w"> </span>ubuntu:24.04<span c
 </code></pre></div>
 <details class="example">
 <summary>Output</summary>
-<div class="highlight" id="sbom-__highlight_10"><pre><span></span><code>percona-server-mongodb-9.0.8-1-amd64.cdx.json
+<div class="highlight" id="sbom-__highlight_10"><pre><span></span><code>percona-server-mongodb-9.0.9-2-amd64.cdx.json
 </code></pre></div>
 </details>
 </li>
@@ -12054,18 +12236,18 @@ grype<span class="w"> </span>--distro<span class="w"> </span>ubuntu:24.04<span c
 <h2 aria-level="3" id="sbom-filtering-vulnerabilities-with-openvex">Filtering vulnerabilities with OpenVEX<a class="headerlink" href="#sbom-filtering-vulnerabilities-with-openvex" title="Permanent link">¶</a></h2>
 <p><a href="https://github.com/openvex/spec" target="_blank">OpenVEX <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> is an open, minimal format for Vulnerability Exploitability eXchange (VEX) statements. A VEX document records whether a known vulnerability (CVE) in a component actually affects a given product — for example, the vulnerable code path is unreachable, the issue is already fixed, or it’s still under investigation. Scanners that support VEX use these statements to suppress vulnerabilities that don’t actually apply, cutting down on noise from CVEs in bundled dependencies that PSMDB isn’t actually exposed to.</p>
 <p>Percona publishes an OpenVEX document for every PSMDB release.</p>
-<p>The <code>VEX</code> file for version 9.0.8-1 is available at:</p>
-<p><code>https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-9.0.8-1.vex.json</code></p>
+<p>The <code>VEX</code> file for version 9.0.9-2 is available at:</p>
+<p><code>https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-9.0.9-2.vex.json</code></p>
 <p>Pass the document to Grype’s <code>--vex</code> flag along with any SBOM scan on this page. For example, when scanning the SBOM of an RPM package:</p>
 <div class="highlight" id="sbom-__highlight_11"><pre><span></span><code><span class="c1"># Download the OpenVEX document for this release</span>
-curl<span class="w"> </span>-fsSLO<span class="w"> </span>https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-9.0.8-1.vex.json
+curl<span class="w"> </span>-fsSLO<span class="w"> </span>https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-9.0.9-2.vex.json
 
 <span class="c1"># Scan the SBOM and filter out vulnerabilities addressed in the VEX document</span>
-grype<span class="w"> </span>--distro<span class="w"> </span>&lt;os_name&gt;:&lt;os_version&gt;<span class="w"> </span>--vex<span class="o">=</span>percona-server-mongodb-9.0.8-1.vex.json<span class="w"> </span>sbom:/usr/share/doc/percona-server-mongodb-server/sbom.cdx.json
+grype<span class="w"> </span>--distro<span class="w"> </span>&lt;os_name&gt;:&lt;os_version&gt;<span class="w"> </span>--vex<span class="o">=</span>percona-server-mongodb-9.0.9-2.vex.json<span class="w"> </span>sbom:/usr/share/doc/percona-server-mongodb-server/sbom.cdx.json
 </code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>With version 9.0.8-1, the example above should not report <a href="https://nvd.nist.gov/vuln/detail/cve-2026-6231" target="_blank">CVE-2026-6231 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> because Percona fixed it in this release. In earlier releases, this vulnerability affected Percona Server for MongoDB deployments that use <a href="https://www.mongodb.com/docs/manual/core/queryable-encryption/about-qe-csfle/" target="_blank">Queryable Encryption <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
+<p>With version 9.0.9-2, the example above should not report <a href="https://nvd.nist.gov/vuln/detail/cve-2026-6231" target="_blank">CVE-2026-6231 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a> because Percona fixed it in this release. In earlier releases, this vulnerability affected Percona Server for MongoDB deployments that use <a href="https://www.mongodb.com/docs/manual/core/queryable-encryption/about-qe-csfle/" target="_blank">Queryable Encryption <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"></path></svg></span></a>.</p>
 </div></body></html></section><section class="print-page" id="glossary" heading-number="8.2"><html><head></head><body><h1 aria-level="2" id="glossary-glossary">Glossary<a class="headerlink" href="#glossary-glossary" title="Permanent link">¶</a></h1>
 <h2 aria-level="3" id="glossary-acid">ACID<a class="headerlink" href="#glossary-acid" title="Permanent link">¶</a></h2>
 <p>Set of properties that guarantee database transactions are processed reliably. Stands for <a href="#glossary-atomicity">Atomicity</a>, <a href="#glossary-consistency">Consistency</a>, <a href="#glossary-isolation">Isolation</a>, <a href="#glossary-durability">Durability</a>.</p>
@@ -12218,7 +12400,7 @@ grype<span class="w"> </span>--distro<span class="w"> </span>&lt;os_name&gt;:&lt
 <p>The following is an example of the collected data generated by the <code>mongod</code> instance of the config server replica set of the sharded cluster:    </p>
 <div class="highlight" id="telemetry-__highlight_1"><pre><span></span><code><span class="p">{</span>
 <span class="w">    </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mongod"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"pillar_version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.8"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"pillar_version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.9"</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">"pro_features"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
 <span class="w">    </span><span class="nt">"db_instance_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"65e9977d58deb2f66faa591c"</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">"db_internal_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"65e9977d58deb2f66faa591c"</span><span class="p">,</span>
@@ -12236,7 +12418,7 @@ grype<span class="w"> </span>--distro<span class="w"> </span>&lt;os_name&gt;:&lt
 <p>The following is an example of the collected data generated by the <code>mongos</code> instance. </p>
 <div class="highlight" id="telemetry-__highlight_2"><pre><span></span><code><span class="p">{</span>
 <span class="w">    </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mongos"</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">"pillar_version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.8"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"pillar_version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.9"</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">"pro_features"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
 <span class="w">    </span><span class="nt">"db_instance_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"6690fea9066216c6d9d77044"</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">"uptime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"4"</span><span class="p">,</span>
@@ -12264,7 +12446,7 @@ grype<span class="w"> </span>--distro<span class="w"> </span>&lt;os_name&gt;:&lt
 <span class="w">        </span><span class="p">},</span>
 <span class="w">        </span><span class="p">{</span>
 <span class="w">          </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pillar_version"</span><span class="p">,</span>
-<span class="w">          </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.8"</span>
+<span class="w">          </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.9"</span>
 <span class="w">        </span><span class="p">}</span>
 <span class="w">      </span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
@@ -12404,7 +12586,7 @@ grype<span class="w"> </span>--distro<span class="w"> </span>&lt;os_name&gt;:&lt
 <li><code>--name psmdb</code> - Assigns the name “psmdb” to the container.</li>
 <li><code>--restart always</code> - Configures the container to restart automatically if it stops or crashes.</li>
 <li><code>-e PERCONA_TELEMETRY_DISABLE=1</code> - Sets an environment variable within the container. In this case, it disables telemetry for Percona Server for MongoDB.</li>
-<li><code>percona/percona-server-mongodb:&lt;TAG&gt;-multi</code> - Specifies the image to use for the container. For example, <code>9.0.8-1-multi</code>. The <code>multi</code> part of the tag serves to identify the architecture (x86_64 or ARM64) and use the respective image.</li>
+<li><code>percona/percona-server-mongodb:&lt;TAG&gt;-multi</code> - Specifies the image to use for the container. For example, <code>9.0.9-2-multi</code>. The <code>multi</code> part of the tag serves to identify the architecture (x86_64 or ARM64) and use the respective image.</li>
 </ul>
 </div>
 </div>
@@ -12526,6 +12708,7 @@ and subsequent uses, where such omission does not cause confusion.</p>
 this Trademark Policy, please contact <a href="mailto:trademarks@percona.com">trademarks@percona.com</a> for assistance and
 we will do our very best to be helpful.</p></body></html></section></section><section class="print-page" id="lifecycle" heading-number="9"><html><head></head><body><h1 id="lifecycle-percona-software-and-platform-lifecycle">Percona Software and Platform Lifecycle<a class="headerlink" href="#lifecycle-percona-software-and-platform-lifecycle" title="Permanent link">¶</a></h1>
 <p>See the <a href="https://www.percona.com/services/policies/percona-software-support-lifecycle#mongodb">Percona Release Lifecycle Overview</a> for information about support and platform end-of-life dates</p></body></html></section></div><style>
+
 
 
 
