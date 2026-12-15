@@ -31,7 +31,7 @@ The command does the following:
 Note that if you plan to run physical backups and restores with Percona Backup for MongoDB, the restart policy must **not** be set to `always` or `on-success`. This is because the database must not be automatically restarted during physical restores, as this is controlled by the pbm-agent. Read more about [physical restores in PBM documentation](https://docs.percona.com/percona-backup-mongodb/usage/restore-physical.html#considerations) .
 
 - `percona/percona-server-mongodb` is the name of the image to derive the container from.
-- `<TAG>` is the tag specifying the version you need. For example, `8.3.17-5`. Docker automatically identifies the architecture (x86_64 or ARM64) and pulls the respective image. [See the full list of tags](https://hub.docker.com/r/percona/percona-server-mongodb/tags).
+- `<TAG>` is the tag specifying the version you need. For example, `8.3.18-6`. Docker automatically identifies the architecture (x86_64 or ARM64) and pulls the respective image. [See the full list of tags](https://hub.docker.com/r/percona/percona-server-mongodb/tags).
 
 ## Access container shell
 

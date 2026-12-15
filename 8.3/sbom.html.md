@@ -38,13 +38,13 @@ Trivy can, however, scan the SBOMs attached to Percona Server for MongoDB Docker
 
 ```bash
 # Confirm the SBOM is bundled
-tar tzf percona-server-mongodb-8.3.17-5-x86_64.<os_codename>.tar.gz \
+tar tzf percona-server-mongodb-8.3.18-6-x86_64.<os_codename>.tar.gz \
     | grep doc/sbom.cdx.json
 
 # Extract and scan
-tar xzf percona-server-mongodb-8.3.17-5-x86_64.<os_codename>.tar.gz \
-    -C /tmp percona-server-mongodb-8.3.17-5-x86_64.<os_codename>/doc/sbom.cdx.json
-grype sbom:/tmp/percona-server-mongodb-8.3.17-5-x86_64.<os_codename>/doc/sbom.cdx.json
+tar xzf percona-server-mongodb-8.3.18-6-x86_64.<os_codename>.tar.gz \
+    -C /tmp percona-server-mongodb-8.3.18-6-x86_64.<os_codename>/doc/sbom.cdx.json
+grype sbom:/tmp/percona-server-mongodb-8.3.18-6-x86_64.<os_codename>/doc/sbom.cdx.json
 ```
 
 ### RPM package
@@ -82,16 +82,16 @@ Each PSMDB Docker image (Docker Hub `docker.io/percona/percona-server-mongodb-se
 
 ```bash
 trivy image --severity HIGH,CRITICAL --sbom-sources oci \
-    docker.io/percona/percona-server-mongodb:8.3.17-5-amd64
+    docker.io/percona/percona-server-mongodb:8.3.18-6-amd64
 ```
 
 #### Scan the embedded SBOM
 
-Scan the embedded SBOM from inside the container image: `8.3.17-5-amd64`:
+Scan the embedded SBOM from inside the container image: `8.3.18-6-amd64`:
 
 ```bash
 docker run --rm -it --entrypoint cat \
-    docker.io/percona/percona-server-mongodb:8.3.17-5-amd64 \
+    docker.io/percona/percona-server-mongodb:8.3.18-6-amd64 \
     /usr/share/doc/percona-server-mongodb-server/sbom.cdx.json \
     | grype --from sbom
 ```
@@ -106,7 +106,7 @@ Follow these steps:
 
    ```bash
    oras discover --format tree \
-       docker.io/percona/percona-server-mongodb:8.3.17-5-amd64
+       docker.io/percona/percona-server-mongodb:8.3.18-6-amd64
    ```
 
    Output
@@ -136,7 +136,7 @@ Follow these steps:
    Output
 
    ```text
-   percona-server-mongodb-8.3.17-5-amd64.cdx.json
+   percona-server-mongodb-8.3.18-6-amd64.cdx.json
    ```
 
 ## Filtering vulnerabilities with OpenVEX
@@ -150,19 +150,19 @@ Percona publishes an OpenVEX document for every PSMDB release, plus one combined
 | Per-release      | `https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-<VERSION>.openvex.json` |
 | All releases     | <https://percona.github.io/percona-server-mongodb/vex/openvex.json>                                  |
 
-For example, the document for version 8.3.17-5 is available at:
+For example, the document for version 8.3.18-6 is available at:
 
-`https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.17-5.openvex.json`
+`https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.18-6.openvex.json`
 
 Pass the document to Grype’s `--vex` flag together with any SBOM scan on this page. For example, combined with the binary tarball scan:
 
 ```bash
 # Download the OpenVEX document for this release
-curl -sLO https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.17-5.openvex.json
+curl -sLO https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.18-6.openvex.json
 
 # Scan the SBOM and filter out vulnerabilities addressed in the VEX document
-grype sbom:/tmp/percona-server-mongodb-8.3.17-5-x86_64.<os_codename>/doc/sbom.cdx.json \
-    --vex percona-server-mongodb-8.3.17-5.openvex.json
+grype sbom:/tmp/percona-server-mongodb-8.3.18-6-x86_64.<os_codename>/doc/sbom.cdx.json \
+    --vex percona-server-mongodb-8.3.18-6.openvex.json
 ```
 
 Vulnerabilities that Percona has marked as `not_affected` or `fixed` in the VEX document are excluded from the scan results.

@@ -19,7 +19,7 @@ The steps are the following:
    ```text
    Current Mongosh Log ID: 6598270a3a0c418751550ded
    Connecting to:      mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.0.0
-   Using MongoDB:      8.3.17-5
+   Using MongoDB:      8.3.18-6
    Using Mongosh:      2.0.0    
 
    For mongosh info see: https://docs.mongodb.com/mongodb-shell/    

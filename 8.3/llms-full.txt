@@ -14,7 +14,7 @@ Percona Server for MongoDB is an enhanced, fully compatible, source available, d
 
 To see which version of Percona Server for MongoDB you are using check the value of the `psmdbVersion` key in the output of the [buildInfo](https://docs.mongodb.com/manual/reference/command/buildInfo/#dbcmd.buildInfo) database command. If this key does not exist, Percona Server for MongoDB is not installed on the server.
 
-[What’s new in Percona Server for MongoDB 8.3.17-5](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.17-5.md)
+[What’s new in Percona Server for MongoDB 8.3.18-6](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.18-6.md)
 
 ## Installation guides
 
@@ -287,13 +287,13 @@ To install a specific version of Percona Server for MongoDB, do the following:
    Sample output:
 
    ```bash
-   percona-server-mongodb | 8.3.17-5.bullseye | http://repo.percona.com/psmdb-83/apt bullseye/main amd64 Packages
+   percona-server-mongodb | 8.3.18-6.bullseye | http://repo.percona.com/psmdb-83/apt bullseye/main amd64 Packages
    ```
 
-1. Install a specific version packages. You must specify each package with the version number. For example, to install Percona Server for MongoDB 8.3.17-5, run the following command:
+1. Install a specific version packages. You must specify each package with the version number. For example, to install Percona Server for MongoDB 8.3.18-6, run the following command:
 
    ```bash
-   sudo apt install percona-server-mongodb=8.3.17-5.bullseye percona-server-mongodb-mongos=8.3.17-5.bullseye percona-server-mongodb-shell=8.3.17-5.bullseye percona-server-mongodb-server=8.3.17-5.bullseye percona-server-mongodb-tools=8.3.17-5.bullseye
+   sudo apt install percona-server-mongodb=8.3.18-6.bullseye percona-server-mongodb-mongos=8.3.18-6.bullseye percona-server-mongodb-shell=8.3.18-6.bullseye percona-server-mongodb-server=8.3.18-6.bullseye percona-server-mongodb-tools=8.3.18-6.bullseye
    ```
 
 By default, Percona Server for MongoDB stores data files in `/var/lib/mongodb/` and configuration parameters in `/etc/mongod.conf`.
@@ -416,13 +416,13 @@ To install a specific version of *Percona Server for MongoDB*, do the following:
    ```bash
        Available Packages
 
-   percona-server-mongodb.x86_64    8.3.17-5.el9       psmdb-80-release-x86_64
+   percona-server-mongodb.x86_64    8.3.18-6.el9       psmdb-80-release-x86_64
    ```
 
-1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.3.17-5, run the following command:
+1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.3.18-6, run the following command:
 
    ```bash
-   sudo yum install percona-server-mongodb-8.3.17-5.el9
+   sudo yum install percona-server-mongodb-8.3.18-6.el9
    ```
 
 By default, Percona Server for MongoDB stores data files in `/var/lib/mongodb/` and configuration parameters in `/etc/mongod.conf`.
@@ -563,13 +563,13 @@ To install a specific version of *Percona Server for MongoDB*, do the following:
    ```bash
        Available Packages
 
-   percona-server-mongodb.x86_64    8.3.17-5.el9       psmdb-80-release-x86_64
+   percona-server-mongodb.x86_64    8.3.18-6.el9       psmdb-80-release-x86_64
    ```
 
-1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.3.17-5, run the following command:
+1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.3.18-6, run the following command:
 
    ```bash
-   sudo yum install percona-server-mongodb-8.3.17-5.el9
+   sudo yum install percona-server-mongodb-8.3.18-6.el9
    ```
 
 and configuration parameters in `/etc/mongod.conf`.
@@ -716,13 +716,13 @@ To install a specific version of *Percona Server for MongoDB*, do the following:
    ```bash
        Available Packages
 
-   percona-server-mongodb.aarch64    8.3.17-5.amzn2023       psmdb-83-release-aarch64
+   percona-server-mongodb.aarch64    8.3.18-6.amzn2023       psmdb-83-release-aarch64
    ```
 
-1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.3.17-5, run the following command:
+1. Install a specific version packages. For example, to install *Percona Server for MongoDB* 8.3.18-6, run the following command:
 
    ```bash
-   sudo yum install percona-server-mongodb-8.3.17-5.amzn2023
+   sudo yum install percona-server-mongodb-8.3.18-6.amzn2023
    ```
 
 By default, Percona Server for MongoDB stores data files in `/var/lib/mongodb/` and configuration parameters in `/etc/mongod.conf`.
@@ -799,8 +799,8 @@ You can find links to the binary tarballs under the *Generic Linux* menu item on
 
 There are the following tarballs available:
 
-- `percona-server-mongodb-8.3.17-5-x86_64.<operating-system>.tar.gz` is the tarball for a [supported operating system](https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb).
-- `percona-mongodb-mongosh-2.14.1-x86_64.tar.gz` is the tarball for `mongosh` shell.
+- `percona-server-mongodb-8.3.18-6-x86_64.<operating-system>.tar.gz` is the tarball for a [supported operating system](https://www.percona.com/services/policies/percona-software-platform-lifecycle#mongodb).
+- `percona-mongodb-mongosh-2.14.3-x86_64.tar.gz` is the tarball for `mongosh` shell.
 
 Note that tarballs are available only for the x86_64 architecture.
 
@@ -808,9 +808,9 @@ Note that tarballs are available only for the x86_64 architecture.
 
 | Type     | Name                                                             | Description                                                                         |
 | -------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Full     | percona-server-mongodb-8.3.17-5-x86_64..tar.gz                   | Contains binaries and libraries                                                     |
-| Minimal  | percona-server-mongodb-8.3.17-5-x86_64.-minimal.tar.gz           | Contains binaries and libraries without debug symbols                               |
-| Checksum | percona-server-mongodb-8.3.17-5-x86_64.-minimal.tar.gz.sha256sum | Contains the MD5 checksum to verify the integrity of the files after the extraction |
+| Full     | percona-server-mongodb-8.3.18-6-x86_64..tar.gz                   | Contains binaries and libraries                                                     |
+| Minimal  | percona-server-mongodb-8.3.18-6-x86_64.-minimal.tar.gz           | Contains binaries and libraries without debug symbols                               |
+| Checksum | percona-server-mongodb-8.3.18-6-x86_64.-minimal.tar.gz.sha256sum | Contains the MD5 checksum to verify the integrity of the files after the extraction |
 
 ## Preconditions
 
@@ -853,21 +853,21 @@ The following steps describe how to install Percona Server for MongoDB **on Orac
 1. Fetch the binary tarballs:
 
    ```bash
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.17-5/binary/tarball/percona-server-mongodb-8.3.17-5-x86_64.ol9.tar.gz
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.17-5/binary/tarball/percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.18-6/binary/tarball/percona-server-mongodb-8.3.18-6-x86_64.ol9.tar.gz
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.18-6/binary/tarball/percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Extract the tarballs
 
    ```bash
-   tar -xf percona-server-mongodb-8.3.17-5-x86_64.ol9.tar.gz
-   tar -xf percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   tar -xf percona-server-mongodb-8.3.18-6-x86_64.ol9.tar.gz
+   tar -xf percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Add the location of the binaries to the `PATH` variable:
 
    ```bash
-   export PATH=~/percona-server-mongodb-8.3.17-5-x86_64.ol9/bin/:~/percona-mongodb-mongosh-2.14.1-x86_64/bin/:$PATH
+   export PATH=~/percona-server-mongodb-8.3.18-6-x86_64.ol9/bin/:~/percona-mongodb-mongosh-2.14.3-x86_64/bin/:$PATH
    ```
 
 1. Create the default data directory:
@@ -894,22 +894,22 @@ The following steps describe how to install Percona Server for MongoDB **on Ubun
 1. Fetch the binary tarballs:
 
    ```bash
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.17-5/binary/tarball/percona-server-mongodb-8.3.17-5-x86_64.jammy.tar.gz
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.18-6/binary/tarball/percona-server-mongodb-8.3.18-6-x86_64.jammy.tar.gz
 
-   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.17-5/binary/tarball/percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   curl -O https://downloads.percona.com/downloads/percona-server-mongodb-8.3/percona-server-mongodb-8.3.18-6/binary/tarball/percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Extract the tarballs
 
    ```bash
-   tar -xf percona-server-mongodb-8.3.17-5-x86_64.jammy.tar.gz
-   tar -xf percona-mongodb-mongosh-2.14.1-x86_64.tar.gz
+   tar -xf percona-server-mongodb-8.3.18-6-x86_64.jammy.tar.gz
+   tar -xf percona-mongodb-mongosh-2.14.3-x86_64.tar.gz
    ```
 
 1. Add the location of the binaries to the `PATH` variable:
 
    ```bash
-   export PATH=~/percona-server-mongodb-8.3.17-5-x86_64.jammy/bin/:~/percona-mongodb-mongosh-2.14.1-x86_64/bin/:$PATH
+   export PATH=~/percona-server-mongodb-8.3.18-6-x86_64.jammy/bin/:~/percona-mongodb-mongosh-2.14.3-x86_64/bin/:$PATH
    ```
 
 1. Create the default data directory:
@@ -1317,7 +1317,7 @@ The command does the following:
 Note that if you plan to run physical backups and restores with Percona Backup for MongoDB, the restart policy must **not** be set to `always` or `on-success`. This is because the database must not be automatically restarted during physical restores, as this is controlled by the pbm-agent. Read more about [physical restores in PBM documentation](https://docs.percona.com/percona-backup-mongodb/usage/restore-physical.html#considerations) .
 
 - `percona/percona-server-mongodb` is the name of the image to derive the container from.
-- `<TAG>` is the tag specifying the version you need. For example, `8.3.17-5`. Docker automatically identifies the architecture (x86_64 or ARM64) and pulls the respective image. [See the full list of tags](https://hub.docker.com/r/percona/percona-server-mongodb/tags).
+- `<TAG>` is the tag specifying the version you need. For example, `8.3.18-6`. Docker automatically identifies the architecture (x86_64 or ARM64) and pulls the respective image. [See the full list of tags](https://hub.docker.com/r/percona/percona-server-mongodb/tags).
 
 ## Access container shell
 
@@ -1559,7 +1559,7 @@ The steps are the following:
    ```text
    Current Mongosh Log ID: 6598270a3a0c418751550ded
    Connecting to:      mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.0.0
-   Using MongoDB:      8.3.17-5
+   Using MongoDB:      8.3.18-6
    Using Mongosh:      2.0.0    
 
    For mongosh info see: https://docs.mongodb.com/mongodb-shell/    
@@ -4363,8 +4363,8 @@ db.getSiblingDB("$external").createUser({
 1. Upon successful log in you must see the **Login successful** screen. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -4393,8 +4393,8 @@ db.getSiblingDB("$external").createUser({
 1. You should see the **Device Activated** message on the screen. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -4845,8 +4845,8 @@ db.getSiblingDB("$external").createUser({
 1. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -4876,8 +4876,8 @@ db.getSiblingDB("$external").createUser({
 1. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -5103,8 +5103,8 @@ db.getSiblingDB("$external").createUser({
 1. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -5134,8 +5134,8 @@ db.getSiblingDB("$external").createUser({
 1. Upon successful authentication, you will see a confirmation message. In your MongoDB client, you should see the output as follows:
 
    ```text
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
 
@@ -7131,9 +7131,9 @@ docker run -d \
 
    ```text
    Current Mongosh Log ID: 68e90919857364d663248377
-   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.1
-   Using MongoDB:      8.3.17-5
-   Using Mongosh:      2.14.1
+   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.3
+   Using MongoDB:      8.3.18-6
+   Using Mongosh:      2.14.3
 
    rs0 [primary] test>
    ```
@@ -7169,9 +7169,9 @@ docker run -d \
 
    ```text
    Current Mongosh Log ID: 68e90919857364d663248377
-   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.1
-   Using MongoDB:  8.3.17-5
-   Using Mongosh:  2.14.1
+   Connecting to:  mongodb://psmdb1.internal.net:27017,psmdb2.internal.net:27017,psmdb3.internal.net:27017/?replicaSet=rs0&tls=true&tlsCertificateKeyFile=%2Fcerts%2Fmongo1-combined.pem&tlsCAFile=%2Fcerts%2Fca.pem&appName=mongosh+2.14.3
+   Using MongoDB:  8.3.18-6
+   Using Mongosh:  2.14.3
 
    rs0 [primary] test>
    ```
@@ -7739,13 +7739,13 @@ Trivy can, however, scan the SBOMs attached to Percona Server for MongoDB Docker
 
 ```bash
 # Confirm the SBOM is bundled
-tar tzf percona-server-mongodb-8.3.17-5-x86_64.<os_codename>.tar.gz \
+tar tzf percona-server-mongodb-8.3.18-6-x86_64.<os_codename>.tar.gz \
     | grep doc/sbom.cdx.json
 
 # Extract and scan
-tar xzf percona-server-mongodb-8.3.17-5-x86_64.<os_codename>.tar.gz \
-    -C /tmp percona-server-mongodb-8.3.17-5-x86_64.<os_codename>/doc/sbom.cdx.json
-grype sbom:/tmp/percona-server-mongodb-8.3.17-5-x86_64.<os_codename>/doc/sbom.cdx.json
+tar xzf percona-server-mongodb-8.3.18-6-x86_64.<os_codename>.tar.gz \
+    -C /tmp percona-server-mongodb-8.3.18-6-x86_64.<os_codename>/doc/sbom.cdx.json
+grype sbom:/tmp/percona-server-mongodb-8.3.18-6-x86_64.<os_codename>/doc/sbom.cdx.json
 ```
 
 ### RPM package
@@ -7783,16 +7783,16 @@ Each PSMDB Docker image (Docker Hub `docker.io/percona/percona-server-mongodb-se
 
 ```bash
 trivy image --severity HIGH,CRITICAL --sbom-sources oci \
-    docker.io/percona/percona-server-mongodb:8.3.17-5-amd64
+    docker.io/percona/percona-server-mongodb:8.3.18-6-amd64
 ```
 
 #### Scan the embedded SBOM
 
-Scan the embedded SBOM from inside the container image: `8.3.17-5-amd64`:
+Scan the embedded SBOM from inside the container image: `8.3.18-6-amd64`:
 
 ```bash
 docker run --rm -it --entrypoint cat \
-    docker.io/percona/percona-server-mongodb:8.3.17-5-amd64 \
+    docker.io/percona/percona-server-mongodb:8.3.18-6-amd64 \
     /usr/share/doc/percona-server-mongodb-server/sbom.cdx.json \
     | grype --from sbom
 ```
@@ -7807,7 +7807,7 @@ Follow these steps:
 
    ```bash
    oras discover --format tree \
-       docker.io/percona/percona-server-mongodb:8.3.17-5-amd64
+       docker.io/percona/percona-server-mongodb:8.3.18-6-amd64
    ```
 
    Output
@@ -7837,7 +7837,7 @@ Follow these steps:
    Output
 
    ```text
-   percona-server-mongodb-8.3.17-5-amd64.cdx.json
+   percona-server-mongodb-8.3.18-6-amd64.cdx.json
    ```
 
 ## Filtering vulnerabilities with OpenVEX
@@ -7851,19 +7851,19 @@ Percona publishes an OpenVEX document for every PSMDB release, plus one combined
 | Per-release      | `https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-<VERSION>.openvex.json` |
 | All releases     | <https://percona.github.io/percona-server-mongodb/vex/openvex.json>                                  |
 
-For example, the document for version 8.3.17-5 is available at:
+For example, the document for version 8.3.18-6 is available at:
 
-`https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.17-5.openvex.json`
+`https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.18-6.openvex.json`
 
 Pass the document to Grype’s `--vex` flag together with any SBOM scan on this page. For example, combined with the binary tarball scan:
 
 ```bash
 # Download the OpenVEX document for this release
-curl -sLO https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.17-5.openvex.json
+curl -sLO https://percona.github.io/percona-server-mongodb/vex/percona-server-mongodb-8.3.18-6.openvex.json
 
 # Scan the SBOM and filter out vulnerabilities addressed in the VEX document
-grype sbom:/tmp/percona-server-mongodb-8.3.17-5-x86_64.<os_codename>/doc/sbom.cdx.json \
-    --vex percona-server-mongodb-8.3.17-5.openvex.json
+grype sbom:/tmp/percona-server-mongodb-8.3.18-6-x86_64.<os_codename>/doc/sbom.cdx.json \
+    --vex percona-server-mongodb-8.3.18-6.openvex.json
 ```
 
 Vulnerabilities that Percona has marked as `not_affected` or `fixed` in the VEX document are excluded from the scan results.
@@ -8258,7 +8258,7 @@ The command does the following:
 - `--name psmdb` - Assigns the name “psmdb” to the container.
 - `--restart always` - Configures the container to restart automatically if it stops or crashes.
 - `-e PERCONA_TELEMETRY_DISABLE=1` - Sets an environment variable within the container. In this case, it disables telemetry for Percona Server for MongoDB.
-- `percona/percona-server-mongodb:<TAG>-multi` - Specifies the image to use for the container. For example, `8.3.17-5-multi`. The `multi` part of the tag identifies the architecture (x86_64 or ARM64) and selects the corresponding image.
+- `percona/percona-server-mongodb:<TAG>-multi` - Specifies the image to use for the container. For example, `8.3.18-6-multi`. The `multi` part of the tag identifies the architecture (x86_64 or ARM64) and selects the corresponding image.
 
 ## Disable telemetry for the installed software
 
@@ -8375,11 +8375,73 @@ In the event of doubt as to any of the conditions or exceptions outlined in this
 
 # Percona Server for MongoDB 8.3 release notes
 
+- [Percona Server for MongoDB 8.3.18-6 (2026-12-15)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.18-6.md)
 - [Percona Server for MongoDB 8.3.17-5 (2026-11-18)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.17-5.md)
 - [Percona Server for MongoDB 8.3.13-4 (2026-10-27)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.13-4.md)
 - [Percona Server for MongoDB 8.3.11-3 (2026-09-28)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.11-3.md)
 - [Percona Server for MongoDB 8.3.8-2 (2026-08-24)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.8-2.md)
 - [Percona Server for MongoDB 8.3.7-1 (2026-07-30)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.7-1.md)
+
+# Percona Server for MongoDB 8.3.18-6 (2026-12-15)
+
+[Installation](https://docs.percona.com/percona-server-for-mongodb/8.3/install/index.md) [Upgrade from MongoDB Community](https://docs.percona.com/percona-server-for-mongodb/8.3/install/upgrade-from-mongodb.md)
+
+**Percona Server for MongoDB 8.3.18-6** is a drop-in replacement for MongoDB Community Edition with [enterprise-grade features at no cost](https://docs.percona.com/percona-server-for-mongodb/8.3/comparison.md). It supports the protocols and drivers of MongoDB Community 8.3.18 and includes the improvements and bug fixes from [MongoDB 8.3.18 Community Edition](https://www.mongodb.com/docs/manual/release-notes/8.3/#8318---dec-8-2026) .
+
+## Upgrade recommendation
+
+This release fixes security vulnerabilities inherited from upstream MongoDB. We strongly recommend [upgrading to **8.3.18-6**](https://docs.percona.com/percona-server-for-mongodb/8.3/install/minor-upgrade.md) as soon as possible.
+
+## Changelog
+
+### Improvements
+
+- [PSMDB-2280](https://perconadev.atlassian.net/browse/PSMDB-2280): Percona Server for MongoDB is now built with the Clang compiler, following the same change in upstream MongoDB.
+
+## Security fixes from upstream MongoDB
+
+The severity categories below follow MongoDB’s CVSS 4.0 scores.
+
+### High severity
+
+- [SERVER-130939](https://jira.mongodb.org/browse/SERVER-130939) ([CVE-2026-141604](https://www.cve.org/CVERecord?id=CVE-2026-141604) ): Fixed unbounded memory growth when `$indexOfArray` processed large constant arrays. An authenticated user could send a crafted aggregation pipeline that exhausted server memory and terminated `mongod`, resulting in a denial-of-service.
+- [SERVER-131772](https://jira.mongodb.org/browse/SERVER-131772) ([CVE-2026-141609](https://www.cve.org/CVERecord?id=CVE-2026-141609) ): Fixed a use-after-free in the WiredTiger storage engine. An authenticated user with administrative privileges could crash the server or write attacker-controlled values into freed heap memory.
+- [SERVER-136677](https://jira.mongodb.org/browse/SERVER-136677) ([CVE-2026-141613](https://www.cve.org/CVERecord?id=CVE-2026-141613) ): Fixed unbounded memory allocation during index key generation. A user with read-write privileges could cause `mongod` to crash. On replica sets, automatic retries after restart could cause repeated outages until an operator intervened.
+- [SERVER-134079](https://jira.mongodb.org/browse/SERVER-134079) ([CVE-2026-141615](https://www.cve.org/CVERecord?id=CVE-2026-141615) ): Fixed missing permission checks in sharding administration commands. An authenticated user with certain cluster or sharding management privileges could retrieve stored field values from collections they had no privileges to read.
+- [SERVER-137773](https://jira.mongodb.org/browse/SERVER-137773) ([CVE-2026-141617](https://www.cve.org/CVERecord?id=CVE-2026-141617) ): Fixed a crash in the slot-based execution engine when aggregating time series data. A user with read-write privileges could insert a bucket whose `control.count` did not match its encoded measurements, causing `mongod` to terminate when it processed the bucket.
+- [SERVER-136662](https://jira.mongodb.org/browse/SERVER-136662) ([CVE-2026-141618](https://www.cve.org/CVERecord?id=CVE-2026-141618) ): Fixed enforcement of inherited authentication restrictions in `mongos` for roles granted through X.509 client certificates. A user with a trusted certificate and its key could read or modify data from a network location the restrictions should have blocked.
+- [SERVER-136744](https://jira.mongodb.org/browse/SERVER-136744) ([CVE-2026-141620](https://www.cve.org/CVERecord?id=CVE-2026-141620) ): Fixed an authorization check on an administrative command. A user with certain cluster administrative privileges could drop collections outside their permissions, including protected system collections. Losing those collections could prevent all users from authenticating until an operator intervened.
+- [SERVER-136852](https://jira.mongodb.org/browse/SERVER-136852) ([CVE-2026-141621](https://www.cve.org/CVERecord?id=CVE-2026-141621) ): Fixed inconsistent replication of updates to documents with duplicate top-level field names. Updates from a user with write privileges could leave replica set members with different data, cause members to shut down, or prevent further writes.
+- [SERVER-136855](https://jira.mongodb.org/browse/SERVER-136855) ([CVE-2026-141622](https://www.cve.org/CVERecord?id=CVE-2026-141622) ): Fixed an issue where diagnostic output could expose credentials from the initial handshake. A user with cluster monitoring privileges could read another user’s credentials and authenticate as that user.
+- [SERVER-136887](https://jira.mongodb.org/browse/SERVER-136887) ([CVE-2026-141626](https://www.cve.org/CVERecord?id=CVE-2026-141626) ): Fixed an ordering error that could cause an array update to process the same element twice. A user with write privileges on a single collection could cause the server to terminate with one update.
+- [SERVER-136889](https://jira.mongodb.org/browse/SERVER-136889) ([CVE-2026-141627](https://www.cve.org/CVERecord?id=CVE-2026-141627) ): Fixed a missing type check during aggregation plan compilation. A user with read privileges could terminate the server process with a crafted aggregation request.
+- [SERVER-136930](https://jira.mongodb.org/browse/SERVER-136930) ([CVE-2026-141628](https://www.cve.org/CVERecord?id=CVE-2026-141628) ): Fixed a null pointer dereference when processing a profiling filter containing server-side JavaScript. A user with privileges to configure profiling on a database could cause `mongod` to terminate.
+- [SERVER-137416](https://jira.mongodb.org/browse/SERVER-137416) ([CVE-2026-141634](https://www.cve.org/CVERecord?id=CVE-2026-141634) ): Fixed a missing authorization check in aggregation pipelines that combine search results. A user with access only to collection metadata could read documents in that collection.
+- [SERVER-137571](https://jira.mongodb.org/browse/SERVER-137571) ([CVE-2026-141636](https://www.cve.org/CVERecord?id=CVE-2026-141636) ): Fixed missing limits on client-supplied input in session management. An authenticated user with basic database access could make the server retain a growing amount of data in memory and perform unbounded background cleanup, exhausting memory and CPU and causing a denial-of-service.
+- [SERVER-137592](https://jira.mongodb.org/browse/SERVER-137592) ([CVE-2026-141639](https://www.cve.org/CVERecord?id=CVE-2026-141639) ): Fixed an issue where collection validation could stop the server instead of returning an error. A user with database maintenance privileges could cause an outage until the server restarted.
+- [SERVER-138580](https://jira.mongodb.org/browse/SERVER-138580) ([CVE-2026-141644](https://www.cve.org/CVERecord?id=CVE-2026-141644) ): Fixed a crash during X.509 authentication. An unauthenticated client could stop a server that used an X.509-capable cluster authentication mode and accepted client connections without a certificate.
+- [SERVER-138873](https://jira.mongodb.org/browse/SERVER-138873) ([CVE-2026-141645](https://www.cve.org/CVERecord?id=CVE-2026-141645) ): Fixed a heap buffer overflow when decompressing time series data. A user with read-write privileges could corrupt server memory and cause the server to stop.
+- [SERVER-138665](https://jira.mongodb.org/browse/SERVER-138665) ([CVE-2026-141646](https://www.cve.org/CVERecord?id=CVE-2026-141646) ): Fixed a crash when creating a time series collection with simple collation. A user authorized to create collections or insert documents could cause the server to terminate.
+
+### Medium severity
+
+- [SERVER-130757](https://jira.mongodb.org/browse/SERVER-130757) ([CVE-2026-141605](https://www.cve.org/CVERecord?id=CVE-2026-141605) ): Fixed an issue where hybrid search could skip a view filter. An authenticated user could read documents that the view excluded.
+- [SERVER-137501](https://jira.mongodb.org/browse/SERVER-137501) ([CVE-2026-141616](https://www.cve.org/CVERecord?id=CVE-2026-141616) ): Fixed an issue where server-side JavaScript operations on a shard could share an execution environment across users. An authenticated user without collection privileges could see another user’s arguments or alter that user’s results.
+- [SERVER-137004](https://jira.mongodb.org/browse/SERVER-137004) ([CVE-2026-141629](https://www.cve.org/CVERecord?id=CVE-2026-141629) ): Fixed excessive CPU usage when parsing certain query filters. A query from a user with read privileges could slow the server for other users, even after the user disconnected. Operators could not cancel the work through normal controls.
+- [SERVER-137006](https://jira.mongodb.org/browse/SERVER-137006) ([CVE-2026-141630](https://www.cve.org/CVERecord?id=CVE-2026-141630) ): Fixed an issue where `$merge` could treat source values that resembled query operators as query predicates. A user with write access only to the source collection could influence an aggregation running with higher privileges and cause it to modify or remove target data without authorization.
+- [SERVER-137292](https://jira.mongodb.org/browse/SERVER-137292) ([CVE-2026-141633](https://www.cve.org/CVERecord?id=CVE-2026-141633) ): Fixed a race condition in document validation that could release the same memory twice during concurrent writes. A user with basic write privileges could corrupt server memory and make the server unavailable.
+- [SERVER-137591](https://jira.mongodb.org/browse/SERVER-137591) ([CVE-2026-141637](https://www.cve.org/CVERecord?id=CVE-2026-141637) ): Fixed inefficient hashing of client-supplied session IDs. An authenticated user, even without assigned privileges, could make a shared server cache do excessive work. This could slow other clients and require an operator to intervene to complete a shutdown.
+- [SERVER-137654](https://jira.mongodb.org/browse/SERVER-137654) ([CVE-2026-141643](https://www.cve.org/CVERecord?id=CVE-2026-141643) ): Fixed a use-after-free during aggregation on a view. A user with read privileges could cause `mongod` to terminate.
+- [SERVER-137637](https://jira.mongodb.org/browse/SERVER-137637) ([CVE-2026-141647](https://www.cve.org/CVERecord?id=CVE-2026-141647) ): Fixed a use-after-free during document lookup in a search aggregation. On deployments with search enabled, interrupting a query from a user with read access to a view could cause the server to terminate.
+
+For the complete upstream changelog, see the [MongoDB 8.3.18 changelog](https://www.mongodb.com/docs/manual/release-notes/8.3-changelog/#8318-changelog) .
+
+## Tools packaged with this release
+
+| **Tool**                  | **Base version** | **Release notes**                                                                                                                |
+| ------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| MongoDB Shell (`mongosh`) | 2.14.3           | [Upstream release notes](https://www.mongodb.com/docs/mongodb-shell/changelog/#v2143)                                            |
+| MongoDB Database Tools    | 100.20.1         | [Upstream release notes](https://www.mongodb.com/docs/database-tools/release-notes/dbtools-100.20.0-changelog/#100201-changelog) |
 
 # Percona Server for MongoDB 8.3.17-5 (2026-11-18)
 
