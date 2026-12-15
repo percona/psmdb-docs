@@ -460,6 +460,7 @@
 
 [data-md-color-scheme="percona-dark"] .search-page,
 [data-md-color-scheme="slate"] .search-page {
+  --search-mark: rgba(74, 222, 128, 0.32);
   --search-ink: #e8e8f0;
   --search-text: #c4c4d4;
   --search-line: #3a3a4a;
