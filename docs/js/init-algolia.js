@@ -168,6 +168,11 @@
         ...results.filter((hit) => productOf(hit.title) !== product),
       ];
     }
+    const queryWords = [...new Set(expanded.toLowerCase().split(/\s+/).filter(Boolean))]
+      .sort((a, b) => b.length - a.length);
+    results.forEach((hit) => {
+      hit.queryWords = queryWords;
+    });
     return { results, total: results.length };
   }
 
@@ -181,6 +186,20 @@
       row.append(link);
     });
     return row;
+  }
+
+  function escapeRegExp(text) {
+    return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function markWords(text, words) {
+    if (!words?.length) return text;
+    const pattern = new RegExp(`(^|[^\\p{L}\\p{N}])(${words.map(escapeRegExp).join('|')})`, 'giu');
+    return text.replace(pattern, `$1${HIGHLIGHT_START}$2${HIGHLIGHT_END}`);
+  }
+
+  function highlighted(value, words) {
+    return value.includes(HIGHLIGHT_START) ? value : markWords(value, words);
   }
 
   function appendHighlighted(element, value) {
@@ -212,10 +231,10 @@
     }
 
     const title = createElement('div', 'row1');
-    appendHighlighted(title, hit._highlightResult?.title?.value || hit.title || hit.url);
+    appendHighlighted(title, highlighted(hit._highlightResult?.title?.value || hit.title || hit.url, hit.queryWords));
 
     const description = createElement('div', 'c_desc');
-    appendHighlighted(description, hit._snippetResult?.description?.value || '');
+    appendHighlighted(description, highlighted(hit._snippetResult?.description?.value || '', hit.queryWords));
 
     const body = createElement('div', 'c_body');
     body.append(title, description);
