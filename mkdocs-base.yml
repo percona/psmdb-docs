@@ -1,7 +1,7 @@
 # MkDocs configuration for builds with material theme
 
 site_name: Percona Server for MongoDB 8.0
-site_description: Documentation
+site_description: "Percona Server for MongoDB 8.0, a source available drop-in replacement for MongoDB 8.0 Community Edition with added features, with installation, upgrade, security, backup and operations guides"
 site_author: Percona LLC
 copyright: >
   <a href="https://www.percona.com/about">Percona LLC</a> and/or its affiliates © 2026 — <a href="#__consent">Cookie Consent</a>
@@ -32,7 +32,6 @@ theme:
     - search.suggest
     - navigation.top
     - navigation.tracking 
-    - navigation.instant
     - navigation.instant.progress
     - content.tooltips
     - content.tabs.link
@@ -70,13 +69,14 @@ extra_css:
   - css/design.css
   - css/osano.css
   - css/mongodb.css
-  - css/landing.css
   - css/rating.css
+  - css/kapa.css
 
 extra_javascript:
   - js/version-select.js
   - js/promptremover.js
   - js/rating.js
+  - js/kapa.js
 
 markdown_extensions:
   abbr: {}
@@ -152,6 +152,15 @@ plugins:
       javascript_dir: js
       canonical_version: null
 
+  # llms.txt, llms-full.txt and a .md copy of every page, for AI agents.
+  # percona-llmstxt fills in the sections (from nav), base_url and the rest.
+  llmstxt:
+    full_output: llms-full.txt
+    markdown_description: >-
+      Each page below is also available as markdown. For the documentation of
+      all Percona products, see https://docs.percona.com/llms.txt.
+    sections: {}
+  percona-llmstxt: {}
 #Plugin for PDF generation
   print-site:
       add_to_navigation: false
@@ -251,6 +260,14 @@ nav:
       - install/uninstall.md
   - Release notes:
       - "Release notes index": "release_notes/index.md"
+      - release_notes/8.0.40-17.md
+      - release_notes/8.0.38-16.md
+      - release_notes/8.0.34-15.md
+      - release_notes/8.0.32-14.md
+      - release_notes/8.0.29-13.md
+      - release_notes/8.0.28-12.md
+      - release_notes/8.0.26-11.md
+      - release_notes/8.0.23-10.md
       - release_notes/8.0.21-9.md
       - release_notes/8.0.20-8.md
       - release_notes/8.0.19-7.md
@@ -262,9 +279,11 @@ nav:
       - release_notes/8.0.4-1.md
   - faq.md
   - Reference:
+      - Software Bill of Materials (SBOM): sbom.md
       - glossary.md
       - telemetry.md
       - code-of-conduct.md
       - copyright.md
       - trademark-policy.md 
+  - "Percona Software and Platform Lifecycle": "lifecycle.md"
   - Join Percona Squad: "https://squad.percona.com/mongodb"
