@@ -94,4 +94,5 @@ Each page below is also available as markdown. For the documentation of all Perc
 - [Release notes: 8.3.7-1 (2026-07-30)](https://docs.percona.com/percona-server-for-mongodb/8.3/release_notes/8.3.7-1.md)
 - [Contributing Guide](https://docs.percona.com/percona-server-for-mongodb/8.3/CONTRIBUTING.md): Thank you for deciding to contribute and help us improve Percona Server for MongoDB documentation!
 - [Legal Notice](https://docs.percona.com/percona-server-for-mongodb/8.3/legal-notice.md): You are interacting with an AI-powered chatbot that provides automated responses for general information about our IT services and software. Responses may be inaccurate or incomplete and do not…
+- [Search results](https://docs.percona.com/percona-server-for-mongodb/8.3/search-results.md)
 
