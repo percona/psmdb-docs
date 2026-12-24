@@ -27,9 +27,6 @@ theme:
     view: material/file-eye-outline
   
   features:
-    - search.highlight
-    - search.share
-    - search.suggest
     - navigation.top
     - navigation.tracking 
     - navigation.instant.progress
@@ -72,12 +69,14 @@ extra_css:
   - css/landing.css
   - css/rating.css
   - css/kapa.css
+  - css/algolia.css
 
 extra_javascript:
   - js/version-select.js
   - js/promptremover.js
   - js/rating.js
   - js/kapa.js
+  - js/init-algolia.js
 
 markdown_extensions:
   abbr: {}
@@ -127,8 +126,6 @@ markdown_extensions:
 
 plugins:
 #  section-index: {}
-  search: 
-    separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
   git-revision-date-localized: 
     enable_creation_date: true
     enabled: !ENV [ENABLED_GIT_REVISION_DATE, True]
@@ -186,6 +183,9 @@ extra:
   version:
     provider: mike
 #  homepage: https://docs.percona.com
+
+not_in_nav: |
+  /search-results.md
 
 nav:
   - Home: index.md
